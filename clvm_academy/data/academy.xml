@@ -1,0 +1,2655 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+<data noupdate="1">
+    <record id="channel_academy" model="slide.channel">
+        <field name="name">CLVM Academy – Contract &amp; Vendor Management</field>
+        <field name="description">Self-paced online training at professional level: lessons, a knowledge test and two certificates of participation.</field>
+        <field name="channel_type">training</field>
+        <field name="enroll">public</field>
+        <field name="visibility">public</field>
+        <field name="is_published" eval="True"/>
+    </record>
+    <record id="section_theorie" model="slide.slide">
+        <field name="name">Part 1 – Theory</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="is_category" eval="True"/>
+        <field name="sequence">1</field>
+    </record>
+    <record id="slide_theorie_00" model="slide.slide">
+        <field name="name">What is a business contract and why does CLM matter?</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="category_id" ref="section_theorie"/>
+        <field name="slide_category">article</field>
+        <field name="sequence">2</field>
+        <field name="is_published" eval="True"/>
+        <field name="html_content"><![CDATA[<p>A business contract is an <strong>official, legally binding agreement</strong> between two or more parties. It records in writing who does what, when it must be done and how much will be paid for it. It is the basis of every professional collaboration: it provides clarity and protects both parties if a discussion arises afterwards.</p>
+
+<h3>Why is contract and vendor management important?</h3>
+<p>Signing the contract is only the beginning. After that the real work starts: making sure everyone keeps to the agreements and the collaboration runs smoothly. Without active management a contract often disappears into a drawer — with all the risks that come with it.</p>
+
+<table><thead><tr><th>Why</th><th>What it delivers</th></tr></thead><tbody>
+<tr><td><strong>1. Cost control</strong></td><td>Keep a close eye on deadlines and renewal dates. Prevent unnecessary costs and get the maximum value out of the deal.</td></tr>
+<tr><td><strong>2. Minimise risks</strong></td><td>Record back-up plans and clauses. Check the supplier for compliance with laws and regulations (e.g. GDPR).</td></tr>
+<tr><td><strong>3. Measure performance</strong></td><td>Agree clear KPIs and SLAs. Measure whether you receive the quality you pay for.</td></tr>
+<tr><td><strong>4. Build the relationship</strong></td><td>Active vendor management builds trust. When problems occur, you solve them faster and more constructively.</td></tr>
+</tbody></table>
+
+<blockquote><p><strong>In short:</strong> The contract is the blueprint of the collaboration, but contract and vendor management is the engine that makes sure the project actually heads in the right direction.</p></blockquote>
+
+<h3>What must every business contract contain?</h3>
+
+<table><thead><tr><th>Element</th><th>Content</th></tr></thead><tbody>
+<tr><td><strong>Parties</strong></td><td>Official company names, chamber of commerce numbers, addresses and authorised signatories</td></tr>
+<tr><td><strong>Performance (What)</strong></td><td>A crystal-clear description of the services or products (often as an annex: Statement of Work / SLA)</td></tr>
+<tr><td><strong>Term (When)</strong></td><td>Start date, fixed or indefinite term, notice period</td></tr>
+<tr><td><strong>Price &amp; payment</strong></td><td>Exact rates (excl. VAT), invoicing and payment terms, price indexation</td></tr>
+<tr><td><strong>Liability</strong></td><td>Maximum amount in case of damage (often limited to the contract value or the insurance payout)</td></tr>
+<tr><td><strong>Confidentiality (NDA)</strong></td><td>Protection of business information, customer data and intellectual property</td></tr>
+<tr><td><strong>Intellectual property</strong></td><td>Who owns what is created</td></tr>
+<tr><td><strong>Force majeure</strong></td><td>What happens in extreme, unforeseen circumstances</td></tr>
+<tr><td><strong>Termination &amp; end</strong></td><td>When you may stop the contract and how disputes are resolved</td></tr>
+</tbody></table>]]></field>
+    </record>
+    <record id="slide_theorie_01" model="slide.slide">
+        <field name="name">The procurement process: from needs to CLM</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="category_id" ref="section_theorie"/>
+        <field name="slide_category">article</field>
+        <field name="sequence">3</field>
+        <field name="is_published" eval="True"/>
+        <field name="html_content"><![CDATA[<p>Contract management does not start at the signed contract — it starts at the first statement of needs. <strong>PIANOo</strong>, the Dutch central government's public procurement expertise centre, distinguishes three phases in the procurement process. CLM plays a role mainly in phase 3.</p>
+<h3>The three phases of the procurement process</h3>
+<table><thead><tr><th>Phase</th><th>Name</th><th>Core</th></tr></thead><tbody>
+<tr><td><strong>1</strong></td><td>Preparing the assignment</td><td>Statement of needs, specifying, strategy, choosing the tender procedure</td></tr>
+<tr><td><strong>2</strong></td><td>Running the tender procedure</td><td>Going to market, selecting, awarding — based on objectivity, transparency and non-discrimination</td></tr>
+<tr><td><strong>3</strong></td><td>Executing the assignment</td><td>The contract is signed — now the management begins</td></tr>
+</tbody></table>
+<blockquote><p><strong>Important:</strong> In phase 3 you "can hardly go back on decisions you have made." Good preparation and good contract management are inseparable.</p></blockquote>
+<h3>Three activities in phase 3</h3>
+<table><thead><tr><th>Activity</th><th>Definition (PIANOo)</th></tr></thead><tbody>
+<tr><td><strong>Contract administration</strong></td><td>"By recording and administering contracts you have a good picture of the obligations that have been entered into."</td></tr>
+<tr><td><strong>Contract management</strong></td><td>"You monitor compliance with the agreements made — not only the supplier's performance but also your own."</td></tr>
+<tr><td><strong>Vendor management</strong></td><td>"All activities aimed at starting and maintaining a collaborative relationship with suppliers."</td></tr>
+</tbody></table>]]></field>
+    </record>
+    <record id="slide_theorie_02" model="slide.slide">
+        <field name="name">Two concepts: contract administration and contract management</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="category_id" ref="section_theorie"/>
+        <field name="slide_category">article</field>
+        <field name="sequence">4</field>
+        <field name="is_published" eval="True"/>
+        <field name="html_content"><![CDATA[<h3>Three levels</h3>
+<p><strong>Contract administration</strong>, <strong>contract management</strong> and <strong>vendor management</strong> are three rising levels of professionalisation:</p>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Focus</th>
+<th>Central question</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Contract administration</strong></td>
+<td>Recording and monitoring administratively</td>
+<td><em>"Do we have everything in order?"</em></td>
+</tr>
+<tr>
+<td><strong>Contract management</strong></td>
+<td>Actively steering on compliance and performance</td>
+<td><em>"Are we getting what we agreed?"</em></td>
+</tr>
+<tr>
+<td><strong>Vendor management</strong></td>
+<td>Strategic collaboration and co-creation</td>
+<td><em>"How do we grow together?"</em></td>
+</tr>
+</tbody></table>
+<p><strong>Contract administration</strong> is the administrative foundation: registering contracts, monitoring them and keeping them available. Without this foundation you cannot steer.</p>
+<p><strong>Contract management</strong> goes one step further: monitoring whether all parties meet their obligations and adjusting where necessary.</p>
+<p><strong>Vendor management</strong> is the highest step — long-term relationships, developing innovation together and creating value that goes beyond the contract itself.</p>
+<blockquote>
+<p>Contract administration is the basis for contract management. Without good registration you cannot steer.</p>
+</blockquote>
+<h3>Why does it matter?</h3>
+<p><strong>Example: the forgotten termination</strong></p>
+<p>A municipality paid for years for lift maintenance of a building it no longer owned. Only by introducing contract administration did such mistakes come to light.</p>
+<p>Another well-known example: a large company forgot to terminate an office lease while the building had not been used for years. Result: millions of euros in unnecessary rent — purely because nobody knew the contract was still running.</p>
+<p><strong>Example: proven savings</strong></p>
+<p>The municipality of 's-Hertogenbosch expected to <strong>save 5% of its procurement volume</strong> by professionalising contract administration. With a procurement volume of tens of millions of euros, that quickly adds up to significant amounts.</p>
+<hr>]]></field>
+    </record>
+    <record id="slide_theorie_03" model="slide.slide">
+        <field name="name">Contract types</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="category_id" ref="section_theorie"/>
+        <field name="slide_category">article</field>
+        <field name="sequence">5</field>
+        <field name="is_published" eval="True"/>
+        <field name="html_content"><![CDATA[<p>Contracts differ greatly in purpose, structure and legal basis. Understanding the right form prevents risks and makes contract administration more targeted.</p>
+<h3>Overview of contract types</h3>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>When</th>
+<th>Characteristic</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Purchase order</strong></td>
+<td>One-off purchase, all details known</td>
+<td>Price, quantity and delivery date are fixed</td>
+</tr>
+<tr>
+<td><strong>Framework agreement</strong></td>
+<td>Regularly recurring purchases</td>
+<td>Prices/discounts known; details filled in per call-off</td>
+</tr>
+<tr>
+<td><strong>Commission agreement (contract for services)</strong></td>
+<td>Engaging a contractor for services</td>
+<td>The result is central; the contractor works independently</td>
+</tr>
+<tr>
+<td><strong>Construction contract</strong></td>
+<td>Building, infrastructure, renovation</td>
+<td>The contractor delivers a work of a tangible nature</td>
+</tr>
+<tr>
+<td><strong>Service agreement (DVO)</strong></td>
+<td>Long-term services, e.g. IT or cleaning</td>
+<td>Describes services, SLAs and responsibilities</td>
+</tr>
+<tr>
+<td><strong>Sales agreement</strong></td>
+<td>Delivery of products</td>
+<td>The simplest reciprocal agreement; ownership transfers</td>
+</tr>
+<tr>
+<td><strong>Rental/lease agreement</strong></td>
+<td>Buildings, vehicles, equipment</td>
+<td>Right of use without transfer of ownership</td>
+</tr>
+<tr>
+<td><strong>Data processing agreement</strong></td>
+<td>Processing of personal data by a third party</td>
+<td>GDPR obligation; regulates security and purpose limitation</td>
+</tr>
+<tr>
+<td><strong>Concession agreement</strong></td>
+<td>Right to exploit works or services</td>
+<td>The contractor bears the exploitation risk</td>
+</tr>
+<tr>
+<td><strong>Grant agreement</strong></td>
+<td>Financing of activities in the public interest</td>
+<td>No reciprocal delivery; accountability to the grant provider</td>
+</tr>
+</tbody></table>
+<h3>Special points of attention</h3>
+<p><strong>Data processing agreement</strong> — mandatory for any processing of personal data by an external party (GDPR, art. 28). If it is missing, your organisation runs a direct risk of a fine.</p>
+<p><strong>Grant vs. assignment</strong> — a grant is not a public contract. The distinction is crucial: an assignment is subject to a tendering obligation, a grant is not. Rule of thumb: with an assignment the consideration (delivery) is central; with a grant the activity and accountability are central.</p>
+<p><strong>Framework agreement</strong> — the main contract itself is not yet an assignment. Each call-off is a <strong>further agreement</strong> within the agreed terms.</p>
+<blockquote>
+<p><strong>Tip:</strong> choose the contract type before you tender. The contract type determines the procurement strategy, the allocation of risk and which general terms apply (GIBIT, ARVODI, UAV, etc.).</p>
+</blockquote>
+<hr>]]></field>
+    </record>
+    <record id="slide_theorie_04" model="slide.slide">
+        <field name="name">The contract as a living document</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="category_id" ref="section_theorie"/>
+        <field name="slide_category">article</field>
+        <field name="sequence">6</field>
+        <field name="is_published" eval="True"/>
+        <field name="html_content"><![CDATA[<p>A contract is a snapshot and a fragile compromise. The world changes during the term: suppliers grow or shrink, legislation changes, the organisation shifts.</p>
+<p>Someone has to make sure that agreements become reality and adjust the contract where necessary. That is the core of contract management.</p>
+<blockquote>
+<p><strong>Managing costs time and money</strong> — so only do it where the return is greater than the effort.</p>
+</blockquote>
+<h3>Material changes</h3>
+<p>Strict rules apply to contracts that were tendered at European level. A <strong>material change</strong> — such as a significant extension of the scope — requires a <strong>new European tender</strong>. An addendum is then not enough.</p>
+<hr>]]></field>
+    </record>
+    <record id="slide_theorie_05" model="slide.slide">
+        <field name="name">Balanced Scorecard — Introduction</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="category_id" ref="section_theorie"/>
+        <field name="slide_category">article</field>
+        <field name="sequence">7</field>
+        <field name="is_published" eval="True"/>
+        <field name="html_content"><![CDATA[<p>Traditional contract management too often looks through a single lens: <strong>cost</strong>. That gives an incomplete picture and leaves strategic opportunities unused.</p><p><br></p>
+<p>The <strong>Balanced Scorecard (BSC)</strong> is the philosophical foundation of this app. The framework balances financial performance with three other perspectives — so that contract management becomes a <strong>strategic partner</strong> instead of a cost item.</p>
+<p></p>
+<p>Together, the four perspectives form the <strong>Contract Strategy</strong> — the centre of the diagram.</p><p><br></p><p><img src="/clvm_academy/static/img/theorie-05-1.png" class="img-fluid" alt=""></p>]]></field>
+    </record>
+    <record id="slide_theorie_06" model="slide.slide">
+        <field name="name">BSC: the four perspectives</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="category_id" ref="section_theorie"/>
+        <field name="slide_category">article</field>
+        <field name="sequence">8</field>
+        <field name="is_published" eval="True"/>
+        <field name="html_content"><![CDATA[<p>Each perspective poses a central question and has its own measurement points.</p>
+<h3>Financial — Cost efficiency</h3>
+<p><em>How do our contracts contribute to the financial result?</em></p>
+<ul>
+<li>Actual vs. budgeted spend</li>
+<li>Realised cost avoidance</li>
+<li>Revenue growth or savings from contracts</li>
+</ul>
+<p>In the app: the <strong>Spend control</strong> tab.</p>
+<h3>Customer &amp; Supplier — Relationship quality</h3>
+<p><em>How are our contract partners performing and how is the collaboration experienced?</em></p>
+<ul>
+<li>Supplier performance scores</li>
+<li>Customer satisfaction scores (CSAT)</li>
+<li>Compliance with Service Level Agreements (SLAs)</li>
+</ul>
+<p>In the app: the <strong>Supplier score</strong> tab and the <strong>SLA</strong> tab.</p>
+<h3>Internal Business Processes — Process optimisation</h3>
+<p><em>Are our contract processes fast, compliant and effective at mitigating risks?</em></p>
+<ul>
+<li>Time to contract award (time-to-contract)</li>
+<li>Percentage of contract renewals on time</li>
+<li>Compliance ratios and effectiveness of risk mitigation</li>
+</ul>
+<p>In the app: the <strong>Contractual agreements</strong> tab and the <strong>Risks</strong> tab.</p>
+<h3>Learning &amp; Growth — Future-proofing</h3>
+<p><em>Are we investing enough in knowledge, tools and processes?</em></p>
+<ul>
+<li>Number of contract management training hours</li>
+<li>Adoption rate of new contract technology</li>
+<li>Implemented process improvement initiatives</li>
+</ul>
+<p>In the app: the <strong>CLM Academy</strong>.</p><p><br></p><p><img src="/clvm_academy/static/img/theorie-06-1.png" class="img-fluid" alt=""></p>
+<hr>]]></field>
+    </record>
+    <record id="slide_theorie_07" model="slide.slide">
+        <field name="name">BSC: the strategic value of contract management</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="category_id" ref="section_theorie"/>
+        <field name="slide_category">article</field>
+        <field name="sequence">9</field>
+        <field name="is_published" eval="True"/>
+        <field name="html_content"><![CDATA[<h3>Four concrete benefits</h3>
+<p><strong>Optimised ROI &amp; risk control</strong> — the BSC identifies hidden problems and opportunities that purely financial steering misses.</p>
+<p><strong>Strengthened strategic sourcing</strong> — procurement becomes more effective because performance goes beyond price alone.</p>
+<p><strong>Structured vendor management</strong> — an objective framework for performance reviews; no subjective gut-feeling conversations.</p>
+<p><strong>Active support of business goals</strong> — contracts do not merely deliver goods or services, they actively contribute to the organisation's strategy.</p>
+<h3>The essence</h3>
+<blockquote>
+<p>The BSC for contract management is not an extra administrative layer. It is a fundamental shift: from a reactive, operational function to a proactive, strategic partner that delivers measurable value across the whole organisation.</p>
+</blockquote>
+<h3>What this means for your daily work</h3>
+<ul>
+<li>With every contract, look beyond the price alone.</li>
+<li>Ask yourself questions from all four perspectives every quarter.</li>
+<li>Use the BSC as a framework in supplier meetings: <em>"How do you score financially, relationally, in terms of process and in terms of innovation?"</em></li>
+</ul><div><i><br></i></div><div><img src="/clvm_academy/static/img/theorie-07-1.png" class="img-fluid" alt=""></div>
+<hr>]]></field>
+    </record>
+    <record id="slide_theorie_08" model="slide.slide">
+        <field name="name">Contract maturity: five growth stages</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="category_id" ref="section_theorie"/>
+        <field name="slide_category">article</field>
+        <field name="sequence">10</field>
+        <field name="is_published" eval="True"/>
+        <field name="html_content"><![CDATA[<p>Organisations grow in maturity in the field of contract administration and contract management. The model describes five stages:</p>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Name</th>
+<th>Core</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>Ad hoc</td>
+<td>Taking inventory and registering</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Basic</td>
+<td>Monitoring the most basic contracts</td>
+</tr>
+<tr>
+<td><strong>3</strong></td>
+<td><strong>Structured</strong></td>
+<td><strong>Monitoring output + supplier evaluations — the minimum for contract compliance</strong></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Integrated</td>
+<td>Evaluations for continuous improvement</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Optimised</td>
+<td>Co-creation and value creation with suppliers</td>
+</tr>
+</tbody></table>
+<p><strong>Rule of thumb:</strong> stages 1–2 → start with contract administration. From <strong>stage 3</strong> → start contract management. Stage 3 is the minimum target level to secure contract compliance on municipality-wide framework contracts.</p>
+<h3>The five dimensions of contract maturity</h3>
+<p>Besides the five growth stages, the model also has five <strong>dimensions</strong> — the areas in which you can grow in maturity:</p>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>What it covers</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Policy</strong></td>
+<td>Contract policy, guidelines, mandates laid down in policy</td>
+</tr>
+<tr>
+<td><strong>Processes</strong></td>
+<td>Ways of working for administration, evaluation and reporting</td>
+</tr>
+<tr>
+<td><strong>Systems</strong></td>
+<td>CRS, CMS, links with financial systems</td>
+</tr>
+<tr>
+<td><strong>People</strong></td>
+<td>Knowledge, roles, training and capacity of employees</td>
+</tr>
+<tr>
+<td><strong>Suppliers</strong></td>
+<td>Level of collaboration, evaluation frequency, partnership</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>Use the dimensions as a diagnostic tool: you can already be at stage 3 on one dimension (e.g. your system is good), but still at stage 1 on another (e.g. no contract policy laid down). That way you see exactly where the opportunities for improvement are.</p>
+</blockquote>
+<hr>]]></field>
+    </record>
+    <record id="slide_theorie_09" model="slide.slide">
+        <field name="name">The five roles in contract and vendor management</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="category_id" ref="section_theorie"/>
+        <field name="slide_category">article</field>
+        <field name="sequence">11</field>
+        <field name="is_published" eval="True"/>
+        <field name="html_content"><![CDATA[<p>Five roles can be distinguished in the contract and vendor management process. Each role has its own focus and responsibility.</p>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Focus</th>
+<th>Core task</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Contract owner</strong></td>
+<td>Strategic</td>
+<td>Ultimately responsible for the contract; acts on escalations and course corrections</td>
+</tr>
+<tr>
+<td><strong>Contract manager</strong></td>
+<td>Operational</td>
+<td>Manages all agreements, obligations and expectations — from signing to closing</td>
+</tr>
+<tr>
+<td><strong>Service manager</strong></td>
+<td>Execution</td>
+<td>Responsible for the actual delivery, installation or execution of the work</td>
+</tr>
+<tr>
+<td><strong>Contract administrator</strong></td>
+<td>Registration</td>
+<td>Records contract information uniformly in the system; monitors signals and deadlines</td>
+</tr>
+<tr>
+<td><strong>Process owner</strong></td>
+<td>Facilitation</td>
+<td>Manages the contract management process itself: templates, training, instructions and systems</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>The contract owner is <strong>strategic</strong> — they set the direction and escalate. The contract manager is <strong>operational</strong> — they execute and adjust. Without a clear division of tasks, roles overlap or tasks fall between the cracks.</p>
+</blockquote>
+<h3>How do the roles work together?</h3>
+<ul>
+<li>The <strong>contract owner</strong> sets the frameworks and is the point of contact for management.</li>
+<li>The <strong>contract manager</strong> keeps a finger on the pulse every day: KPIs, evaluations, changes.</li>
+<li>The <strong>service manager</strong> makes sure that what was promised is actually delivered.</li>
+<li>The <strong>contract administrator</strong> makes sure everything is registered correctly — so nobody is surprised by an expired contract or a missed notice period.</li>
+<li>The <strong>process owner</strong> makes sure the whole team works the same way: one way of working, one system, one language.</li>
+</ul>
+<blockquote>
+<p>Not every organisation has the capacity for five separate people. Roles may be combined — but the <strong>responsibilities</strong> must always be clearly assigned.</p>
+</blockquote>
+<hr>]]></field>
+    </record>
+    <record id="slide_theorie_10" model="slide.slide">
+        <field name="name">Systems for contract registration</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="category_id" ref="section_theorie"/>
+        <field name="slide_category">article</field>
+        <field name="sequence">12</field>
+        <field name="is_published" eval="True"/>
+        <field name="html_content"><![CDATA[<h3>CRS versus CMS</h3>
+<p>There are three kinds of systems that support contract administration and contract management:</p>
+<table>
+<thead>
+<tr>
+<th>System</th>
+<th>Purpose</th>
+<th>Core function</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Contract registration system (CRS)</strong></td>
+<td>Registering and monitoring</td>
+<td>Expiry dates, reminders, contract file</td>
+</tr>
+<tr>
+<td><strong>Contract file</strong></td>
+<td>Recording how the contract came about</td>
+<td>Tender strategy, quotations, award letters</td>
+</tr>
+<tr>
+<td><strong>Contract management system (CMS)</strong></td>
+<td>Monitoring and evaluating</td>
+<td>KPI dashboard, supplier assessment, risk analysis</td>
+</tr>
+</tbody></table>
+<p>The <strong>reminder function</strong> is the most appreciated feature of a CRS — and exactly what Excel lacks.</p>
+<h3>Minimum data in a CRS</h3>
+<p>Start with few, well-chosen fields. Too many mandatory fields → employees stop filling them in → the system becomes unreliable.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Importance</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Contract number</td>
+<td>Mandatory</td>
+</tr>
+<tr>
+<td>Contract title and supplier</td>
+<td>Mandatory</td>
+</tr>
+<tr>
+<td>Contract owner and administrator</td>
+<td>Mandatory</td>
+</tr>
+<tr>
+<td>Start and end date</td>
+<td>Mandatory</td>
+</tr>
+<tr>
+<td>Notice period</td>
+<td>Mandatory</td>
+</tr>
+<tr>
+<td>Contract value</td>
+<td>Mandatory</td>
+</tr>
+<tr>
+<td>KPIs, Social Return, sustainability requirements</td>
+<td>Optional — add them when the organisation is ready</td>
+</tr>
+</tbody></table>
+<h3>Five steps to implement contract administration</h3>
+<ol>
+<li><strong>Create support</strong> — get a sponsor in management (executive board or directors). Without support from above it will not work.</li>
+<li><strong>Set up the project organisation</strong> — appoint a project leader and involve a sounding board (procurement, legal, finance).</li>
+<li><strong>Draw up a plan of action</strong> — decide which contracts, which system, which data and how you communicate.</li>
+<li><strong>Implement</strong> — start small (e.g. only procurement contracts above a certain threshold). Train employees. Communicate widely.</li>
+<li><strong>Embed</strong> — make contract administration part of regular work processes. Report periodically to management.</li>
+</ol>
+<blockquote>
+<p><strong>Tip:</strong> do not start with all contracts at once. Choose a manageable scope and expand afterwards.</p>
+</blockquote>
+<h3>Pitfalls</h3>
+<p><strong>Excel as a contract register</strong> — lacks reminders, is error-prone and not suitable for teams.</p>
+<p><strong>Too many mandatory fields</strong> — employees stop filling them in → the system becomes unreliable. Start with few, well-chosen fields and build up slowly.</p>
+<p><strong>Too many integrations at once</strong> — connect the CRS to other systems step by step (FMIS, case system, DMS). Do not do everything at once.</p>
+<hr>]]></field>
+    </record>
+    <record id="slide_theorie_11" model="slide.slide">
+        <field name="name">A12 — CLM today: from administration to strategic necessity</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="category_id" ref="section_theorie"/>
+        <field name="slide_category">article</field>
+        <field name="sequence">13</field>
+        <field name="is_published" eval="True"/>
+        <field name="html_content"><![CDATA[<p>Contract and vendor management is long past being the dusty folder of signed contracts. Today it is a <strong>strategic necessity</strong> — because organisations depend more and more on external parties for their success, innovation and continuity.</p>
+<h3>Why CLM is indispensable today</h3>
+<p><strong>1. Dependence on SaaS and cloud ecosystems</strong></p>
+<p>Organisations build less and less themselves. Through SaaS solutions and cloud infrastructure (Azure, AWS), business processes and data are partly handed over to third parties. Good vendor management makes sure you keep control of this chain: SLAs are met and you avoid <strong>vendor lock-in</strong>.</p>
+<p><strong>2. Compliance: NIS2 and GDPR</strong></p>
+<p>The regulatory pressure on information security and privacy has increased sharply. Under the <strong>NIS2 directive</strong> your organisation is directly responsible for the security of its entire supply chain. If a critical supplier suffers a data breach, that is your problem too. Contract management secures the right security audits, liabilities and continuity plans.</p>
+<p><strong>3. Cost control and value leakage</strong></p>
+<p>Without active contract management, <strong>value leakage</strong> occurs: you pay for unused licences, tacit renewals are missed, or price indexations are applied incorrectly by the supplier. Proactive contract administration steers on hard euros and makes sure you get what you pay for.</p>
+<p><strong>4. Flexibility and agility</strong></p>
+<p>A contract signed five years ago often no longer fits the organisation of today. Modern contract management makes it possible to scale up or down quickly, adjust KPIs along the way and integrate suppliers' innovations directly into operations.</p>
+<p><strong>5. From transactional to strategic partnership</strong></p>
+<p>Squeezing purely on price is a thing of the past. The best suppliers are strategic partners who think along on innovation and process improvement. As a <strong>preferred customer</strong> — the customer the supplier most wants to serve — you get access to new features and better service that your competitor does not get.</p>
+<h3>Why a dedicated CLM application makes the difference</h3>
+<p>Excel, shared folders and loose calendar appointments no longer work as complexity and risks increase. A CLM system shifts the way of working from reactive 'firefighting' to proactive control:</p>
+<table><thead><tr><th>Function</th><th>Without an application</th><th>With an application</th></tr></thead><tbody>
+<tr><td><strong>Notice periods</strong></td><td>Deadlines are missed → tacit renewals</td><td>Automatic alerts 3–6 months in advance</td></tr>
+<tr><td><strong>Documentation</strong></td><td>Scattered across mailboxes and drives, context gets lost</td><td>One <em>single source of truth</em>: contract, addenda, SLA, DPIA, negotiation history</td></tr>
+<tr><td><strong>Reporting</strong></td><td>Static Excel lists, error-prone</td><td>Dynamic dashboards: spend per supplier, expiring contracts, SLA performance</td></tr>
+<tr><td><strong>Compliance</strong></td><td>No audit trail</td><td>Recorded who approved or changed what, and when</td></tr>
+</tbody></table>
+<blockquote><p><strong>The core:</strong> A CLM application takes contracts out of the sphere of <em>administration</em> and brings them to <em>steering</em>. The routine jobs (searching, reminding, checking) are automated — so the contract manager spends their time on what really adds value: optimising the supplier relationship and achieving strategic goals.</p></blockquote>]]></field>
+    </record>
+    <record id="slide_theorie_12" model="slide.slide">
+        <field name="name">Steering on performance: KPIs and dashboard</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="category_id" ref="section_theorie"/>
+        <field name="slide_category">article</field>
+        <field name="sequence">14</field>
+        <field name="is_published" eval="True"/>
+        <field name="html_content"><![CDATA[<p>To measure is to know. Use objective <strong>KPIs</strong> (number of incidents, milestones achieved, complaints) as well as subjective aspects (collaboration). Carry out at least an <strong>annual supplier assessment</strong>.</p>
+<h3>The six steering elements on a contract management dashboard</h3>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>What you monitor</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Quality</strong></td>
+<td>KPI scores, supplier assessment</td>
+</tr>
+<tr>
+<td><strong>Money</strong></td>
+<td>Spend, indexation, budget vs. actual</td>
+</tr>
+<tr>
+<td><strong>Risks</strong></td>
+<td>Risk signals, external developments</td>
+</tr>
+<tr>
+<td><strong>Organisation</strong></td>
+<td>Roles, contact persons, stakeholders</td>
+</tr>
+<tr>
+<td><strong>Information</strong></td>
+<td>Documents, news, AI analysis</td>
+</tr>
+<tr>
+<td><strong>Time</strong></td>
+<td>End date, notice period, evaluation moments</td>
+</tr>
+</tbody></table>
+<h3>Do's — what works</h3>
+<table>
+<thead>
+<tr>
+<th>Subject</th>
+<th>Do</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Starting contract administration</strong></td>
+<td>Start small: choose a manageable scope (e.g. only contracts tendered at European level)</td>
+</tr>
+<tr>
+<td><strong>Support</strong></td>
+<td>Get a sponsor in management — without support from above it will not work</td>
+</tr>
+<tr>
+<td><strong>System</strong></td>
+<td>Set reminders for notice periods and evaluation moments</td>
+</tr>
+<tr>
+<td><strong>Roles</strong></td>
+<td>Involve the contract manager already when the contract is being drawn up</td>
+</tr>
+<tr>
+<td><strong>KPIs</strong></td>
+<td>Start with few KPIs — better three that are really measured than ten that exist on paper</td>
+</tr>
+<tr>
+<td><strong>Contract manager</strong></td>
+<td>Choose someone with subject-matter knowledge, not necessarily a buyer or lawyer</td>
+</tr>
+</tbody></table>
+<h3>Don'ts — common mistakes</h3>
+<table>
+<thead>
+<tr>
+<th>Subject</th>
+<th>Don't</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>System</strong></td>
+<td>Set up too many mandatory fields — employees drop out and the system becomes unreliable</td>
+</tr>
+<tr>
+<td><strong>Scope</strong></td>
+<td>Apply contract management to all contracts — focus on the contracts with the most impact</td>
+</tr>
+<tr>
+<td><strong>Timing</strong></td>
+<td>Only start contract management after closing the deal — by then you are already too late</td>
+</tr>
+<tr>
+<td><strong>Process</strong></td>
+<td>Make it a purely legal or administrative process — it is about steering on performance</td>
+</tr>
+<tr>
+<td><strong>Integrations</strong></td>
+<td>Connect everything at once — do it step by step</td>
+</tr>
+</tbody></table>
+<hr>]]></field>
+    </record>
+    <record id="survey_a" model="survey.survey">
+        <field name="title">Knowledge test – Part 1 (Theory)</field>
+        <field name="description">Answer all questions. You need at least 75% correct to receive the certificate of participation.</field>
+        <field name="scoring_type">scoring_with_answers</field>
+        <field name="scoring_success_min">75.0</field>
+        <field name="certification" eval="True"/>
+        <field name="certification_report_layout">modern_purple</field>
+        <field name="questions_layout">page_per_question</field>
+        <field name="access_mode">public</field>
+        <field name="users_login_required" eval="True"/>
+        <field name="is_attempts_limited" eval="False"/>
+    </record>
+    <record id="question_37" model="survey.question">
+        <field name="survey_id" ref="survey_a"/>
+        <field name="sequence">1</field>
+        <field name="title">What makes a business contract legally binding?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_37_1" model="survey.question.answer">
+        <field name="question_id" ref="question_37"/>
+        <field name="sequence">1</field>
+        <field name="value">It must always be drawn up by a notary</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_37_2" model="survey.question.answer">
+        <field name="question_id" ref="question_37"/>
+        <field name="sequence">2</field>
+        <field name="value">It is an official, written agreement that records obligations, agreements and rights and is signed by both parties</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_37_3" model="survey.question.answer">
+        <field name="question_id" ref="question_37"/>
+        <field name="sequence">3</field>
+        <field name="value">It must be valid for at least five years</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_37_4" model="survey.question.answer">
+        <field name="question_id" ref="question_37"/>
+        <field name="sequence">4</field>
+        <field name="value">It only becomes valid after approval by the Chamber of Commerce</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_38" model="survey.question">
+        <field name="survey_id" ref="survey_a"/>
+        <field name="sequence">2</field>
+        <field name="title">What is the biggest risk if you do not apply active contract management after signing?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_38_1" model="survey.question.answer">
+        <field name="question_id" ref="question_38"/>
+        <field name="sequence">1</field>
+        <field name="value">Suppliers automatically ask for lower prices</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_38_2" model="survey.question.answer">
+        <field name="question_id" ref="question_38"/>
+        <field name="sequence">2</field>
+        <field name="value">Contracts disappear into "a drawer" — tacit renewals, unmet agreements and unnecessary costs are missed</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_38_3" model="survey.question.answer">
+        <field name="question_id" ref="question_38"/>
+        <field name="sequence">3</field>
+        <field name="value">Employees can no longer change the contract</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_38_4" model="survey.question.answer">
+        <field name="question_id" ref="question_38"/>
+        <field name="sequence">4</field>
+        <field name="value">The contract automatically loses its validity after one year</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_39" model="survey.question">
+        <field name="survey_id" ref="survey_a"/>
+        <field name="sequence">3</field>
+        <field name="title">Which elements must absolutely be in every business contract?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_39_1" model="survey.question.answer">
+        <field name="question_id" ref="question_39"/>
+        <field name="sequence">1</field>
+        <field name="value">Only the price and the term</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_39_2" model="survey.question.answer">
+        <field name="question_id" ref="question_39"/>
+        <field name="sequence">2</field>
+        <field name="value">The name of the account manager and the project plan</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_39_3" model="survey.question.answer">
+        <field name="question_id" ref="question_39"/>
+        <field name="sequence">3</field>
+        <field name="value">Parties, performance/description, term, price, liability and termination rules</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_39_4" model="survey.question.answer">
+        <field name="question_id" ref="question_39"/>
+        <field name="sequence">4</field>
+        <field name="value">KPIs and SLAs are enough; legal elements are optional</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_35" model="survey.question">
+        <field name="survey_id" ref="survey_a"/>
+        <field name="sequence">4</field>
+        <field name="title">Which three activities does PIANOo distinguish in phase 3 (Executing the assignment) of the procurement process?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_35_1" model="survey.question.answer">
+        <field name="question_id" ref="question_35"/>
+        <field name="sequence">1</field>
+        <field name="value">Specifying, awarding and contracting</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_35_2" model="survey.question.answer">
+        <field name="question_id" ref="question_35"/>
+        <field name="sequence">2</field>
+        <field name="value">Contract administration, contract management and vendor management</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_35_3" model="survey.question.answer">
+        <field name="question_id" ref="question_35"/>
+        <field name="sequence">3</field>
+        <field name="value">Market consultation, selection and evaluation</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_35_4" model="survey.question.answer">
+        <field name="question_id" ref="question_35"/>
+        <field name="sequence">4</field>
+        <field name="value">Statement of needs, tendering and closing</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_1" model="survey.question">
+        <field name="survey_id" ref="survey_a"/>
+        <field name="sequence">5</field>
+        <field name="title">What is the most important difference between contract administration and contract management?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_1_1" model="survey.question.answer">
+        <field name="question_id" ref="question_1"/>
+        <field name="sequence">1</field>
+        <field name="value">Contract administration is for procurement, contract management for lawyers</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_1_2" model="survey.question.answer">
+        <field name="question_id" ref="question_1"/>
+        <field name="sequence">2</field>
+        <field name="value">Contract administration = recording/monitoring administratively; contract management = steering on compliance and performance</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_1_3" model="survey.question.answer">
+        <field name="question_id" ref="question_1"/>
+        <field name="sequence">3</field>
+        <field name="value">They mean the same thing</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_1_4" model="survey.question.answer">
+        <field name="question_id" ref="question_1"/>
+        <field name="sequence">4</field>
+        <field name="value">Contract management happens before signing, contract administration afterwards</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_2" model="survey.question">
+        <field name="survey_id" ref="survey_a"/>
+        <field name="sequence">6</field>
+        <field name="title">When do you use a framework agreement instead of a purchase order?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_2_1" model="survey.question.answer">
+        <field name="question_id" ref="question_2"/>
+        <field name="sequence">1</field>
+        <field name="value">For a one-off purchase with all details known</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_2_2" model="survey.question.answer">
+        <field name="question_id" ref="question_2"/>
+        <field name="sequence">2</field>
+        <field name="value">Only for European tenders</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_2_3" model="survey.question.answer">
+        <field name="question_id" ref="question_2"/>
+        <field name="sequence">3</field>
+        <field name="value">For regularly recurring purchases where the price/discounts are known but details (quantity/delivery date) are not yet</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_2_4" model="survey.question.answer">
+        <field name="question_id" ref="question_2"/>
+        <field name="sequence">4</field>
+        <field name="value">Never in government</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_26" model="survey.question">
+        <field name="survey_id" ref="survey_a"/>
+        <field name="sequence">7</field>
+        <field name="title">Which agreement is legally required when an external party processes personal data?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_26_1" model="survey.question.answer">
+        <field name="question_id" ref="question_26"/>
+        <field name="sequence">1</field>
+        <field name="value">Framework agreement</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_26_2" model="survey.question.answer">
+        <field name="question_id" ref="question_26"/>
+        <field name="sequence">2</field>
+        <field name="value">Data processing agreement (GDPR art. 28)</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_26_3" model="survey.question.answer">
+        <field name="question_id" ref="question_26"/>
+        <field name="sequence">3</field>
+        <field name="value">Service agreement</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_26_4" model="survey.question.answer">
+        <field name="question_id" ref="question_26"/>
+        <field name="sequence">4</field>
+        <field name="value">Concession agreement</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_8" model="survey.question">
+        <field name="survey_id" ref="survey_a"/>
+        <field name="sequence">8</field>
+        <field name="title">Why is a contract called a "living document"?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_8_1" model="survey.question.answer">
+        <field name="question_id" ref="question_8"/>
+        <field name="sequence">1</field>
+        <field name="value">Because it is stored digitally and always available</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_8_2" model="survey.question.answer">
+        <field name="question_id" ref="question_8"/>
+        <field name="sequence">2</field>
+        <field name="value">Because several users can edit it at the same time</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_8_3" model="survey.question.answer">
+        <field name="question_id" ref="question_8"/>
+        <field name="sequence">3</field>
+        <field name="value">Because the environment changes during the term and the contract has to move along with those changes</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_8_4" model="survey.question.answer">
+        <field name="question_id" ref="question_8"/>
+        <field name="sequence">4</field>
+        <field name="value">Because it renews automatically when the term ends</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_10" model="survey.question">
+        <field name="survey_id" ref="survey_a"/>
+        <field name="sequence">9</field>
+        <field name="title">What must happen in case of a material change to a contract tendered at European level?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_10_1" model="survey.question.answer">
+        <field name="question_id" ref="question_10"/>
+        <field name="sequence">1</field>
+        <field name="value">An addendum is enough, provided all parties agree</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_10_2" model="survey.question.answer">
+        <field name="question_id" ref="question_10"/>
+        <field name="sequence">2</field>
+        <field name="value">Nothing — the contracting authority may decide on its own</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_10_3" model="survey.question.answer">
+        <field name="question_id" ref="question_10"/>
+        <field name="sequence">3</field>
+        <field name="value">A new European tender must be held</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_10_4" model="survey.question.answer">
+        <field name="question_id" ref="question_10"/>
+        <field name="sequence">4</field>
+        <field name="value">The change is permitted as long as the added value stays below the EU threshold</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_28" model="survey.question">
+        <field name="survey_id" ref="survey_a"/>
+        <field name="sequence">10</field>
+        <field name="title">Which threshold applies to service contracts of a decentralised government body for a European tender (2026–2027)? (source: PIANOo)</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_28_1" model="survey.question.answer">
+        <field name="question_id" ref="question_28"/>
+        <field name="sequence">1</field>
+        <field name="value">€ 140,000 excl. VAT — central government</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_28_2" model="survey.question.answer">
+        <field name="question_id" ref="question_28"/>
+        <field name="sequence">2</field>
+        <field name="value">€ 221,000 excl. VAT — decentralised government</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_28_3" model="survey.question.answer">
+        <field name="question_id" ref="question_28"/>
+        <field name="sequence">3</field>
+        <field name="value">€ 5,404,000 excl. VAT — works contracts</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_28_4" model="survey.question.answer">
+        <field name="question_id" ref="question_28"/>
+        <field name="sequence">4</field>
+        <field name="value">€ 500,000 excl. VAT — no official threshold</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_21" model="survey.question">
+        <field name="survey_id" ref="survey_a"/>
+        <field name="sequence">11</field>
+        <field name="title">What is the main purpose of the Balanced Scorecard in contract management?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_21_1" model="survey.question.answer">
+        <field name="question_id" ref="question_21"/>
+        <field name="sequence">1</field>
+        <field name="value">Solely saving costs</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_21_2" model="survey.question.answer">
+        <field name="question_id" ref="question_21"/>
+        <field name="sequence">2</field>
+        <field name="value">Balancing financial and non-financial performance for a complete strategic picture</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_21_3" model="survey.question.answer">
+        <field name="question_id" ref="question_21"/>
+        <field name="sequence">3</field>
+        <field name="value">Closing contracts legally faster</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_21_4" model="survey.question.answer">
+        <field name="question_id" ref="question_21"/>
+        <field name="sequence">4</field>
+        <field name="value">Ranking suppliers by lowest price</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_22" model="survey.question">
+        <field name="survey_id" ref="survey_a"/>
+        <field name="sequence">12</field>
+        <field name="title">Which BSC perspective measures compliance with SLAs and supplier satisfaction?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_22_1" model="survey.question.answer">
+        <field name="question_id" ref="question_22"/>
+        <field name="sequence">1</field>
+        <field name="value">Financial — Cost efficiency</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_22_2" model="survey.question.answer">
+        <field name="question_id" ref="question_22"/>
+        <field name="sequence">2</field>
+        <field name="value">Internal Business Processes — Process optimisation</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_22_3" model="survey.question.answer">
+        <field name="question_id" ref="question_22"/>
+        <field name="sequence">3</field>
+        <field name="value">Customer &amp; Supplier — Relationship quality</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_22_4" model="survey.question.answer">
+        <field name="question_id" ref="question_22"/>
+        <field name="sequence">4</field>
+        <field name="value">Learning &amp; Growth — Future-proofing</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_23" model="survey.question">
+        <field name="survey_id" ref="survey_a"/>
+        <field name="sequence">13</field>
+        <field name="title">Which four perspectives make up the Balanced Scorecard as applied in the CLM app?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_23_1" model="survey.question.answer">
+        <field name="question_id" ref="question_23"/>
+        <field name="sequence">1</field>
+        <field name="value">Financial, Operational, Legal and Innovation</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_23_2" model="survey.question.answer">
+        <field name="question_id" ref="question_23"/>
+        <field name="sequence">2</field>
+        <field name="value">Financial, Customer &amp; Supplier, Internal Business Processes and Learning &amp; Growth</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_23_3" model="survey.question.answer">
+        <field name="question_id" ref="question_23"/>
+        <field name="sequence">3</field>
+        <field name="value">Strategy, Execution, Control and Evaluation</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_23_4" model="survey.question.answer">
+        <field name="question_id" ref="question_23"/>
+        <field name="sequence">4</field>
+        <field name="value">Costs, Quality, Risk and Growth</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_24" model="survey.question">
+        <field name="survey_id" ref="survey_a"/>
+        <field name="sequence">14</field>
+        <field name="title">Which BSC perspective focuses on training hours and adoption of new contract technology?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_24_1" model="survey.question.answer">
+        <field name="question_id" ref="question_24"/>
+        <field name="sequence">1</field>
+        <field name="value">Spend control</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_24_2" model="survey.question.answer">
+        <field name="question_id" ref="question_24"/>
+        <field name="sequence">2</field>
+        <field name="value">Supplier score</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_24_3" model="survey.question.answer">
+        <field name="question_id" ref="question_24"/>
+        <field name="sequence">3</field>
+        <field name="value">Risks</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_24_4" model="survey.question.answer">
+        <field name="question_id" ref="question_24"/>
+        <field name="sequence">4</field>
+        <field name="value">Learning &amp; Growth — Future-proofing</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="question_25" model="survey.question">
+        <field name="survey_id" ref="survey_a"/>
+        <field name="sequence">15</field>
+        <field name="title">What is the fundamental difference between traditional contract management and the BSC approach?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_25_1" model="survey.question.answer">
+        <field name="question_id" ref="question_25"/>
+        <field name="sequence">1</field>
+        <field name="value">Traditional contract management is faster to carry out</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_25_2" model="survey.question.answer">
+        <field name="question_id" ref="question_25"/>
+        <field name="sequence">2</field>
+        <field name="value">Traditional contract management focuses solely on costs; the BSC balances financial and non-financial value</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_25_3" model="survey.question.answer">
+        <field name="question_id" ref="question_25"/>
+        <field name="sequence">3</field>
+        <field name="value">The BSC is only meant for large organisations</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_25_4" model="survey.question.answer">
+        <field name="question_id" ref="question_25"/>
+        <field name="sequence">4</field>
+        <field name="value">There is no difference — both methods steer on the same KPIs</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_3" model="survey.question">
+        <field name="survey_id" ref="survey_a"/>
+        <field name="sequence">16</field>
+        <field name="title">From which maturity stage is it recommended to start with contract management?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_3_1" model="survey.question.answer">
+        <field name="question_id" ref="question_3"/>
+        <field name="sequence">1</field>
+        <field name="value">Stage 1</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_3_2" model="survey.question.answer">
+        <field name="question_id" ref="question_3"/>
+        <field name="sequence">2</field>
+        <field name="value">Stage 2</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_3_3" model="survey.question.answer">
+        <field name="question_id" ref="question_3"/>
+        <field name="sequence">3</field>
+        <field name="value">Stage 3</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_3_4" model="survey.question.answer">
+        <field name="question_id" ref="question_3"/>
+        <field name="sequence">4</field>
+        <field name="value">Stage 5</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_4" model="survey.question">
+        <field name="survey_id" ref="survey_a"/>
+        <field name="sequence">17</field>
+        <field name="title">Why is stage 3 the minimum target level for contract management?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_4_1" model="survey.question.answer">
+        <field name="question_id" ref="question_4"/>
+        <field name="sequence">1</field>
+        <field name="value">Stage 3 is legally required for all government contracts</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_4_2" model="survey.question.answer">
+        <field name="question_id" ref="question_4"/>
+        <field name="sequence">2</field>
+        <field name="value">Stage 3 has the most automation possibilities</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_4_3" model="survey.question.answer">
+        <field name="question_id" ref="question_4"/>
+        <field name="sequence">3</field>
+        <field name="value">From stage 3 you can secure contract compliance on municipality-wide framework contracts</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_4_4" model="survey.question.answer">
+        <field name="question_id" ref="question_4"/>
+        <field name="sequence">4</field>
+        <field name="value">Stage 3 is cheaper to carry out than stage 1 or 2</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_5" model="survey.question">
+        <field name="survey_id" ref="survey_a"/>
+        <field name="sequence">18</field>
+        <field name="title">Which five roles are there in contract and vendor management?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_5_1" model="survey.question.answer">
+        <field name="question_id" ref="question_5"/>
+        <field name="sequence">1</field>
+        <field name="value">Director, Manager, Administrator, Assistant and Intern</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_5_2" model="survey.question.answer">
+        <field name="question_id" ref="question_5"/>
+        <field name="sequence">2</field>
+        <field name="value">Contract owner, contract manager, service manager, contract administrator and process owner</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_5_3" model="survey.question.answer">
+        <field name="question_id" ref="question_5"/>
+        <field name="sequence">3</field>
+        <field name="value">Buyer, lawyer, controller, contract manager and IT administrator</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_5_4" model="survey.question.answer">
+        <field name="question_id" ref="question_5"/>
+        <field name="sequence">4</field>
+        <field name="value">Tenderer, awarder, supplier, contracting party and auditor</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_27" model="survey.question">
+        <field name="survey_id" ref="survey_a"/>
+        <field name="sequence">19</field>
+        <field name="title">What is the difference between the contract owner and the contract manager?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_27_1" model="survey.question.answer">
+        <field name="question_id" ref="question_27"/>
+        <field name="sequence">1</field>
+        <field name="value">There is no difference; they are synonyms</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_27_2" model="survey.question.answer">
+        <field name="question_id" ref="question_27"/>
+        <field name="sequence">2</field>
+        <field name="value">The contract owner is strategic (frameworks and escalations); the contract manager is operational (day-to-day management of agreements)</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_27_3" model="survey.question.answer">
+        <field name="question_id" ref="question_27"/>
+        <field name="sequence">3</field>
+        <field name="value">The contract manager is ultimately responsible; the contract owner supports</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_27_4" model="survey.question.answer">
+        <field name="question_id" ref="question_27"/>
+        <field name="sequence">4</field>
+        <field name="value">The contract owner only works in large organisations</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_6" model="survey.question">
+        <field name="survey_id" ref="survey_a"/>
+        <field name="sequence">20</field>
+        <field name="title">What is the biggest drawback of Excel for contract administration?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_6_1" model="survey.question.answer">
+        <field name="question_id" ref="question_6"/>
+        <field name="sequence">1</field>
+        <field name="value">It is too expensive</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_6_2" model="survey.question.answer">
+        <field name="question_id" ref="question_6"/>
+        <field name="sequence">2</field>
+        <field name="value">It lacks a reminder/alerting function</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_6_3" model="survey.question.answer">
+        <field name="question_id" ref="question_6"/>
+        <field name="sequence">3</field>
+        <field name="value">It cannot add up amounts</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_6_4" model="survey.question.answer">
+        <field name="question_id" ref="question_6"/>
+        <field name="sequence">4</field>
+        <field name="value">It is not GDPR-proof</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_7" model="survey.question">
+        <field name="survey_id" ref="survey_a"/>
+        <field name="sequence">21</field>
+        <field name="title">What is the risk of "too many mandatory fields" in a contract registration system?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_7_1" model="survey.question.answer">
+        <field name="question_id" ref="question_7"/>
+        <field name="sequence">1</field>
+        <field name="value">The licence becomes more expensive</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_7_2" model="survey.question.answer">
+        <field name="question_id" ref="question_7"/>
+        <field name="sequence">2</field>
+        <field name="value">Employees stop filling them in → the system becomes unreliable</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_7_3" model="survey.question.answer">
+        <field name="question_id" ref="question_7"/>
+        <field name="sequence">3</field>
+        <field name="value">The reports become too long</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_7_4" model="survey.question.answer">
+        <field name="question_id" ref="question_7"/>
+        <field name="sequence">4</field>
+        <field name="value">There is no risk</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_9" model="survey.question">
+        <field name="survey_id" ref="survey_a"/>
+        <field name="sequence">22</field>
+        <field name="title">Who is usually the best contract manager?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_9_1" model="survey.question.answer">
+        <field name="question_id" ref="question_9"/>
+        <field name="sequence">1</field>
+        <field name="value">The buyer</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_9_2" model="survey.question.answer">
+        <field name="question_id" ref="question_9"/>
+        <field name="sequence">2</field>
+        <field name="value">The lawyer</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_9_3" model="survey.question.answer">
+        <field name="question_id" ref="question_9"/>
+        <field name="sequence">3</field>
+        <field name="value">A subject specialist with the most knowledge of the content</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_9_4" model="survey.question.answer">
+        <field name="question_id" ref="question_9"/>
+        <field name="sequence">4</field>
+        <field name="value">The budget holder</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_11" model="survey.question">
+        <field name="survey_id" ref="survey_a"/>
+        <field name="sequence">23</field>
+        <field name="title">What are the two common ways to decide which contracts you will actively manage?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_11_1" model="survey.question.answer">
+        <field name="question_id" ref="question_11"/>
+        <field name="sequence">1</field>
+        <field name="value">Based on contract age and purchase price</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_11_2" model="survey.question.answer">
+        <field name="question_id" ref="question_11"/>
+        <field name="sequence">2</field>
+        <field name="value">Based on supplier name and contract duration</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_11_3" model="survey.question.answer">
+        <field name="question_id" ref="question_11"/>
+        <field name="sequence">3</field>
+        <field name="value">All contracts tendered at European level, plus classification via a risk matrix or the Kraljic matrix</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_11_4" model="survey.question.answer">
+        <field name="question_id" ref="question_11"/>
+        <field name="sequence">4</field>
+        <field name="value">Via the number of annexes and the complexity of the contract</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_12" model="survey.question">
+        <field name="survey_id" ref="survey_a"/>
+        <field name="sequence">24</field>
+        <field name="title">What is a drawback of the Kraljic matrix for a government organisation?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_12_1" model="survey.question.answer">
+        <field name="question_id" ref="question_12"/>
+        <field name="sequence">1</field>
+        <field name="value">It is too complicated</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_12_2" model="survey.question.answer">
+        <field name="question_id" ref="question_12"/>
+        <field name="sequence">2</field>
+        <field name="value">It was made for private parties and steers on profit/value, while a low-value contract can still have a big impact on citizens</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_12_3" model="survey.question.answer">
+        <field name="question_id" ref="question_12"/>
+        <field name="sequence">3</field>
+        <field name="value">It only works for IT contracts</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_12_4" model="survey.question.answer">
+        <field name="question_id" ref="question_12"/>
+        <field name="sequence">4</field>
+        <field name="value">It is prohibited in tenders</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_13" model="survey.question">
+        <field name="survey_id" ref="survey_a"/>
+        <field name="sequence">25</field>
+        <field name="title">Which six steering elements are fixed on the Portfolio Dashboard?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_13_1" model="survey.question.answer">
+        <field name="question_id" ref="question_13"/>
+        <field name="sequence">1</field>
+        <field name="value">Supplier, Contract, Budget, Planning, Quality and Status</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_13_2" model="survey.question.answer">
+        <field name="question_id" ref="question_13"/>
+        <field name="sequence">2</field>
+        <field name="value">Quality, Money, Risks, Organisation, Information and Time</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_13_3" model="survey.question.answer">
+        <field name="question_id" ref="question_13"/>
+        <field name="sequence">3</field>
+        <field name="value">Scope, Planning, Budget, Quality, Communication and Risks</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_13_4" model="survey.question.answer">
+        <field name="question_id" ref="question_13"/>
+        <field name="sequence">4</field>
+        <field name="value">Costs, Benefits, Risks, Opportunities, Goals and Results</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_29" model="survey.question">
+        <field name="survey_id" ref="survey_a"/>
+        <field name="sequence">26</field>
+        <field name="title">What is "value leakage" in the context of contract management?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_29_1" model="survey.question.answer">
+        <field name="question_id" ref="question_29"/>
+        <field name="sequence">1</field>
+        <field name="value">Confidential contract information leaking to third parties</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_29_2" model="survey.question.answer">
+        <field name="question_id" ref="question_29"/>
+        <field name="sequence">2</field>
+        <field name="value">Financial loss because you pay for unused licences, miss tacit renewals or fail to correct incorrect price indexations</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_29_3" model="survey.question.answer">
+        <field name="question_id" ref="question_29"/>
+        <field name="sequence">3</field>
+        <field name="value">The difference between the contract value and the actual market value</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_29_4" model="survey.question.answer">
+        <field name="question_id" ref="question_29"/>
+        <field name="sequence">4</field>
+        <field name="value">Loss of performance because suppliers deliver late</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_30" model="survey.question">
+        <field name="survey_id" ref="survey_a"/>
+        <field name="sequence">27</field>
+        <field name="title">Which EU directive makes organisations directly responsible for the security of their entire supply chain?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_30_1" model="survey.question.answer">
+        <field name="question_id" ref="question_30"/>
+        <field name="sequence">1</field>
+        <field name="value">GDPR</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_30_2" model="survey.question.answer">
+        <field name="question_id" ref="question_30"/>
+        <field name="sequence">2</field>
+        <field name="value">NIS2 directive</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_30_3" model="survey.question.answer">
+        <field name="question_id" ref="question_30"/>
+        <field name="sequence">3</field>
+        <field name="value">Dutch Public Procurement Act 2012</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_30_4" model="survey.question.answer">
+        <field name="question_id" ref="question_30"/>
+        <field name="sequence">4</field>
+        <field name="value">DORA regulation</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_31" model="survey.question">
+        <field name="survey_id" ref="survey_a"/>
+        <field name="sequence">28</field>
+        <field name="title">What advantage does a dedicated CLM application have over Excel and shared folders?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_31_1" model="survey.question.answer">
+        <field name="question_id" ref="question_31"/>
+        <field name="sequence">1</field>
+        <field name="value">It is cheaper to buy and maintain</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_31_2" model="survey.question.answer">
+        <field name="question_id" ref="question_31"/>
+        <field name="sequence">2</field>
+        <field name="value">Contracts are renewed automatically without intervention</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_31_3" model="survey.question.answer">
+        <field name="question_id" ref="question_31"/>
+        <field name="sequence">3</field>
+        <field name="value">Automatic alerts for notice periods and one central source for the contract, annexes and full history</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_31_4" model="survey.question.answer">
+        <field name="question_id" ref="question_31"/>
+        <field name="sequence">4</field>
+        <field name="value">Suppliers can make changes in the system themselves</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="slide_cert_a" model="slide.slide">
+        <field name="name">Knowledge test – Part 1 (Theory)</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="category_id" ref="section_theorie"/>
+        <field name="slide_category">certification</field>
+        <field name="survey_id" ref="survey_a"/>
+        <field name="sequence">15</field>
+        <field name="is_published" eval="True"/>
+    </record>
+    <record id="section_app" model="slide.slide">
+        <field name="name">Part 2 – In the app</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="is_category" eval="True"/>
+        <field name="sequence">16</field>
+    </record>
+    <record id="slide_app_00" model="slide.slide">
+        <field name="name">Introduction: the CLVM app at a glance</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="category_id" ref="section_app"/>
+        <field name="slide_category">article</field>
+        <field name="sequence">17</field>
+        <field name="is_published" eval="True"/>
+        <field name="html_content"><![CDATA[<h2>Welcome to part 2 — the CLVM app</h2>
+<p>In the theory part you learned the concepts behind contract administration and contract management. Now you will see how those concepts come back in the practice of the CLVM app.</p>
+
+<h3>The interface at a glance</h3>
+<p>The app consists of five main menus and one integrated AI assistant:</p>
+<ul>
+  <li><strong>Dashboard</strong> — your cockpit with a complete overview of all contracts, suppliers and KPIs on one screen.</li>
+  <li><strong>Contract administration</strong> — the list view of all contracts. Here you search, filter and manage contracts in bulk.</li>
+  <li><strong>Calendar</strong> — all contract moments (renewals, notice periods, evaluations) in a week or month view.</li>
+  <li><strong>Feature requests &amp; KPI evaluation</strong> — give feedback on the application and set KPI targets for supplier evaluations.</li>
+  <li><strong>Settings</strong> — users, roles and access management for your organisation.</li>
+  <li><strong>AI Lab</strong> — integrated throughout the app: import, summarise and analyse contracts with the help of artificial intelligence.</li>
+</ul>
+
+<h3>From contract to tabs</h3>
+<p>As soon as a contract has been created, it appears on the <strong>Dashboard</strong>. When you open the contract, you see a series of tabs with which you manage every aspect of the agreement:</p>
+<ul>
+  <li>Basic contract information, contractual agreements, supplier score, SLA, spend control, risks, communication and AI Lab.</li>
+</ul>
+<p>We cover each tab as a separate module in this training.</p>
+
+<h3>Managing contracts and suppliers effectively</h3>
+<p>By consulting the Dashboard every day, you always have <strong>at a glance</strong> insight into the health of your contract portfolio: which contracts are about to expire, which suppliers are underperforming and where action is needed. That is the core of what the CLVM app offers you.</p><p><br></p><p><img src="/clvm_academy/static/img/app-00-1.png" class="img-fluid" alt=""></p>]]></field>
+    </record>
+    <record id="slide_app_01" model="slide.slide">
+        <field name="name">Portfolio Dashboard: the overview</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="category_id" ref="section_app"/>
+        <field name="slide_category">article</field>
+        <field name="sequence">18</field>
+        <field name="is_published" eval="True"/>
+        <field name="html_content"><![CDATA[<p>The Portfolio Dashboard is your <span>daily control room</span> for all contracts together. The dashboard has six fixed steering elements (Quality · Money · Risks · Organisation · Information · Time) — you see all of them on this screen.</p><p><br></p><p><img src="/clvm_academy/static/img/app-01-1.png" class="img-fluid" alt=""></p><p><br></p><blockquote><p><strong>Key distinction:</strong> Contract administration screen = your administration (registering, bulk actions). Dashboard = your control room (monitoring, adjusting). Health indicator: <strong>Critical</strong> / <strong>Attention</strong> / <strong>Healthy</strong></p></blockquote><p>The health ring shows at a glance how many contracts need attention. This is the visual translation of <span>contract compliance</span>: are contracts in order, or are they slipping away?</p><ul><li><span>Critical</span> — the contract has a blocking deviation (e.g. no contract owner, expired without termination).</li><li><span>Attention</span> — a signal is present, but not yet blocking.</li><li><span>Healthy</span> — everything is in order.</li></ul><p>The health overview shows at a glance how mature the contract administration is. The more green contracts, the better the contract compliance.</p><h3>Expiring contracts</h3><p>Filters on contracts that expire within 30, 60, 90 or 120 days. The <span>reminder function</span> is the most appreciated function of any contract registration system — and the biggest drawback of Excel (which does not have this function).</p><h3>Importing contracts</h3><p>You can add new contracts in three ways:</p><ul><li><span>Manually</span> — create a new contract via the button at the top of the Contract administration screen.</li><li><span>Excel import</span> — upload a completed Excel template to load several contracts at once.</li><li><span>AI import</span> — upload an existing contract (PDF) and let the AI read out and fill in the fields automatically.</li></ul><p>The AI import recognises contract name, supplier, term, value and other key fields. Always check the extracted data before you save.</p><h3>Action items</h3><p>All open tasks, due dates and contract moments in one row. These are your priorities for this week. Work from top to bottom so you do not miss deadlines.</p><p>The action item list is the practical execution of <span>contract management</span>: someone must make sure that agreements become reality.</p><h3>Signals</h3><p>External risk signals on supplier name (news, financial risks). Supplier monitoring is part of mature contract management.</p><blockquote><p>A signal is information, not a decision. Judge for yourself whether it is relevant for your contract.</p></blockquote>]]></field>
+    </record>
+    <record id="slide_app_02" model="slide.slide">
+        <field name="name">Contract administration</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="category_id" ref="section_app"/>
+        <field name="slide_category">article</field>
+        <field name="sequence">19</field>
+        <field name="is_published" eval="True"/>
+        <field name="html_content"><![CDATA[<p>Every contract has a digital file in the CLM application. Here you keep all relevant documents in one central place: the contract itself, annexes, correspondence and amendment sheets.</p>
+<h2>Which documents belong in the file?</h2>
+<ul>
+<li><strong>Main contract</strong> (PDF or Word)</li>
+<li><strong>Annexes:</strong> SLA, price lists, technical specifications</li>
+<li><strong>Additions and amendment sheets</strong> (amendments)</li>
+<li><strong>Correspondence:</strong> formal letters, declarations of agreement</li>
+<li><strong>Evaluation reports</strong> and meeting minutes</li>
+</ul>
+<h2>AI indexing</h2>
+<p>Uploaded PDF files are indexed automatically by the AI assistant. Afterwards you can ask questions about the contract content in plain language: "What is the notice period?" or "Which penalty clause applies to late delivery?"</p>
+<blockquote><p>A complete digital file saves hours of searching and makes contract reviews considerably faster.</p></blockquote>]]></field>
+    </record>
+    <record id="slide_app_03" model="slide.slide">
+        <field name="name">B4 — Contract administration: the overview screen</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="category_id" ref="section_app"/>
+        <field name="slide_category">article</field>
+        <field name="sequence">20</field>
+        <field name="is_published" eval="True"/>
+        <field name="html_content"><![CDATA[<p>The <strong>Contract administration</strong> screen is your administrative workplace — here you register, filter and manage contracts in bulk. This is the first screen you open as a contract administrator.</p>
+<blockquote>
+<p><strong>Key distinction:</strong> Contract administration = administration and list management. Dashboard = control room per contract.</p>
+</blockquote>
+<h3>Status filters</h3>
+<p>At the top of the screen you filter on contract status:</p>
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Draft</strong></td>
+<td>Created but not yet active — complete and activate</td>
+</tr>
+<tr>
+<td><strong>Active</strong></td>
+<td>Running contract, within its term</td>
+</tr>
+<tr>
+<td><strong>In negotiation</strong></td>
+<td>Renegotiation or renewal talks in progress</td>
+</tr>
+<tr>
+<td><strong>Expired</strong></td>
+<td>End date has passed — action required (terminate or renew)</td>
+</tr>
+<tr>
+<td><strong>Terminated</strong></td>
+<td>Formally terminated, ends on the end date</td>
+</tr>
+<tr>
+<td><strong>Completed</strong></td>
+<td>Contract has ended and is administratively closed</td>
+</tr>
+</tbody></table>
+<h3>Signals at the top</h3>
+<p>The coloured counters show directly what needs attention:</p>
+<ul>
+<li><strong>Expires within 30 days</strong> — contracts that will expire soon; click through to the list</li>
+</ul>
+<h3>Three ways to add a contract</h3>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>When</th>
+<th>How</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>+ New contract</strong></td>
+<td>Enter manually, document not yet digital</td>
+<td>Fill in at least Contract title, Supplier and Total contract value. Complete the rest when you have time.</td>
+</tr>
+<tr>
+<td><strong>AI contract import</strong></td>
+<td>PDF or Word of the contract available</td>
+<td>At the top of the contract form: upload the document. Azure OpenAI reads it and fills in fields automatically (title, supplier, dates, values, stakeholders, annexes). Check before saving.</td>
+</tr>
+<tr>
+<td><strong>Import Excel</strong></td>
+<td>Migration from an existing contract list</td>
+<td>Click <strong>Import Excel</strong> and load a bulk list in one go.</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Recommendation:</strong> Use the AI import as much as possible. You save entry time and the contract is saved straight away with annexes that are available for AI analyses.</p>
+</blockquote>
+<h3>Bulk actions</h3>
+<p>Select several contracts with the checkboxes to:</p>
+<ul>
+<li><strong>Change status</strong> — e.g. set all expired contracts to "Completed" in one go</li>
+<li><strong>Delete</strong> — clean up several test contracts at once</li>
+</ul>
+<h3>Searching</h3>
+<p>The search bar searches simultaneously on title, contract number, supplier, status and type — type partial text to filter quickly.</p><p><br></p><p><img src="/clvm_academy/static/img/app-03-1.png" class="img-fluid" alt=""></p>]]></field>
+    </record>
+    <record id="slide_app_04" model="slide.slide">
+        <field name="name">B5 — Documents: the contract file</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="category_id" ref="section_app"/>
+        <field name="slide_category">article</field>
+        <field name="sequence">21</field>
+        <field name="is_published" eval="True"/>
+        <field name="html_content"><![CDATA[<p>The <strong>Documents tab</strong> is the central storage for all files that belong to this contract. A complete file is a hard requirement for contract compliance — only when there are annexes does the annexes indicator turn green in the health indicator.</p>
+<h3>What do you upload here?</h3>
+<p>Everything that belongs to the contract:</p>
+<table>
+<thead>
+<tr>
+<th>File type</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Signed contract</strong></td>
+<td>PDF of the signed agreement</td>
+</tr>
+<tr>
+<td><strong>Addenda</strong></td>
+<td>Changes and additions to the base contract</td>
+</tr>
+<tr>
+<td><strong>SLA</strong></td>
+<td>Attached Service Level Agreement as a separate document</td>
+</tr>
+<tr>
+<td><strong>Data processing agreement</strong></td>
+<td>GDPR requirement when processing personal data</td>
+</tr>
+<tr>
+<td><strong>DPIA</strong></td>
+<td>Data Protection Impact Assessment</td>
+</tr>
+<tr>
+<td><strong>Quotations</strong></td>
+<td>Winning quotation as justification</td>
+</tr>
+<tr>
+<td><strong>Other annexes</strong></td>
+<td>Drawings, specifications, certificates, reports</td>
+</tr>
+</tbody></table>
+<h3>How does uploading work?</h3>
+<p>Click <strong>+ Add attachment</strong> and select one or more files. Supported formats: PDF, Word, images and other files. After saving, files are stored securely in your organisation's cloud storage (separated per tenant).</p>
+<h3>AI indexing</h3>
+<p><strong>PDF and Word files</strong> are automatically indexed for AI analyses after upload. This means the AI functions (such as Contract analysis and Search attachments) can consult the content of these documents. You can also start indexing manually via the button on the tab.</p>
+<blockquote>
+<p>Tip: always upload the signed contract as a PDF — that way the AI can search the contract content and compare it with standard documents.</p>
+</blockquote>
+<h3>Link with the health indicator</h3>
+<p>A contract without annexes scores red on the annexes indicator in the health status. Make sure that at least the signed contract has been uploaded to get the health to green.</p>
+<hr>
+<h3>Quick reference</h3>
+<table>
+<thead>
+<tr>
+<th>I want to…</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>See which contracts need attention</td>
+<td>Portfolio Dashboard → Health</td>
+</tr>
+<tr>
+<td>Contracts that expire soon</td>
+<td>Portfolio Dashboard → Expiring contracts</td>
+</tr>
+<tr>
+<td>Terminate or renew a contract + letter</td>
+<td>Contract administration → Terminate/Renew</td>
+</tr>
+<tr>
+<td>Filter all contracts by status</td>
+<td>Contract administration → status filter</td>
+</tr>
+<tr>
+<td>Change the status of several contracts at once</td>
+<td>Contract administration → select → Change status</td>
+</tr>
+<tr>
+<td>Import contracts from Excel</td>
+<td>Contract administration → Import Excel</td>
+</tr>
+<tr>
+<td>See all upcoming contract moments on a timeline</td>
+<td>Calendar</td>
+</tr>
+<tr>
+<td>Plan a task or action on a date</td>
+<td>Calendar → click on a date</td>
+</tr>
+<tr>
+<td>Set contacts and Kraljic</td>
+<td>Dashboard → contract → Basic contract information</td>
+</tr>
+<tr>
+<td>Record KPIs and assessments</td>
+<td>Dashboard → contract → Supplier score</td>
+</tr>
+<tr>
+<td>Record SLA agreements</td>
+<td>Dashboard → contract → SLA</td>
+</tr>
+<tr>
+<td>Monitor budget and indexation</td>
+<td>Dashboard → contract → Spend control</td>
+</tr>
+<tr>
+<td>Register risks</td>
+<td>Dashboard → contract → Risks</td>
+</tr>
+<tr>
+<td>Record meeting minutes</td>
+<td>Dashboard → contract → Communication</td>
+</tr>
+<tr>
+<td>AI analysis of this contract</td>
+<td>Dashboard → contract → AI Lab</td>
+</tr>
+<tr>
+<td>Manage users and roles</td>
+<td>Users and Access</td>
+</tr>
+</tbody></table>]]></field>
+    </record>
+    <record id="slide_app_05" model="slide.slide">
+        <field name="name">Contractual agreements</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="category_id" ref="section_app"/>
+        <field name="slide_category">article</field>
+        <field name="sequence">22</field>
+        <field name="is_published" eval="True"/>
+        <field name="html_content"><![CDATA[<p>On this tab you record <strong>what you steer on</strong> during the term. This is the core of contract management: not looking only afterwards, but throughout the ride.</p>
+<h3>Scope</h3>
+<p>What is and is not within this contract? The scope describes what the agreement was concluded for: the subject, the reach and the limits of the service. A clear scope prevents discussion about who is responsible for what.</p>
+<ul>
+<li>What exactly does the supplier deliver?</li>
+<li>What is explicitly outside the agreement?</li>
+<li>Are there geographical or organisational limits?</li>
+</ul>
+<h3>Deliverables</h3>
+<p>Components and performance to be delivered, with the associated deadlines. Think of:</p>
+<ul>
+<li>Annual certificates or reports</li>
+<li>Deliveries per project phase</li>
+<li>Periodic services (monthly, quarterly)</li>
+</ul>
+<p>Record per deliverable: what, when and in which format. This makes follow-up and evaluation concrete.</p>
+<h3>Evaluation agreements</h3>
+<p>Structure the consultation at three levels:</p>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Frequency</th>
+<th>Participants</th>
+<th>Subject</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Operational</strong></td>
+<td>Monthly</td>
+<td>Contract administrator + supplier's operational contact</td>
+<td>Progress, incidents, small bottlenecks</td>
+</tr>
+<tr>
+<td><strong>Tactical</strong></td>
+<td>Quarterly</td>
+<td>Contract manager + account manager</td>
+<td>KPI scores, improvement points, planning</td>
+</tr>
+<tr>
+<td><strong>Strategic</strong></td>
+<td>Annually</td>
+<td>Contract owner + supplier's management</td>
+<td>Relationship, innovation, contract renewal</td>
+</tr>
+</tbody></table>
+<p>Carry out a full supplier assessment at least once a year. This consultation structure ensures that adjustments are also made along the way.</p>
+<h3>Changes</h3>
+<p>You record contract changes (change requests) here. A change may relate to scope, price, term or delivery conditions. Each change request gets its own record with:</p>
+<ul>
+<li>Description of the change</li>
+<li>Date and reason</li>
+<li>Agreement of both parties</li>
+</ul>
+<blockquote>
+<p>A verbal agreement is not an agreement. Record every change in writing — the contract is leading.</p>
+</blockquote>
+<h3>Exit</h3>
+<p>Exit agreements describe how the agreement is ended and how the handover proceeds:</p>
+<ul>
+<li>Notice period and termination procedure</li>
+<li>Handover of data, systems or work</li>
+<li>Settlement of outstanding obligations</li>
+<li>Final settlement and archiving</li>
+</ul>
+<p>A good exit arrangement prevents you from still being dependent on the supplier when the contract ends.</p>
+<hr>]]></field>
+    </record>
+    <record id="slide_app_06" model="slide.slide">
+        <field name="name">Basic contract information</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="category_id" ref="section_app"/>
+        <field name="slide_category">article</field>
+        <field name="sequence">23</field>
+        <field name="is_published" eval="True"/>
+        <field name="html_content"><![CDATA[<p>This is the first tab on the <strong>contract worksheet</strong> (Dashboard → open a contract). Here you record the core identity of the contract.</p>
+<h3>Objectives</h3>
+<p>Text space for the contract objectives: what do you want to achieve with this contract? The objective is the compass when adjusting course — a contract is a living document that moves along with reality.</p>
+<h3>Contract relations</h3>
+<p>Coherence with other contracts and dependencies. Think of: the framework agreement this contract falls under, or a data processing agreement that goes with it.</p>
+<h3>Contacts</h3>
+<p>Internal and external contact details for this contract. These are the five roles from the theory (see Module 1 Theory):</p>
+<table>
+<thead>
+<tr>
+<th>Contact in the app</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Contract owner</td>
+<td>Ultimately responsible</td>
+</tr>
+<tr>
+<td>Contract and vendor manager</td>
+<td>Monitors and adjusts</td>
+</tr>
+<tr>
+<td>Budget holder</td>
+<td>Monitors budget and legitimacy</td>
+</tr>
+<tr>
+<td>Buyer (tender reference)</td>
+<td>Procedures and market knowledge</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>Make sure every contract has at least a <strong>contract owner</strong> filled in — without an owner the contract goes straight to "Critical" in the health indicator.</p>
+</blockquote>
+<h3>Mandatory fields at registration</h3>
+<p>In the app only three fields are mandatory when creating a contract:</p>
+<ul>
+<li><strong>Contract title</strong></li>
+<li><strong>Supplier</strong></li>
+<li><strong>Total contract value</strong></li>
+</ul>
+<p>The threshold is deliberately kept low. You complete the other fields where useful.</p>
+<h3>Kraljic classification</h3>
+<p>On this tab you also set the <strong>Kraljic classification</strong> (importance × supplier risk):</p>
+<table>
+<thead>
+<tr>
+<th>Classification</th>
+<th>Characteristics</th>
+<th>Approach</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Strategic</strong></td>
+<td>High importance + high risk</td>
+<td>Intensive contract management + KPIs</td>
+</tr>
+<tr>
+<td><strong>Leverage</strong></td>
+<td>High importance + low risk</td>
+<td>Steer on price/value</td>
+</tr>
+<tr>
+<td><strong>Bottleneck</strong></td>
+<td>Low importance + high risk</td>
+<td>Control the risk, look for alternatives</td>
+</tr>
+<tr>
+<td><strong>Routine</strong></td>
+<td>Low importance + low risk</td>
+<td>Minimal contract management</td>
+</tr>
+</tbody></table>
+<p>The Kraljic matrix is one of the two common methods to decide which contracts you will actively manage. Note: a low-value contract can still have a big impact on operations.</p><p><img src="/clvm_academy/static/img/app-06-1.png" class="img-fluid" alt=""></p>
+<hr>]]></field>
+    </record>
+    <record id="slide_app_07" model="slide.slide">
+        <field name="name">Supplier score</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="category_id" ref="section_app"/>
+        <field name="slide_category">article</field>
+        <field name="sequence">24</field>
+        <field name="is_published" eval="True"/>
+        <field name="html_content"><![CDATA[<p>Here you register <strong>KPI measurements</strong> and <strong>supplier assessments</strong> — the heart of contract management.</p>
+<h3>Recording KPIs</h3>
+<p>Good KPIs are:</p>
+<ul>
+<li><strong>Objectively measurable</strong> — number of incidents, response time, percentage of milestones achieved.</li>
+<li><strong>Agreed with the supplier</strong> — not devised unilaterally.</li>
+<li><strong>Limited in number</strong> — start with 3 to 5; too many KPIs lead to bureaucracy.</li>
+</ul>
+<h3>Inviting colleagues to evaluate</h3>
+<p>For a reliable supplier assessment, input from several stakeholders is essential. With the <strong>Send invitation</strong> button you can invite colleagues, internal customers or project leaders to give input anonymously and safely.</p>
+<ul>
+<li>The assessor receives a <strong>secure link</strong> — no account required.</li>
+<li>Feedback is <strong>anonymous</strong>: you see the average scores, not who filled in what.</li>
+<li>Submitted scores are <strong>processed automatically</strong> into the supplier score as soon as the assessor is done.</li>
+</ul>
+<h3>Assessment scores</h3>
+<p>After each evaluation moment you record the score. The app calculates the trend over time so you can see whether a supplier is improving or deteriorating.</p>
+<p>The supplier score is the quantitative basis for the dashboard element <strong>Quality</strong>.</p>
+<h3>Final assessment</h3>
+<p>At the end of the contract you draw up a final assessment and archive it in the contract file. This is input for any new tender.</p><p><br></p><p><img src="/clvm_academy/static/img/app-07-1.png" class="img-fluid" alt=""></p>]]></field>
+    </record>
+    <record id="slide_app_08" model="slide.slide">
+        <field name="name">SLA</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="category_id" ref="section_app"/>
+        <field name="slide_category">article</field>
+        <field name="sequence">25</field>
+        <field name="is_published" eval="True"/>
+        <field name="html_content"><![CDATA[<p>The SLA tab (Service Level Agreement) records the <strong>minimum performance levels</strong> the supplier must meet.</p>
+<h3>What do you record here?</h3>
+<ul>
+<li>Availability percentage (e.g. 99.5% uptime)</li>
+<li>Maximum recovery times for incidents (e.g. P1 resolved within 4 hours)</li>
+<li>Penalties for non-compliance (malus) and bonuses for exceeding targets (bonus)</li>
+</ul>
+<h3>Relation to Contractual agreements</h3>
+<p>An SLA is a formal part of the contract. The <strong>Contractual agreements</strong> tab is about the broader scope and evaluation structure; the <strong>SLA tab</strong> is about the measurable minimum limit.</p>
+<p>SLAs are particularly relevant for contracts with a big impact: to be managed intensively with KPIs, bonus/malus agreements and an SLA.</p><p><br></p><p><img src="/clvm_academy/static/img/app-08-1.png" class="img-fluid" alt=""></p>]]></field>
+    </record>
+    <record id="slide_app_09" model="slide.slide">
+        <field name="name">Spend control</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="category_id" ref="section_app"/>
+        <field name="slide_category">article</field>
+        <field name="sequence">26</field>
+        <field name="is_published" eval="True"/>
+        <field name="html_content"><![CDATA[<p>Here the <strong>controller role</strong> and the <strong>budget holder</strong> monitor the financial side of the contract. This is the dashboard element <strong>Money</strong>.</p>
+<h3>What do you see here?</h3>
+<ul>
+<li><strong>Contract value</strong> vs. <strong>actual spend</strong> — percentage of utilisation.</li>
+<li><strong>Recurring costs</strong> (monthly, annual) and <strong>one-off costs</strong> (implementation, licence).</li>
+<li><strong>Indexation type and percentage</strong> — automatic price adjustment per period.</li>
+<li><strong>Overspend signal</strong> — the app warns you if you are about to exceed the contract value.</li>
+</ul>
+<h3>Forecast</h3>
+<p>The forecast indicator calculates, based on the current spend pace, whether you will stay within the contract value.</p>
+<blockquote>
+<p>Tip: always fill in the annual costs at the start — then the app can make a reliable forecast.</p><p><br></p><p><img src="/clvm_academy/static/img/app-09-1.png" class="img-fluid" alt=""></p></blockquote>]]></field>
+    </record>
+    <record id="slide_app_10" model="slide.slide">
+        <field name="name">Risks</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="category_id" ref="section_app"/>
+        <field name="slide_category">article</field>
+        <field name="sequence">27</field>
+        <field name="is_published" eval="True"/>
+        <field name="html_content"><![CDATA[<p>Here you register <strong>contract risks</strong> and the associated control measures. This is the dashboard element <strong>Risks</strong>.</p>
+<h3>What do you record?</h3>
+<ul>
+<li>Description of the risk</li>
+<li>Likelihood (low / medium / high)</li>
+<li>Impact (low / medium / high)</li>
+<li>Measure to control the risk</li>
+<li>Owner of the measure</li>
+</ul>
+<h3>Link with Signals (portfolio)</h3>
+<p>External signals on the Portfolio Dashboard can be a reason to register a new risk here. From external signal → internal risk with measure is the active movement of contract management.</p><p><br></p><p><img src="/clvm_academy/static/img/app-10-1.png" class="img-fluid" alt=""></p>]]></field>
+    </record>
+    <record id="slide_app_11" model="slide.slide">
+        <field name="name">B12 — Calendar: planning and contract moments</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="category_id" ref="section_app"/>
+        <field name="slide_category">article</field>
+        <field name="sequence">28</field>
+        <field name="is_published" eval="True"/>
+        <field name="html_content"><![CDATA[<p>The <strong>Calendar</strong> shows all contract moments of all your contracts in one timeline. That way you see at a glance what is coming and can plan.</p>
+<h3>Which moments do you see?</h3>
+<table><thead><tr><th>Type</th><th>Colour</th><th>What</th></tr></thead><tbody>
+<tr><td><strong>End date</strong></td><td>Red</td><td>Contract expires — action needed</td></tr>
+<tr><td><strong>Start date</strong></td><td>Green</td><td>Contract starts</td></tr>
+<tr><td><strong>Renewal</strong></td><td>Orange</td><td>Renewal date or notice period</td></tr>
+<tr><td><strong>Meeting</strong></td><td>Purple</td><td>Planned evaluation meeting (operational / tactical / strategic)</td></tr>
+<tr><td><strong>Deliverable</strong></td><td>Indigo</td><td>Milestone or result to be delivered</td></tr>
+<tr><td><strong>Indexation</strong></td><td>Teal</td><td>Date of price adjustment</td></tr>
+<tr><td><strong>Tasks</strong></td><td>Grey</td><td>Manually added action items</td></tr>
+</tbody></table>
+<h3>Adding tasks from the calendar</h3>
+<p>You can create a task straight from the calendar (click a date → new item). Fill in: description, planning from/to, people involved, priority and status. That way you link an action to the right contract date.</p>
+<h3>View: week or month</h3>
+<p>Switch between week and month view. The week view shows more detail per day; the month view gives the big picture for planning and capacity.</p>
+<h3>Link with the Portfolio Dashboard</h3>
+<p>The action items and evaluation moments you record in the Dashboard appear automatically in the Calendar. The Calendar is therefore not a separate function — it is the timeline view of everything that is going on in your contracts.</p>]]></field>
+    </record>
+    <record id="slide_app_12" model="slide.slide">
+        <field name="name">Management and access</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="category_id" ref="section_app"/>
+        <field name="slide_category">article</field>
+        <field name="sequence">29</field>
+        <field name="is_published" eval="True"/>
+        <field name="html_content"><![CDATA[<p>The <strong>Users and Access</strong> screen is the working area of the <strong>application administrator</strong> — the fifth management role.</p>
+<p>Well-arranged authorisations are crucial: the right people must be able to see and edit the right contracts.</p>
+<h3>What does the application administrator do here?</h3>
+<ul>
+<li>Create users with a temporary password</li>
+<li>Assign roles (contract manager / budget holder / administrator / super admin)</li>
+<li>Arrange domain access per department or organisational unit</li>
+<li>Reset passwords and (de)activate users</li>
+<li>Manage custom roles</li>
+</ul>
+<h3>Roles in the app</h3>
+<table>
+<thead>
+<tr>
+<th>App role</th>
+<th>Responsibility</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Contract manager</strong></td>
+<td>Registration, administration and daily steering</td>
+</tr>
+<tr>
+<td><strong>Budget holder</strong></td>
+<td>Budget and legitimacy</td>
+</tr>
+<tr>
+<td><strong>Administrator</strong></td>
+<td>System, users and access</td>
+</tr>
+<tr>
+<td><strong>Super admin</strong></td>
+<td>Full rights</td>
+</tr>
+</tbody></table>
+<hr>]]></field>
+    </record>
+    <record id="survey_b" model="survey.survey">
+        <field name="title">Knowledge test – Part 2 (In the app)</field>
+        <field name="description">Answer all questions. You need at least 75% correct to receive the certificate of participation.</field>
+        <field name="scoring_type">scoring_with_answers</field>
+        <field name="scoring_success_min">75.0</field>
+        <field name="certification" eval="True"/>
+        <field name="certification_report_layout">modern_purple</field>
+        <field name="questions_layout">page_per_question</field>
+        <field name="access_mode">public</field>
+        <field name="users_login_required" eval="True"/>
+        <field name="is_attempts_limited" eval="False"/>
+    </record>
+    <record id="question_14" model="survey.question">
+        <field name="survey_id" ref="survey_b"/>
+        <field name="sequence">1</field>
+        <field name="title">Which screen do you use for administrative list management and bulk actions, and which for daily steering per contract?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_14_1" model="survey.question.answer">
+        <field name="question_id" ref="question_14"/>
+        <field name="sequence">1</field>
+        <field name="value">Dashboard for list management, Contract administration screen for daily steering</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_14_2" model="survey.question.answer">
+        <field name="question_id" ref="question_14"/>
+        <field name="sequence">2</field>
+        <field name="value">Both are equivalent — it does not matter which you use</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_14_3" model="survey.question.answer">
+        <field name="question_id" ref="question_14"/>
+        <field name="sequence">3</field>
+        <field name="value">Contract administration screen for administration and bulk actions, Dashboard for daily steering</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_14_4" model="survey.question.answer">
+        <field name="question_id" ref="question_14"/>
+        <field name="sequence">4</field>
+        <field name="value">The Reporting screen for list management, Dashboard for everything else</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_18" model="survey.question">
+        <field name="survey_id" ref="survey_b"/>
+        <field name="sequence">2</field>
+        <field name="title">How does the Portfolio Dashboard help to terminate or renew contracts on time?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_18_1" model="survey.question.answer">
+        <field name="question_id" ref="question_18"/>
+        <field name="sequence">1</field>
+        <field name="value">Via monthly e-mail reports with all expiry dates</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_18_2" model="survey.question.answer">
+        <field name="question_id" ref="question_18"/>
+        <field name="sequence">2</field>
+        <field name="value">Via the quick filter "Expiring contracts" (30/60/90/120 days) and generating a draft letter from Contract administration</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_18_3" model="survey.question.answer">
+        <field name="question_id" ref="question_18"/>
+        <field name="sequence">3</field>
+        <field name="value">The app automatically sends termination letters to the supplier</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_18_4" model="survey.question.answer">
+        <field name="question_id" ref="question_18"/>
+        <field name="sequence">4</field>
+        <field name="value">Via an external alerting system outside the app</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_15" model="survey.question">
+        <field name="survey_id" ref="survey_b"/>
+        <field name="sequence">3</field>
+        <field name="title">Which fields are mandatory in the app when creating a contract?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_15_1" model="survey.question.answer">
+        <field name="question_id" ref="question_15"/>
+        <field name="sequence">1</field>
+        <field name="value">All fields from the minimum list</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_15_2" model="survey.question.answer">
+        <field name="question_id" ref="question_15"/>
+        <field name="sequence">2</field>
+        <field name="value">Only Contract number</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_15_3" model="survey.question.answer">
+        <field name="question_id" ref="question_15"/>
+        <field name="sequence">3</field>
+        <field name="value">Contract title, Supplier and Total contract value</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_15_4" model="survey.question.answer">
+        <field name="question_id" ref="question_15"/>
+        <field name="sequence">4</field>
+        <field name="value">There are no mandatory fields</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_16" model="survey.question">
+        <field name="survey_id" ref="survey_b"/>
+        <field name="sequence">4</field>
+        <field name="title">On which tab in the Dashboard do you record the Kraljic classification?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_16_1" model="survey.question.answer">
+        <field name="question_id" ref="question_16"/>
+        <field name="sequence">1</field>
+        <field name="value">Spend control</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_16_2" model="survey.question.answer">
+        <field name="question_id" ref="question_16"/>
+        <field name="sequence">2</field>
+        <field name="value">Supplier score</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_16_3" model="survey.question.answer">
+        <field name="question_id" ref="question_16"/>
+        <field name="sequence">3</field>
+        <field name="value">Basic contract information</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_16_4" model="survey.question.answer">
+        <field name="question_id" ref="question_16"/>
+        <field name="sequence">4</field>
+        <field name="value">Documents</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_17" model="survey.question">
+        <field name="survey_id" ref="survey_b"/>
+        <field name="sequence">5</field>
+        <field name="title">On which tab do you register KPI measurements and supplier assessments?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_17_1" model="survey.question.answer">
+        <field name="question_id" ref="question_17"/>
+        <field name="sequence">1</field>
+        <field name="value">Supplier score</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_17_2" model="survey.question.answer">
+        <field name="question_id" ref="question_17"/>
+        <field name="sequence">2</field>
+        <field name="value">Contractual agreements</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_17_3" model="survey.question.answer">
+        <field name="question_id" ref="question_17"/>
+        <field name="sequence">3</field>
+        <field name="value">AI Analysis</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_17_4" model="survey.question.answer">
+        <field name="question_id" ref="question_17"/>
+        <field name="sequence">4</field>
+        <field name="value">Supplier news</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_19" model="survey.question">
+        <field name="survey_id" ref="survey_b"/>
+        <field name="sequence">6</field>
+        <field name="title">What is the golden rule when using the AI functions in the app?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_19_1" model="survey.question.answer">
+        <field name="question_id" ref="question_19"/>
+        <field name="sequence">1</field>
+        <field name="value">AI decides, the human checks afterwards</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_19_2" model="survey.question.answer">
+        <field name="question_id" ref="question_19"/>
+        <field name="sequence">2</field>
+        <field name="value">AI proposes, the human decides and checks before saving</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_19_3" model="survey.question.answer">
+        <field name="question_id" ref="question_19"/>
+        <field name="sequence">3</field>
+        <field name="value">AI may only be used by administrators</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_19_4" model="survey.question.answer">
+        <field name="question_id" ref="question_19"/>
+        <field name="sequence">4</field>
+        <field name="value">AI results do not need to be checked</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_20" model="survey.question">
+        <field name="survey_id" ref="survey_b"/>
+        <field name="sequence">7</field>
+        <field name="title">Which app role has the responsibility of "application administrator" and on which screen does it work?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_20_1" model="survey.question.answer">
+        <field name="question_id" ref="question_20"/>
+        <field name="sequence">1</field>
+        <field name="value">The contract manager, on the Portfolio Dashboard</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_20_2" model="survey.question.answer">
+        <field name="question_id" ref="question_20"/>
+        <field name="sequence">2</field>
+        <field name="value">The contract owner, on the Contract administration screen</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_20_3" model="survey.question.answer">
+        <field name="question_id" ref="question_20"/>
+        <field name="sequence">3</field>
+        <field name="value">The administrator / super admin, on the Users and Access screen</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_20_4" model="survey.question.answer">
+        <field name="question_id" ref="question_20"/>
+        <field name="sequence">4</field>
+        <field name="value">The buyer, on the Reporting screen</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_33" model="survey.question">
+        <field name="survey_id" ref="survey_b"/>
+        <field name="sequence">8</field>
+        <field name="title">What colour does an end-date event have in the Calendar?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_33_1" model="survey.question.answer">
+        <field name="question_id" ref="question_33"/>
+        <field name="sequence">1</field>
+        <field name="value">Green — contract starts</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_33_2" model="survey.question.answer">
+        <field name="question_id" ref="question_33"/>
+        <field name="sequence">2</field>
+        <field name="value">Purple — evaluation meeting planned</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_33_3" model="survey.question.answer">
+        <field name="question_id" ref="question_33"/>
+        <field name="sequence">3</field>
+        <field name="value">Orange — renewal date or notice period</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_33_4" model="survey.question.answer">
+        <field name="question_id" ref="question_33"/>
+        <field name="sequence">4</field>
+        <field name="value">Red — contract expires, action required</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="question_32" model="survey.question">
+        <field name="survey_id" ref="survey_b"/>
+        <field name="sequence">9</field>
+        <field name="title">You want to set ten expired contracts to "Completed" in one action. How do you do that in the Contract administration screen?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_32_1" model="survey.question.answer">
+        <field name="question_id" ref="question_32"/>
+        <field name="sequence">1</field>
+        <field name="value">Open each contract separately and change the status manually</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_32_2" model="survey.question.answer">
+        <field name="question_id" ref="question_32"/>
+        <field name="sequence">2</field>
+        <field name="value">Use the status filter "Expired", select the contracts and choose Bulk action → Change status</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_32_3" model="survey.question.answer">
+        <field name="question_id" ref="question_32"/>
+        <field name="sequence">3</field>
+        <field name="value">Go to the Portfolio Dashboard and use the health ring</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_32_4" model="survey.question.answer">
+        <field name="question_id" ref="question_32"/>
+        <field name="sequence">4</field>
+        <field name="value">Export to Excel, change the status and import again</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_34" model="survey.question">
+        <field name="survey_id" ref="survey_b"/>
+        <field name="sequence">10</field>
+        <field name="title">What happens to an uploaded PDF file in the Documents tab after the contract has been saved?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_34_1" model="survey.question.answer">
+        <field name="question_id" ref="question_34"/>
+        <field name="sequence">1</field>
+        <field name="value">Nothing — it is only stored as a download</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_34_2" model="survey.question.answer">
+        <field name="question_id" ref="question_34"/>
+        <field name="sequence">2</field>
+        <field name="value">It is indexed automatically so that AI functions can search the content</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_34_3" model="survey.question.answer">
+        <field name="question_id" ref="question_34"/>
+        <field name="sequence">3</field>
+        <field name="value">It is e-mailed to the contract owner for approval</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_34_4" model="survey.question.answer">
+        <field name="question_id" ref="question_34"/>
+        <field name="sequence">4</field>
+        <field name="value">It is converted to Word for editing</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="question_36" model="survey.question">
+        <field name="survey_id" ref="survey_b"/>
+        <field name="sequence">11</field>
+        <field name="title">Which three criteria does the CLM application describe for a good KPI in supplier evaluation?</field>
+        <field name="question_type">simple_choice</field>
+        <field name="constr_mandatory" eval="True"/>
+    </record>
+    <record id="answer_36_1" model="survey.question.answer">
+        <field name="question_id" ref="question_36"/>
+        <field name="sequence">1</field>
+        <field name="value">Subjective, determined unilaterally and as extensive as possible</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_36_2" model="survey.question.answer">
+        <field name="question_id" ref="question_36"/>
+        <field name="sequence">2</field>
+        <field name="value">Objectively measurable, agreed with the supplier and limited in number</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
+    </record>
+    <record id="answer_36_3" model="survey.question.answer">
+        <field name="question_id" ref="question_36"/>
+        <field name="sequence">3</field>
+        <field name="value">Only qualitative, always determined by the contract manager and revised annually</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="answer_36_4" model="survey.question.answer">
+        <field name="question_id" ref="question_36"/>
+        <field name="sequence">4</field>
+        <field name="value">Based on feeling, widely supported internally and at least 10 indicators</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
+    </record>
+    <record id="slide_cert_b" model="slide.slide">
+        <field name="name">Knowledge test – Part 2 (In the app)</field>
+        <field name="channel_id" ref="channel_academy"/>
+        <field name="category_id" ref="section_app"/>
+        <field name="slide_category">certification</field>
+        <field name="survey_id" ref="survey_b"/>
+        <field name="sequence">30</field>
+        <field name="is_published" eval="True"/>
+    </record>
+</data>
+</odoo>
