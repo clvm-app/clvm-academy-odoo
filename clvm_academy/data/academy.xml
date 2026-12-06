@@ -1657,35 +1657,19 @@
         <field name="sequence">16</field>
     </record>
     <record id="slide_app_00" model="slide.slide">
-        <field name="name">Introduction: the CLVM app at a glance</field>
+        <field name="name">Introduction: CLVM in Odoo at a glance</field>
         <field name="channel_id" ref="channel_academy"/>
         <field name="category_id" ref="section_app"/>
         <field name="slide_category">article</field>
         <field name="sequence">17</field>
         <field name="is_published" eval="True"/>
-        <field name="html_content"><![CDATA[<h2>Welcome to part 2 — the CLVM app</h2>
-<p>In the theory part you learned the concepts behind contract administration and contract management. Now you will see how those concepts come back in the practice of the CLVM app.</p>
-
-<h3>The interface at a glance</h3>
-<p>The app consists of five main menus and one integrated AI assistant:</p>
-<ul>
-  <li><strong>Dashboard</strong> — your cockpit with a complete overview of all contracts, suppliers and KPIs on one screen.</li>
-  <li><strong>Contract administration</strong> — the list view of all contracts. Here you search, filter and manage contracts in bulk.</li>
-  <li><strong>Calendar</strong> — all contract moments (renewals, notice periods, evaluations) in a week or month view.</li>
-  <li><strong>Feature requests &amp; KPI evaluation</strong> — give feedback on the application and set KPI targets for supplier evaluations.</li>
-  <li><strong>Settings</strong> — users, roles and access management for your organisation.</li>
-  <li><strong>AI Lab</strong> — integrated throughout the app: import, summarise and analyse contracts with the help of artificial intelligence.</li>
-</ul>
-
-<h3>From contract to tabs</h3>
-<p>As soon as a contract has been created, it appears on the <strong>Dashboard</strong>. When you open the contract, you see a series of tabs with which you manage every aspect of the agreement:</p>
-<ul>
-  <li>Basic contract information, contractual agreements, supplier score, SLA, spend control, risks, communication and AI Lab.</li>
-</ul>
-<p>We cover each tab as a separate module in this training.</p>
-
-<h3>Managing contracts and suppliers effectively</h3>
-<p>By consulting the Dashboard every day, you always have <strong>at a glance</strong> insight into the health of your contract portfolio: which contracts are about to expire, which suppliers are underperforming and where action is needed. That is the core of what the CLVM app offers you.</p><p><br></p><p><img src="/clvm_academy/static/img/app-00-1.png" class="img-fluid" alt=""></p>]]></field>
+        <field name="html_content"><![CDATA[<h3>Welcome to part 2 – the CLVM app in Odoo</h3>
+<p>In the theory part you learned the concepts behind contract administration and contract management. Now you will see how they return in the practice of the CLVM app, which runs inside Odoo.</p>
+<h3>The menus at a glance</h3>
+<ul><li><strong>Dashboard</strong> – your control room: all contracts, suppliers and signals on one screen.</li><li><strong>Calendar</strong> – every contract moment (start, end, renewal, meetings, deliverables, indexation) in one calendar.</li><li><strong>Follow-up</strong> – the work items and tasks that come out of your contracts.</li><li><strong>Reporting</strong> – the management overview, the portfolio overview, AI contract analysis and the log of AI requests.</li><li><strong>Contracts → Contract list</strong> – the register of all contracts, with search, filters and import.</li></ul>
+<h3>Three principles</h3>
+<ul><li><strong>Native Odoo.</strong> Contracts, suppliers, tasks and users are normal Odoo records. You search, filter, export and import them like anywhere else in Odoo.</li><li><strong>One contract dossier.</strong> Everything about a contract lives in one dossier: basics, agreements, performance, communication and documents.</li><li><strong>You stay in control.</strong> AI features are optional, off by default and explain what they send and where.</li></ul>
+<blockquote><p><strong>Tip:</strong> use the lessons below as a tour. Open the app in a second tab and follow along with a demo contract.</p></blockquote>]]></field>
     </record>
     <record id="slide_app_01" model="slide.slide">
         <field name="name">Portfolio Dashboard: the overview</field>
@@ -1694,244 +1678,86 @@
         <field name="slide_category">article</field>
         <field name="sequence">18</field>
         <field name="is_published" eval="True"/>
-        <field name="html_content"><![CDATA[<p>The Portfolio Dashboard is your <span>daily control room</span> for all contracts together. The dashboard has six fixed steering elements (Quality · Money · Risks · Organisation · Information · Time) — you see all of them on this screen.</p><p><br></p><p><img src="/clvm_academy/static/img/app-01-1.png" class="img-fluid" alt=""></p><p><br></p><blockquote><p><strong>Key distinction:</strong> Contract administration screen = your administration (registering, bulk actions). Dashboard = your control room (monitoring, adjusting). Health indicator: <strong>Critical</strong> / <strong>Attention</strong> / <strong>Healthy</strong></p></blockquote><p>The health ring shows at a glance how many contracts need attention. This is the visual translation of <span>contract compliance</span>: are contracts in order, or are they slipping away?</p><ul><li><span>Critical</span> — the contract has a blocking deviation (e.g. no contract owner, expired without termination).</li><li><span>Attention</span> — a signal is present, but not yet blocking.</li><li><span>Healthy</span> — everything is in order.</li></ul><p>The health overview shows at a glance how mature the contract administration is. The more green contracts, the better the contract compliance.</p><h3>Expiring contracts</h3><p>Filters on contracts that expire within 30, 60, 90 or 120 days. The <span>reminder function</span> is the most appreciated function of any contract registration system — and the biggest drawback of Excel (which does not have this function).</p><h3>Importing contracts</h3><p>You can add new contracts in three ways:</p><ul><li><span>Manually</span> — create a new contract via the button at the top of the Contract administration screen.</li><li><span>Excel import</span> — upload a completed Excel template to load several contracts at once.</li><li><span>AI import</span> — upload an existing contract (PDF) and let the AI read out and fill in the fields automatically.</li></ul><p>The AI import recognises contract name, supplier, term, value and other key fields. Always check the extracted data before you save.</p><h3>Action items</h3><p>All open tasks, due dates and contract moments in one row. These are your priorities for this week. Work from top to bottom so you do not miss deadlines.</p><p>The action item list is the practical execution of <span>contract management</span>: someone must make sure that agreements become reality.</p><h3>Signals</h3><p>External risk signals on supplier name (news, financial risks). Supplier monitoring is part of mature contract management.</p><blockquote><p>A signal is information, not a decision. Judge for yourself whether it is relevant for your contract.</p></blockquote>]]></field>
+        <field name="html_content"><![CDATA[<p>The Portfolio Dashboard is your <strong>daily control room</strong> for all contracts together.</p>
+<p><img src="/clvm_academy/static/img/odoo-dashboard.png" class="img-fluid" alt=""></p>
+<h3>What you see</h3>
+<ul><li><strong>Contract health</strong> – a ring that shows how many contracts are <em>Critical</em>, need <em>Attention</em> or are <em>Healthy</em>.</li><li><strong>Missing contract information</strong> – contracts whose file is incomplete.</li><li><strong>Expiring contracts</strong> – contracts that end or need a decision soon.</li><li><strong>Action items</strong> – open tasks that belong to your contracts.</li><li><strong>Contract type and categories</strong> – how your portfolio is spread.</li><li><strong>Signals</strong> – internal and external signals (for example news about a supplier) that may call for action.</li></ul>
+<h3>Filters and drill-down</h3>
+<p>Use the filters at the top to focus on a domain, type or owner, and <em>Clear filters</em> to return to the full portfolio. Click a contract to open it in the dashboard, then use the arrows to step through contracts. <em>Back to dashboard</em> returns you to the portfolio.</p>
+<blockquote><p><strong>Key distinction:</strong> the register is your administration (registering, bulk actions). The dashboard is your control room (monitoring, adjusting).</p></blockquote>]]></field>
     </record>
     <record id="slide_app_02" model="slide.slide">
-        <field name="name">Contract administration</field>
+        <field name="name">Contracts: the register</field>
         <field name="channel_id" ref="channel_academy"/>
         <field name="category_id" ref="section_app"/>
         <field name="slide_category">article</field>
         <field name="sequence">19</field>
         <field name="is_published" eval="True"/>
-        <field name="html_content"><![CDATA[<p>Every contract has a digital file in the CLM application. Here you keep all relevant documents in one central place: the contract itself, annexes, correspondence and amendment sheets.</p>
-<h2>Which documents belong in the file?</h2>
-<ul>
-<li><strong>Main contract</strong> (PDF or Word)</li>
-<li><strong>Annexes:</strong> SLA, price lists, technical specifications</li>
-<li><strong>Additions and amendment sheets</strong> (amendments)</li>
-<li><strong>Correspondence:</strong> formal letters, declarations of agreement</li>
-<li><strong>Evaluation reports</strong> and meeting minutes</li>
-</ul>
-<h2>AI indexing</h2>
-<p>Uploaded PDF files are indexed automatically by the AI assistant. Afterwards you can ask questions about the contract content in plain language: "What is the notice period?" or "Which penalty clause applies to late delivery?"</p>
-<blockquote><p>A complete digital file saves hours of searching and makes contract reviews considerably faster.</p></blockquote>]]></field>
+        <field name="html_content"><![CDATA[<p>The <strong>Contracts → Contract list</strong> menu is your administrative workplace: here you register, search and manage contracts in bulk. It is the first screen a contract administrator opens.</p>
+<h3>Views and filters</h3>
+<p>The register uses the normal Odoo list, kanban and search views. Filter on contract state:</p>
+<table><thead><tr><th>State</th><th>Meaning</th></tr></thead><tbody>
+<tr><td><strong>Draft</strong></td><td>Created but not active yet – complete it and activate</td></tr>
+<tr><td><strong>Active</strong></td><td>Running contract</td></tr>
+<tr><td><strong>Expired</strong></td><td>End date has passed</td></tr>
+<tr><td><strong>Terminated</strong></td><td>Ended before the end date</td></tr>
+</tbody></table>
+<p>You can also group by supplier, type or owner, and save your favourite filters.</p>
+<h3>Creating contracts</h3>
+<ul><li><strong>One by one</strong> with <em>New</em>: pick the supplier (a normal Odoo contact), the owner and the dates.</li><li><strong>In bulk</strong> with <em>Import</em>: download the CLVM contract import template, fill it in and upload it. Odoo checks the file before importing.</li><li><strong>Export</strong> works like everywhere in Odoo, so reports in Excel are one click away.</li></ul>
+<h3>Domains</h3>
+<p>Contracts are classified by <strong>domain</strong> (for example ICT and software, Facilities and maintenance, Construction and infrastructure). Domains are a catalog you can extend in the configuration, and they drive filters, reports and access.</p>
+<blockquote><p><strong>Key distinction:</strong> register = administration and list management. Dashboard = control room.</p></blockquote>]]></field>
     </record>
     <record id="slide_app_03" model="slide.slide">
-        <field name="name">B4 — Contract administration: the overview screen</field>
+        <field name="name">The contract dossier</field>
         <field name="channel_id" ref="channel_academy"/>
         <field name="category_id" ref="section_app"/>
         <field name="slide_category">article</field>
         <field name="sequence">20</field>
         <field name="is_published" eval="True"/>
-        <field name="html_content"><![CDATA[<p>The <strong>Contract administration</strong> screen is your administrative workplace — here you register, filter and manage contracts in bulk. This is the first screen you open as a contract administrator.</p>
-<blockquote>
-<p><strong>Key distinction:</strong> Contract administration = administration and list management. Dashboard = control room per contract.</p>
-</blockquote>
-<h3>Status filters</h3>
-<p>At the top of the screen you filter on contract status:</p>
-<table>
-<thead>
-<tr>
-<th>Status</th>
-<th>Meaning</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>Draft</strong></td>
-<td>Created but not yet active — complete and activate</td>
-</tr>
-<tr>
-<td><strong>Active</strong></td>
-<td>Running contract, within its term</td>
-</tr>
-<tr>
-<td><strong>In negotiation</strong></td>
-<td>Renegotiation or renewal talks in progress</td>
-</tr>
-<tr>
-<td><strong>Expired</strong></td>
-<td>End date has passed — action required (terminate or renew)</td>
-</tr>
-<tr>
-<td><strong>Terminated</strong></td>
-<td>Formally terminated, ends on the end date</td>
-</tr>
-<tr>
-<td><strong>Completed</strong></td>
-<td>Contract has ended and is administratively closed</td>
-</tr>
+        <field name="html_content"><![CDATA[<p>Every contract has one <strong>dossier</strong>. You open it from the dashboard or the register. It is the central place for everything you know about the agreement, organised in tabs:</p>
+<table><thead><tr><th>Tab</th><th>What it holds</th></tr></thead><tbody>
+<tr><td><strong>Basic contract information</strong></td><td>Objectives, relations, contacts, importance and supply risk</td></tr>
+<tr><td><strong>Contractual agreements</strong></td><td>Scope, deliverables, change requests and the meeting cycle</td></tr>
+<tr><td><strong>Spend control</strong></td><td>Periodic and one-off costs, forecast, actuals and indexation</td></tr>
+<tr><td><strong>SLA</strong></td><td>The measurable minimum service levels</td></tr>
+<tr><td><strong>Supplier score</strong></td><td>KPIs and supplier evaluations</td></tr>
+<tr><td><strong>Risks</strong></td><td>Contract risks and control measures</td></tr>
+<tr><td><strong>Communication</strong></td><td>Messages and agreements with the supplier</td></tr>
+<tr><td><strong>AI Lab</strong></td><td>Optional AI help with the contract documents</td></tr>
 </tbody></table>
-<h3>Signals at the top</h3>
-<p>The coloured counters show directly what needs attention:</p>
-<ul>
-<li><strong>Expires within 30 days</strong> — contracts that will expire soon; click through to the list</li>
-</ul>
-<h3>Three ways to add a contract</h3>
-<table>
-<thead>
-<tr>
-<th>Method</th>
-<th>When</th>
-<th>How</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>+ New contract</strong></td>
-<td>Enter manually, document not yet digital</td>
-<td>Fill in at least Contract title, Supplier and Total contract value. Complete the rest when you have time.</td>
-</tr>
-<tr>
-<td><strong>AI contract import</strong></td>
-<td>PDF or Word of the contract available</td>
-<td>At the top of the contract form: upload the document. Azure OpenAI reads it and fills in fields automatically (title, supplier, dates, values, stakeholders, annexes). Check before saving.</td>
-</tr>
-<tr>
-<td><strong>Import Excel</strong></td>
-<td>Migration from an existing contract list</td>
-<td>Click <strong>Import Excel</strong> and load a bulk list in one go.</td>
-</tr>
-</tbody></table>
-<blockquote>
-<p><strong>Recommendation:</strong> Use the AI import as much as possible. You save entry time and the contract is saved straight away with annexes that are available for AI analyses.</p>
-</blockquote>
-<h3>Bulk actions</h3>
-<p>Select several contracts with the checkboxes to:</p>
-<ul>
-<li><strong>Change status</strong> — e.g. set all expired contracts to "Completed" in one go</li>
-<li><strong>Delete</strong> — clean up several test contracts at once</li>
-</ul>
-<h3>Searching</h3>
-<p>The search bar searches simultaneously on title, contract number, supplier, status and type — type partial text to filter quickly.</p><p><br></p><p><img src="/clvm_academy/static/img/app-03-1.png" class="img-fluid" alt=""></p>]]></field>
+<p>The <strong>Master data</strong> button opens the contract record itself, with the contract number, supplier, owner, dates, attachments and the chatter.</p>
+<p><img src="/clvm_academy/static/img/odoo-dossier.png" class="img-fluid" alt=""></p>
+<h3>Why one dossier?</h3>
+<p>A contract manager who has to look in five systems steers late. With one dossier the whole picture is in front of you, and a colleague who takes over can see in minutes where the contract stands.</p>
+<h3>Chatter and history</h3>
+<p>Because contracts are normal Odoo records, changes and messages are logged in the <strong>chatter</strong>. You see who changed what and when, which supports audit and handover.</p>
+<blockquote><p><strong>Tip:</strong> a complete dossier makes the health indicator turn green. Missing information is shown on the dashboard. The tabs are covered one by one in the next lessons.</p></blockquote>]]></field>
     </record>
     <record id="slide_app_04" model="slide.slide">
-        <field name="name">B5 — Documents: the contract file</field>
+        <field name="name">Documents: the contract file</field>
         <field name="channel_id" ref="channel_academy"/>
         <field name="category_id" ref="section_app"/>
         <field name="slide_category">article</field>
         <field name="sequence">21</field>
         <field name="is_published" eval="True"/>
-        <field name="html_content"><![CDATA[<p>The <strong>Documents tab</strong> is the central storage for all files that belong to this contract. A complete file is a hard requirement for contract compliance — only when there are annexes does the annexes indicator turn green in the health indicator.</p>
-<h3>What do you upload here?</h3>
-<p>Everything that belongs to the contract:</p>
-<table>
-<thead>
-<tr>
-<th>File type</th>
-<th>Examples</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>Signed contract</strong></td>
-<td>PDF of the signed agreement</td>
-</tr>
-<tr>
-<td><strong>Addenda</strong></td>
-<td>Changes and additions to the base contract</td>
-</tr>
-<tr>
-<td><strong>SLA</strong></td>
-<td>Attached Service Level Agreement as a separate document</td>
-</tr>
-<tr>
-<td><strong>Data processing agreement</strong></td>
-<td>GDPR requirement when processing personal data</td>
-</tr>
-<tr>
-<td><strong>DPIA</strong></td>
-<td>Data Protection Impact Assessment</td>
-</tr>
-<tr>
-<td><strong>Quotations</strong></td>
-<td>Winning quotation as justification</td>
-</tr>
-<tr>
-<td><strong>Other annexes</strong></td>
-<td>Drawings, specifications, certificates, reports</td>
-</tr>
+        <field name="html_content"><![CDATA[<p>All files that belong to the contract are stored as attachments on the contract record (<strong>Master data</strong> button in the dossier). A complete file is a requirement for contract compliance, and the dashboard flags contracts whose file is incomplete.</p>
+<h3>What belongs in the file?</h3>
+<table><thead><tr><th>File type</th><th>Examples</th></tr></thead><tbody>
+<tr><td><strong>Signed contract</strong></td><td>PDF of the signed agreement</td></tr>
+<tr><td><strong>Addenda</strong></td><td>Changes and additions to the base contract</td></tr>
+<tr><td><strong>SLA</strong></td><td>A separate service level agreement</td></tr>
+<tr><td><strong>Annexes</strong></td><td>Price lists, technical specifications, data processing agreement</td></tr>
+<tr><td><strong>Correspondence</strong></td><td>Formal letters and declarations of agreement</td></tr>
+<tr><td><strong>Reports</strong></td><td>Evaluation reports and meeting minutes</td></tr>
 </tbody></table>
-<h3>How does uploading work?</h3>
-<p>Click <strong>+ Add attachment</strong> and select one or more files. Supported formats: PDF, Word, images and other files. After saving, files are stored securely in your organisation's cloud storage (separated per tenant).</p>
-<h3>AI indexing</h3>
-<p><strong>PDF and Word files</strong> are automatically indexed for AI analyses after upload. This means the AI functions (such as Contract analysis and Search attachments) can consult the content of these documents. You can also start indexing manually via the button on the tab.</p>
-<blockquote>
-<p>Tip: always upload the signed contract as a PDF — that way the AI can search the contract content and compare it with standard documents.</p>
-</blockquote>
-<h3>Link with the health indicator</h3>
-<p>A contract without annexes scores red on the annexes indicator in the health status. Make sure that at least the signed contract has been uploaded to get the health to green.</p>
-<hr>
-<h3>Quick reference</h3>
-<table>
-<thead>
-<tr>
-<th>I want to…</th>
-<th>Where</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>See which contracts need attention</td>
-<td>Portfolio Dashboard → Health</td>
-</tr>
-<tr>
-<td>Contracts that expire soon</td>
-<td>Portfolio Dashboard → Expiring contracts</td>
-</tr>
-<tr>
-<td>Terminate or renew a contract + letter</td>
-<td>Contract administration → Terminate/Renew</td>
-</tr>
-<tr>
-<td>Filter all contracts by status</td>
-<td>Contract administration → status filter</td>
-</tr>
-<tr>
-<td>Change the status of several contracts at once</td>
-<td>Contract administration → select → Change status</td>
-</tr>
-<tr>
-<td>Import contracts from Excel</td>
-<td>Contract administration → Import Excel</td>
-</tr>
-<tr>
-<td>See all upcoming contract moments on a timeline</td>
-<td>Calendar</td>
-</tr>
-<tr>
-<td>Plan a task or action on a date</td>
-<td>Calendar → click on a date</td>
-</tr>
-<tr>
-<td>Set contacts and Kraljic</td>
-<td>Dashboard → contract → Basic contract information</td>
-</tr>
-<tr>
-<td>Record KPIs and assessments</td>
-<td>Dashboard → contract → Supplier score</td>
-</tr>
-<tr>
-<td>Record SLA agreements</td>
-<td>Dashboard → contract → SLA</td>
-</tr>
-<tr>
-<td>Monitor budget and indexation</td>
-<td>Dashboard → contract → Spend control</td>
-</tr>
-<tr>
-<td>Register risks</td>
-<td>Dashboard → contract → Risks</td>
-</tr>
-<tr>
-<td>Record meeting minutes</td>
-<td>Dashboard → contract → Communication</td>
-</tr>
-<tr>
-<td>AI analysis of this contract</td>
-<td>Dashboard → contract → AI Lab</td>
-</tr>
-<tr>
-<td>Manage users and roles</td>
-<td>Users and Access</td>
-</tr>
-</tbody></table>]]></field>
+<p>Attachments are normal Odoo attachments, so you can upload, download and preview them like anywhere else.</p>
+<h3>AI summary (optional)</h3>
+<p>On the <em>Basic contract information</em> tab you can generate an <strong>AI contract summary</strong> of an uploaded document. This feature is optional and off by default. When enabled it needs an Azure OpenAI connection that your administrator sets up, and the app tells you what is sent before anything leaves your Odoo.</p>
+<h3>AI Lab and contract analysis (optional)</h3>
+<p>The <strong>AI Lab</strong> tab of the dossier, and <em>Reporting → Contract analysis (AI)</em>, let you pick a contract and one or more of its documents. You can ask questions, extract key data, run an analysis or compare two documents. Each request is logged under <em>AI Lab requests</em>, so you can see who asked what.</p>
+<blockquote><p><strong>Rule of thumb:</strong> AI helps you read faster. You remain responsible for what is in the contract.</p></blockquote>]]></field>
     </record>
     <record id="slide_app_05" model="slide.slide">
         <field name="name">Contractual agreements</field>
@@ -1940,73 +1766,22 @@
         <field name="slide_category">article</field>
         <field name="sequence">22</field>
         <field name="is_published" eval="True"/>
-        <field name="html_content"><![CDATA[<p>On this tab you record <strong>what you steer on</strong> during the term. This is the core of contract management: not looking only afterwards, but throughout the ride.</p>
+        <field name="html_content"><![CDATA[<p>The <strong>Contractual agreements</strong> tab records <strong>what you steer on</strong> during the term. This is the core of contract management: not only looking back afterwards, but steering throughout.</p>
 <h3>Scope</h3>
-<p>What is and is not within this contract? The scope describes what the agreement was concluded for: the subject, the reach and the limits of the service. A clear scope prevents discussion about who is responsible for what.</p>
-<ul>
-<li>What exactly does the supplier deliver?</li>
-<li>What is explicitly outside the agreement?</li>
-<li>Are there geographical or organisational limits?</li>
-</ul>
+<p>What is and is not within this contract? Describe the subject, the reach and the limits of the service, and list the <strong>scope items</strong> with a status and notes. A clear scope prevents discussion about who is responsible for what.</p>
 <h3>Deliverables</h3>
-<p>Components and performance to be delivered, with the associated deadlines. Think of:</p>
-<ul>
-<li>Annual certificates or reports</li>
-<li>Deliveries per project phase</li>
-<li>Periodic services (monthly, quarterly)</li>
-</ul>
-<p>Record per deliverable: what, when and in which format. This makes follow-up and evaluation concrete.</p>
-<h3>Evaluation agreements</h3>
-<p>Structure the consultation at three levels:</p>
-<table>
-<thead>
-<tr>
-<th>Level</th>
-<th>Frequency</th>
-<th>Participants</th>
-<th>Subject</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>Operational</strong></td>
-<td>Monthly</td>
-<td>Contract administrator + supplier's operational contact</td>
-<td>Progress, incidents, small bottlenecks</td>
-</tr>
-<tr>
-<td><strong>Tactical</strong></td>
-<td>Quarterly</td>
-<td>Contract manager + account manager</td>
-<td>KPI scores, improvement points, planning</td>
-</tr>
-<tr>
-<td><strong>Strategic</strong></td>
-<td>Annually</td>
-<td>Contract owner + supplier's management</td>
-<td>Relationship, innovation, contract renewal</td>
-</tr>
+<p>The products and services to be delivered, each with a type, a responsible person, a deadline or frequency. Deadlines appear in the calendar.</p>
+<h3>Change requests</h3>
+<p>Every change to the agreed contract gets a change number, a date, who requested it and its impact. This keeps the contract a <em>living document</em> with a traceable history.</p>
+<h3>Meeting cycle</h3>
+<p>Agree how often you meet the supplier and who takes part:</p>
+<table><thead><tr><th>Level</th><th>Focus</th></tr></thead><tbody>
+<tr><td><strong>Operational</strong></td><td>Day-to-day delivery and incidents</td></tr>
+<tr><td><strong>Tactical</strong></td><td>Performance, KPIs and improvements</td></tr>
+<tr><td><strong>Strategic</strong></td><td>Relationship, direction and renewal</td></tr>
 </tbody></table>
-<p>Carry out a full supplier assessment at least once a year. This consultation structure ensures that adjustments are also made along the way.</p>
-<h3>Changes</h3>
-<p>You record contract changes (change requests) here. A change may relate to scope, price, term or delivery conditions. Each change request gets its own record with:</p>
-<ul>
-<li>Description of the change</li>
-<li>Date and reason</li>
-<li>Agreement of both parties</li>
-</ul>
-<blockquote>
-<p>A verbal agreement is not an agreement. Record every change in writing — the contract is leading.</p>
-</blockquote>
-<h3>Exit</h3>
-<p>Exit agreements describe how the agreement is ended and how the handover proceeds:</p>
-<ul>
-<li>Notice period and termination procedure</li>
-<li>Handover of data, systems or work</li>
-<li>Settlement of outstanding obligations</li>
-<li>Final settlement and archiving</li>
-</ul>
-<p>A good exit arrangement prevents you from still being dependent on the supplier when the contract ends.</p>
-<hr>]]></field>
+<p>Record the number of meetings per year and the roles involved. The meetings show up in the calendar.</p>
+<blockquote><p><strong>Relation to the SLA:</strong> the agreements describe the broader scope and evaluation structure. The SLA (next lessons) holds the measurable minimum levels.</p></blockquote>]]></field>
     </record>
     <record id="slide_app_06" model="slide.slide">
         <field name="name">Basic contract information</field>
@@ -2015,109 +1790,40 @@
         <field name="slide_category">article</field>
         <field name="sequence">23</field>
         <field name="is_published" eval="True"/>
-        <field name="html_content"><![CDATA[<p>This is the first tab on the <strong>contract worksheet</strong> (Dashboard → open a contract). Here you record the core identity of the contract.</p>
+        <field name="html_content"><![CDATA[<p>The <strong>Basic contract information</strong> tab is where you record the core identity of the contract. Open any contract from the dashboard or the register.</p>
+<h3>Contract</h3>
+<p>Direction (are you buying or selling?), the contract number, the supplier, the owner and the notes. The supplier is a normal Odoo contact, so existing supplier data is reused.</p>
 <h3>Objectives</h3>
-<p>Text space for the contract objectives: what do you want to achieve with this contract? The objective is the compass when adjusting course — a contract is a living document that moves along with reality.</p>
+<p>What do you want to achieve with this contract? The objective is the compass when you adjust course.</p>
 <h3>Contract relations</h3>
-<p>Coherence with other contracts and dependencies. Think of: the framework agreement this contract falls under, or a data processing agreement that goes with it.</p>
+<p>Coherence with other contracts: the framework agreement this contract falls under, or the data processing agreement that goes with it.</p>
 <h3>Contacts</h3>
-<p>Internal and external contact details for this contract. These are the five roles from the theory (see Module 1 Theory):</p>
-<table>
-<thead>
-<tr>
-<th>Contact in the app</th>
-<th>Role</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>Contract owner</td>
-<td>Ultimately responsible</td>
-</tr>
-<tr>
-<td>Contract and vendor manager</td>
-<td>Monitors and adjusts</td>
-</tr>
-<tr>
-<td>Budget holder</td>
-<td>Monitors budget and legitimacy</td>
-</tr>
-<tr>
-<td>Buyer (tender reference)</td>
-<td>Procedures and market knowledge</td>
-</tr>
-</tbody></table>
-<blockquote>
-<p>Make sure every contract has at least a <strong>contract owner</strong> filled in — without an owner the contract goes straight to "Critical" in the health indicator.</p>
-</blockquote>
-<h3>Mandatory fields at registration</h3>
-<p>In the app only three fields are mandatory when creating a contract:</p>
-<ul>
-<li><strong>Contract title</strong></li>
-<li><strong>Supplier</strong></li>
-<li><strong>Total contract value</strong></li>
-</ul>
-<p>The threshold is deliberately kept low. You complete the other fields where useful.</p>
-<h3>Kraljic classification</h3>
-<p>On this tab you also set the <strong>Kraljic classification</strong> (importance × supplier risk):</p>
-<table>
-<thead>
-<tr>
-<th>Classification</th>
-<th>Characteristics</th>
-<th>Approach</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>Strategic</strong></td>
-<td>High importance + high risk</td>
-<td>Intensive contract management + KPIs</td>
-</tr>
-<tr>
-<td><strong>Leverage</strong></td>
-<td>High importance + low risk</td>
-<td>Steer on price/value</td>
-</tr>
-<tr>
-<td><strong>Bottleneck</strong></td>
-<td>Low importance + high risk</td>
-<td>Control the risk, look for alternatives</td>
-</tr>
-<tr>
-<td><strong>Routine</strong></td>
-<td>Low importance + low risk</td>
-<td>Minimal contract management</td>
-</tr>
-</tbody></table>
-<p>The Kraljic matrix is one of the two common methods to decide which contracts you will actively manage. Note: a low-value contract can still have a big impact on operations.</p><p><img src="/clvm_academy/static/img/app-06-1.png" class="img-fluid" alt=""></p>
-<hr>]]></field>
+<p>Internal and external contact details for the contract, with role, name, department, email and phone. These are the roles from the theory: contract manager, budget holder, administrator and the supplier counterparts.</p>
+<h3>Importance and supply risk</h3>
+<p>Two classifications help you decide how much management attention a contract deserves:</p>
+<ul><li><strong>Contract importance</strong> – how critical is this contract for the organisation?</li><li><strong>Supply risk</strong> – how hard is it to replace the supplier?</li></ul>
+<p>Together they give a classification result that you can use to decide how intensively you steer.</p>
+<blockquote><p><strong>Tip:</strong> start with the contracts that are both important and hard to replace. That is where good management pays off most.</p></blockquote>]]></field>
     </record>
     <record id="slide_app_07" model="slide.slide">
-        <field name="name">Supplier score</field>
+        <field name="name">Supplier performance: KPIs and evaluations</field>
         <field name="channel_id" ref="channel_academy"/>
         <field name="category_id" ref="section_app"/>
         <field name="slide_category">article</field>
         <field name="sequence">24</field>
         <field name="is_published" eval="True"/>
-        <field name="html_content"><![CDATA[<p>Here you register <strong>KPI measurements</strong> and <strong>supplier assessments</strong> — the heart of contract management.</p>
+        <field name="html_content"><![CDATA[<p>On the <strong>Supplier score</strong> tab you record <strong>KPI measurements</strong> and <strong>supplier evaluations</strong> – the heart of contract management.</p>
 <h3>Recording KPIs</h3>
 <p>Good KPIs are:</p>
-<ul>
-<li><strong>Objectively measurable</strong> — number of incidents, response time, percentage of milestones achieved.</li>
-<li><strong>Agreed with the supplier</strong> — not devised unilaterally.</li>
-<li><strong>Limited in number</strong> — start with 3 to 5; too many KPIs lead to bureaucracy.</li>
-</ul>
-<h3>Inviting colleagues to evaluate</h3>
-<p>For a reliable supplier assessment, input from several stakeholders is essential. With the <strong>Send invitation</strong> button you can invite colleagues, internal customers or project leaders to give input anonymously and safely.</p>
-<ul>
-<li>The assessor receives a <strong>secure link</strong> — no account required.</li>
-<li>Feedback is <strong>anonymous</strong>: you see the average scores, not who filled in what.</li>
-<li>Submitted scores are <strong>processed automatically</strong> into the supplier score as soon as the assessor is done.</li>
-</ul>
-<h3>Assessment scores</h3>
-<p>After each evaluation moment you record the score. The app calculates the trend over time so you can see whether a supplier is improving or deteriorating.</p>
-<p>The supplier score is the quantitative basis for the dashboard element <strong>Quality</strong>.</p>
-<h3>Final assessment</h3>
-<p>At the end of the contract you draw up a final assessment and archive it in the contract file. This is input for any new tender.</p><p><br></p><p><img src="/clvm_academy/static/img/app-07-1.png" class="img-fluid" alt=""></p>]]></field>
+<ul><li><strong>Objectively measurable</strong> – number of incidents, response time, percentage of milestones achieved.</li><li><strong>Agreed with the supplier</strong> – not devised unilaterally.</li><li><strong>Limited in number</strong> – start with three to five; too many KPIs lead to bureaucracy.</li></ul>
+<p>Each KPI has a category, a score and an explanation. Scores use a <strong>scale from 1 to 5</strong>, so every KPI and evaluation is comparable across contracts.</p>
+<h3>Supplier evaluation</h3>
+<p>An evaluation brings the KPI scores together into one judgment of the supplier. KPIs that have not been evaluated yet are listed separately, so nothing is forgotten.</p>
+<h3>Inviting colleagues</h3>
+<p>For a reliable assessment you need input from several stakeholders. With <strong>Invite stakeholder</strong> you invite colleagues to give their score and explanation. Their input is added to the evaluation, so the judgment does not rest on one person's opinion.</p>
+<h3>Use the result</h3>
+<p>Evaluation results feed the dashboard and the meeting cycle. Low scores are a reason to put a topic on the agenda of the next tactical meeting.</p>
+<blockquote><p><strong>Tip:</strong> evaluate at a fixed moment, for example before every tactical meeting, so you can see the trend.</p></blockquote>]]></field>
     </record>
     <record id="slide_app_08" model="slide.slide">
         <field name="name">SLA</field>
@@ -2126,36 +1832,33 @@
         <field name="slide_category">article</field>
         <field name="sequence">25</field>
         <field name="is_published" eval="True"/>
-        <field name="html_content"><![CDATA[<p>The SLA tab (Service Level Agreement) records the <strong>minimum performance levels</strong> the supplier must meet.</p>
-<h3>What do you record here?</h3>
-<ul>
-<li>Availability percentage (e.g. 99.5% uptime)</li>
-<li>Maximum recovery times for incidents (e.g. P1 resolved within 4 hours)</li>
-<li>Penalties for non-compliance (malus) and bonuses for exceeding targets (bonus)</li>
-</ul>
-<h3>Relation to Contractual agreements</h3>
-<p>An SLA is a formal part of the contract. The <strong>Contractual agreements</strong> tab is about the broader scope and evaluation structure; the <strong>SLA tab</strong> is about the measurable minimum limit.</p>
-<p>SLAs are particularly relevant for contracts with a big impact: to be managed intensively with KPIs, bonus/malus agreements and an SLA.</p><p><br></p><p><img src="/clvm_academy/static/img/app-08-1.png" class="img-fluid" alt=""></p>]]></field>
+        <field name="html_content"><![CDATA[<p>The <strong>SLA</strong> tab (Service Level Agreement) records the <strong>minimum performance levels</strong> the supplier must meet.</p>
+<h3>What do you record?</h3>
+<p>Each SLA line has a subject, the agreed <strong>standard</strong>, the <strong>actual</strong> result, a <strong>weight</strong> and notes. Examples:</p>
+<ul><li>Availability percentage (for example 99.5% uptime)</li><li>Maximum recovery time for incidents (for example priority 1 resolved within 4 hours)</li><li>Penalties for non-compliance (malus) and bonuses for exceeding targets</li></ul>
+<p>The <strong>result</strong> is calculated by comparing actual to standard, and the weight determines how much a line counts.</p>
+<h3>Relation to the agreements</h3>
+<p>An SLA is a formal part of the contract. The <em>Contractual agreements</em> tab describes the broader scope and evaluation structure; the <strong>SLA</strong> holds the measurable minimum limit.</p>
+<p>SLAs are particularly relevant for contracts with continuous services, such as hosting, cleaning or maintenance.</p>
+<h3>Use in practice</h3>
+<p>Update the actual values at the agreed interval. A line that misses its standard becomes visible, so you can discuss it with the supplier and, if the contract allows it, apply a malus.</p>
+<blockquote><p><strong>Rule of thumb:</strong> an SLA you do not measure is a promise you cannot enforce.</p></blockquote>]]></field>
     </record>
     <record id="slide_app_09" model="slide.slide">
-        <field name="name">Spend control</field>
+        <field name="name">Costs and indexation</field>
         <field name="channel_id" ref="channel_academy"/>
         <field name="category_id" ref="section_app"/>
         <field name="slide_category">article</field>
         <field name="sequence">26</field>
         <field name="is_published" eval="True"/>
-        <field name="html_content"><![CDATA[<p>Here the <strong>controller role</strong> and the <strong>budget holder</strong> monitor the financial side of the contract. This is the dashboard element <strong>Money</strong>.</p>
-<h3>What do you see here?</h3>
-<ul>
-<li><strong>Contract value</strong> vs. <strong>actual spend</strong> — percentage of utilisation.</li>
-<li><strong>Recurring costs</strong> (monthly, annual) and <strong>one-off costs</strong> (implementation, licence).</li>
-<li><strong>Indexation type and percentage</strong> — automatic price adjustment per period.</li>
-<li><strong>Overspend signal</strong> — the app warns you if you are about to exceed the contract value.</li>
-</ul>
-<h3>Forecast</h3>
-<p>The forecast indicator calculates, based on the current spend pace, whether you will stay within the contract value.</p>
-<blockquote>
-<p>Tip: always fill in the annual costs at the start — then the app can make a reliable forecast.</p><p><br></p><p><img src="/clvm_academy/static/img/app-09-1.png" class="img-fluid" alt=""></p></blockquote>]]></field>
+        <field name="html_content"><![CDATA[<p>The <strong>Spend control</strong> tab helps the <strong>controller</strong> and the <strong>budget holder</strong> monitor the financial side of the contract. This is the <em>Money</em> element of the dashboard.</p>
+<h3>What do you record?</h3>
+<ul><li><strong>Periodic costs</strong> – recurring amounts with a start date, an end date and an index percentage. The amount including indexation is calculated for you.</li><li><strong>One-off costs</strong> – implementation, licences or set-up.</li><li><strong>Forecast, actual costs and paid</strong> – so you see the <strong>difference</strong> between what you expected and what you spent.</li><li><strong>Broker markup</strong> – if a broker is involved, the markup is added to the total contract costs.</li><li><strong>Indexation periods</strong> – when and by how much prices are adjusted.</li></ul>
+<h3>Total contract costs</h3>
+<p>The total brings forecast and actuals together. A growing difference is an early warning that you are about to exceed the budget.</p>
+<h3>Link with accounting</h3>
+<p>CLVM stores contract costs, not invoices. Bookkeeping runs in your accounting system. The costs you register here are the basis for steering and reporting.</p>
+<blockquote><p><strong>Tip:</strong> put the indexation date in the calendar, then you can still discuss a price increase before it takes effect.</p></blockquote>]]></field>
     </record>
     <record id="slide_app_10" model="slide.slide">
         <field name="name">Risks</field>
@@ -2164,86 +1867,71 @@
         <field name="slide_category">article</field>
         <field name="sequence">27</field>
         <field name="is_published" eval="True"/>
-        <field name="html_content"><![CDATA[<p>Here you register <strong>contract risks</strong> and the associated control measures. This is the dashboard element <strong>Risks</strong>.</p>
+        <field name="html_content"><![CDATA[<p>On the <strong>Risks</strong> tab you register <strong>contract risks</strong> and the control measures that go with them. This is the <em>Risks</em> element of the dashboard.</p>
 <h3>What do you record?</h3>
-<ul>
-<li>Description of the risk</li>
-<li>Likelihood (low / medium / high)</li>
-<li>Impact (low / medium / high)</li>
-<li>Measure to control the risk</li>
-<li>Owner of the measure</li>
-</ul>
-<h3>Link with Signals (portfolio)</h3>
-<p>External signals on the Portfolio Dashboard can be a reason to register a new risk here. From external signal → internal risk with measure is the active movement of contract management.</p><p><br></p><p><img src="/clvm_academy/static/img/app-10-1.png" class="img-fluid" alt=""></p>]]></field>
+<table><thead><tr><th>Field</th><th>Meaning</th></tr></thead><tbody>
+<tr><td><strong>Risk</strong></td><td>Description of what could go wrong</td></tr>
+<tr><td><strong>Likelihood</strong></td><td>How likely is it?</td></tr>
+<tr><td><strong>Impact</strong></td><td>How serious would it be?</td></tr>
+<tr><td><strong>Risk rating</strong></td><td>The combination of likelihood and impact</td></tr>
+<tr><td><strong>Measure and owner</strong></td><td>What you do about it and who is responsible</td></tr>
+</tbody></table>
+<h3>Link with signals</h3>
+<p>Signals on the Portfolio Dashboard, such as news about a supplier, can be a reason to register a new risk here. Going from an external signal to an internal risk with a measure is the active movement of contract management.</p>
+<h3>Follow up with tasks</h3>
+<p>Turn a measure into a <strong>task</strong> that is assigned to an owner and shows up in <em>Follow-up</em> and in the calendar. That way a risk does not stay on paper.</p>
+<blockquote><p><strong>Tip:</strong> review the risks at every strategic meeting. A risk without an owner is only a worry.</p></blockquote>]]></field>
     </record>
     <record id="slide_app_11" model="slide.slide">
-        <field name="name">B12 — Calendar: planning and contract moments</field>
+        <field name="name">Calendar, tasks and follow-up</field>
         <field name="channel_id" ref="channel_academy"/>
         <field name="category_id" ref="section_app"/>
         <field name="slide_category">article</field>
         <field name="sequence">28</field>
         <field name="is_published" eval="True"/>
-        <field name="html_content"><![CDATA[<p>The <strong>Calendar</strong> shows all contract moments of all your contracts in one timeline. That way you see at a glance what is coming and can plan.</p>
-<h3>Which moments do you see?</h3>
-<table><thead><tr><th>Type</th><th>Colour</th><th>What</th></tr></thead><tbody>
-<tr><td><strong>End date</strong></td><td>Red</td><td>Contract expires — action needed</td></tr>
-<tr><td><strong>Start date</strong></td><td>Green</td><td>Contract starts</td></tr>
-<tr><td><strong>Renewal</strong></td><td>Orange</td><td>Renewal date or notice period</td></tr>
-<tr><td><strong>Meeting</strong></td><td>Purple</td><td>Planned evaluation meeting (operational / tactical / strategic)</td></tr>
-<tr><td><strong>Deliverable</strong></td><td>Indigo</td><td>Milestone or result to be delivered</td></tr>
-<tr><td><strong>Indexation</strong></td><td>Teal</td><td>Date of price adjustment</td></tr>
-<tr><td><strong>Tasks</strong></td><td>Grey</td><td>Manually added action items</td></tr>
+        <field name="html_content"><![CDATA[<h3>Calendar</h3>
+<p>The <strong>Calendar</strong> shows all contract moments of all your contracts in one timeline, in the standard Odoo calendar. That way you see at a glance what is coming.</p>
+<table><thead><tr><th>Type</th><th>What</th></tr></thead><tbody>
+<tr><td><strong>End date</strong></td><td>Contract expires – action needed</td></tr>
+<tr><td><strong>Start date</strong></td><td>Contract starts</td></tr>
+<tr><td><strong>Renewal</strong></td><td>Renewal date or notice period</td></tr>
+<tr><td><strong>Meeting</strong></td><td>Planned evaluation meeting (operational, tactical or strategic)</td></tr>
+<tr><td><strong>Deliverable</strong></td><td>Milestone or result to be delivered</td></tr>
+<tr><td><strong>Indexation</strong></td><td>Date of price adjustment</td></tr>
+<tr><td><strong>Task</strong></td><td>Manually added action item</td></tr>
 </tbody></table>
-<h3>Adding tasks from the calendar</h3>
-<p>You can create a task straight from the calendar (click a date → new item). Fill in: description, planning from/to, people involved, priority and status. That way you link an action to the right contract date.</p>
-<h3>View: week or month</h3>
-<p>Switch between week and month view. The week view shows more detail per day; the month view gives the big picture for planning and capacity.</p>
-<h3>Link with the Portfolio Dashboard</h3>
-<p>The action items and evaluation moments you record in the Dashboard appear automatically in the Calendar. The Calendar is therefore not a separate function — it is the timeline view of everything that is going on in your contracts.</p>]]></field>
+<p>Because it is the Odoo calendar, you can also see your own meetings next to your contract moments.</p>
+<h3>Follow-up</h3>
+<p>The <strong>Follow-up</strong> menu holds two lists:</p>
+<ul><li><strong>Contract work items</strong> – the action points that come out of your contracts.</li><li><strong>Tasks</strong> – normal Odoo project tasks linked to a contract, with an assignee, a deadline and a stage.</li></ul>
+<p>You can create a task from the calendar, from the dossier or from the dashboard. Readers can also modify tasks and meetings, so the whole team can keep the follow-up up to date.</p>
+<h3>Notice periods</h3>
+<p>The most expensive mistake in contract management is missing a notice period. Check the calendar every week and plan the decision <em>before</em> the notice date.</p>
+<blockquote><p><strong>Tip:</strong> subscribe to the tasks that matter to you so Odoo notifies you when something changes.</p></blockquote>]]></field>
     </record>
     <record id="slide_app_12" model="slide.slide">
-        <field name="name">Management and access</field>
+        <field name="name">Management, access and settings</field>
         <field name="channel_id" ref="channel_academy"/>
         <field name="category_id" ref="section_app"/>
         <field name="slide_category">article</field>
         <field name="sequence">29</field>
         <field name="is_published" eval="True"/>
-        <field name="html_content"><![CDATA[<p>The <strong>Users and Access</strong> screen is the working area of the <strong>application administrator</strong> — the fifth management role.</p>
-<p>Well-arranged authorisations are crucial: the right people must be able to see and edit the right contracts.</p>
-<h3>What does the application administrator do here?</h3>
-<ul>
-<li>Create users with a temporary password</li>
-<li>Assign roles (contract manager / budget holder / administrator / super admin)</li>
-<li>Arrange domain access per department or organisational unit</li>
-<li>Reset passwords and (de)activate users</li>
-<li>Manage custom roles</li>
-</ul>
-<h3>Roles in the app</h3>
-<table>
-<thead>
-<tr>
-<th>App role</th>
-<th>Responsibility</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>Contract manager</strong></td>
-<td>Registration, administration and daily steering</td>
-</tr>
-<tr>
-<td><strong>Budget holder</strong></td>
-<td>Budget and legitimacy</td>
-</tr>
-<tr>
-<td><strong>Administrator</strong></td>
-<td>System, users and access</td>
-</tr>
-<tr>
-<td><strong>Super admin</strong></td>
-<td>Full rights</td>
-</tr>
+        <field name="html_content"><![CDATA[<p>Access and configuration are the working area of the <strong>application administrator</strong>, the fifth management role.</p>
+<h3>Users and roles</h3>
+<p>CLVM uses standard Odoo users and three role levels, each including the one before it:</p>
+<table><thead><tr><th>Role</th><th>Can do</th></tr></thead><tbody>
+<tr><td><strong>CLVM Reader</strong></td><td>View contracts and follow up on tasks and meetings</td></tr>
+<tr><td><strong>CLVM Editor</strong></td><td>Also create and edit contracts and their dossier</td></tr>
+<tr><td><strong>CLVM Manager</strong></td><td>Also manage the configuration and the catalogs</td></tr>
 </tbody></table>
-<hr>]]></field>
+<p>You assign these roles on the Odoo user form. Contracts are separated per company, so multi-company setups keep their data apart.</p>
+<h3>Catalogs</h3>
+<p>Domains, contract types and categories are catalogs that you maintain in the configuration. Adjust them to the vocabulary of your organisation.</p>
+<h3>AI and news settings</h3>
+<p>On the company form, under the <em>CLVM</em> page, the administrator decides whether AI features and the supplier news signals (GDELT) are enabled and sets the Azure OpenAI connection. Everything is optional and off by default, and the app explains what is sent and where before you switch it on.</p>
+<h3>Management overview</h3>
+<p><em>Reporting → Management overview</em> shows the financial, operational and internal view of the portfolio for managers who do not work in the dossier every day.</p>
+<blockquote><p><strong>Rule of thumb:</strong> give people the lowest role that lets them do their job. Most colleagues only need to be Reader.</p></blockquote>]]></field>
     </record>
     <record id="survey_b" model="survey.survey">
         <field name="title">Knowledge test – Part 2 (In the app)</field>

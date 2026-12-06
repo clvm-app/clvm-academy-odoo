@@ -2464,88 +2464,73 @@ msgstr "Deel 2 – In de app"
 
 #. module: clvm_academy
 #: model:slide.slide,name:clvm_academy.slide_app_00
-msgid "Introduction: the CLVM app at a glance"
-msgstr "Introductie: de CLVM-app in één oogopslag"
+msgid "Introduction: CLVM in Odoo at a glance"
+msgstr "Introductie: CLVM in Odoo in één oogopslag"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_00
-msgid "Welcome to part 2 — the CLVM app"
-msgstr "Welkom in deel 2 — de CLVM-app"
+msgid "Welcome to part 2 – the CLVM app in Odoo"
+msgstr "Welkom bij deel 2 – de CLVM-app in Odoo"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_00
-msgid "In the theory part you learned the concepts behind contract administration and contract management. Now you will see how those concepts come back in the practice of the CLVM app."
-msgstr "In het theoriegedeelte heb je de concepten achter contractbeheer en contractmanagement leren kennen. Nu ga je zien hoe die concepten terugkomen in de praktijk van de CLVM-app."
+msgid "In the theory part you learned the concepts behind contract administration and contract management. Now you will see how they return in the practice of the CLVM app, which runs inside Odoo."
+msgstr "In het theoriedeel heb je de concepten achter contractbeheer en contractmanagement geleerd. Nu zie je hoe ze terugkomen in de praktijk van de CLVM-app, die binnen Odoo draait."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_00
-msgid "The interface at a glance"
-msgstr "De interface op een rij"
+msgid "The menus at a glance"
+msgstr "De menu's in één oogopslag"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_00
-msgid "The app consists of five main menus and one integrated AI assistant:"
-msgstr "De app bestaat uit vijf hoofdmenu's en één geïntegreerde AI-assistent:"
+msgid "<strong>Dashboard</strong> – your control room: all contracts, suppliers and signals on one screen."
+msgstr "<strong>Dashboard</strong> – je controlekamer: alle contracten, leveranciers en signalen op één scherm."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_00
-msgid "<strong>Dashboard</strong> — your cockpit with a complete overview of all contracts, suppliers and KPIs on one screen."
-msgstr "<strong>Dashboard</strong> — jouw cockpit met een volledig overzicht van alle contracten, leveranciers en KPI's op één scherm."
+msgid "<strong>Calendar</strong> – every contract moment (start, end, renewal, meetings, deliverables, indexation) in one calendar."
+msgstr "<strong>Kalender</strong> – alle contractmomenten (start, einde, verlenging, overleggen, opleveringen, indexatie) in één kalender."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_00
-msgid "<strong>Contract administration</strong> — the list view of all contracts. Here you search, filter and manage contracts in bulk."
-msgstr "<strong>Contractbeheer</strong> — de lijstweergave van alle contracten. Hier zoek, filter en beheer je contracten in bulk."
+msgid "<strong>Follow-up</strong> – the work items and tasks that come out of your contracts."
+msgstr "<strong>Opvolging</strong> – de werkitems en taken die uit je contracten voortkomen."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_00
-msgid "<strong>Calendar</strong> — all contract moments (renewals, notice periods, evaluations) in a week or month view."
-msgstr "<strong>Kalender</strong> — alle contractmomenten (verlengingen, opzegtermijnen, evaluaties) in een week- of maandweergave."
+msgid "<strong>Reporting</strong> – the management overview, the portfolio overview, AI contract analysis and the log of AI requests."
+msgstr "<strong>Rapportages</strong> – het managementoverzicht, het portfolio-overzicht, AI-contractanalyse en het logboek van AI-verzoeken."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_00
-msgid "<strong>Feature requests &amp; KPI evaluation</strong> — give feedback on the application and set KPI targets for supplier evaluations."
-msgstr "<strong>Feature requests &amp; KPI-evaluatie</strong> — geef feedback op de applicatie en stel KPI-doelen in voor leveranciersevaluaties."
+msgid "<strong>Contracts → Contract list</strong> – the register of all contracts, with search, filters and import."
+msgstr "<strong>Contracten → Contractenlijst</strong> – het register van alle contracten, met zoeken, filters en import."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_00
-msgid "<strong>Settings</strong> — users, roles and access management for your organisation."
-msgstr "<strong>Instellingen</strong> — gebruikers, rollen en toegangsbeheer voor jouw organisatie."
+msgid "Three principles"
+msgstr "Drie uitgangspunten"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_00
-msgid "<strong>AI Lab</strong> — integrated throughout the app: import, summarise and analyse contracts with the help of artificial intelligence."
-msgstr "<strong>AI Lab</strong> — geïntegreerd door de hele app: contracten importeren, samenvatten en analyseren met behulp van kunstmatige intelligentie."
+msgid "<strong>Native Odoo.</strong> Contracts, suppliers, tasks and users are normal Odoo records. You search, filter, export and import them like anywhere else in Odoo."
+msgstr "<strong>Native Odoo.</strong> Contracten, leveranciers, taken en gebruikers zijn gewone Odoo-records. Je zoekt, filtert, exporteert en importeert ze zoals overal in Odoo."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_00
-msgid "From contract to tabs"
-msgstr "Van contract naar tabbladen"
+msgid "<strong>One contract dossier.</strong> Everything about a contract lives in one dossier: basics, agreements, performance, communication and documents."
+msgstr "<strong>Eén contractdossier.</strong> Alles over een contract staat in één dossier: basis, afspraken, prestaties, communicatie en documenten."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_00
-msgid "As soon as a contract has been created, it appears on the <strong>Dashboard</strong>. When you open the contract, you see a series of tabs with which you manage every aspect of the agreement:"
-msgstr "Zodra een contract is aangemaakt, verschijnt het op het <strong>Dashboard</strong>. Open je het contract, dan zie je een reeks tabbladen waarmee je elk aspect van de overeenkomst beheert:"
+msgid "<strong>You stay in control.</strong> AI features are optional, off by default and explain what they send and where."
+msgstr "<strong>Jij houdt de regie.</strong> AI-functies zijn optioneel, standaard uit en leggen uit wat ze versturen en waarheen."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_00
-msgid "Basic contract information, contractual agreements, supplier score, SLA, spend control, risks, communication and AI Lab."
-msgstr "Basis contractinformatie, contractuele afspraken, leverancierscore, SLA, spend control, risico's, communicatie en AI Lab."
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_00
-msgid "We cover each tab as a separate module in this training."
-msgstr "Elk tabblad behandelen we als een aparte module in deze training."
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_00
-msgid "Managing contracts and suppliers effectively"
-msgstr "Contracten en leveranciers effectief beheren"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_00
-msgid "By consulting the Dashboard every day, you always have <strong>at a glance</strong> insight into the health of your contract portfolio: which contracts are about to expire, which suppliers are underperforming and where action is needed. That is the core of what the CLVM app offers you."
-msgstr "Door het Dashboard dagelijks te raadplegen, heb je altijd <strong>met één oogopslag</strong> inzicht in de gezondheid van je contractenportefeuille: welke contracten dreigen te verlopen, welke leveranciers ondermaats presteren en waar actie nodig is. Dat is de kern van wat de CLVM-app je biedt."
+msgid "<strong>Tip:</strong> use the lessons below as a tour. Open the app in a second tab and follow along with a demo contract."
+msgstr "<strong>Tip:</strong> gebruik de lessen hieronder als rondleiding. Open de app in een tweede tabblad en volg mee met een democontract."
 
 #. module: clvm_academy
 #: model:slide.slide,name:clvm_academy.slide_app_01
@@ -2554,388 +2539,298 @@ msgstr "Portfolio Dashboard: het overzicht"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_01
-msgid "The Portfolio Dashboard is your <span>daily control room</span> for all contracts together. The dashboard has six fixed steering elements (Quality · Money · Risks · Organisation · Information · Time) — you see all of them on this screen."
-msgstr "Het Portfolio Dashboard is je <span>dagelijkse stuurkamer</span> voor alle contracten samen. Het dashboard heeft zes vaste stuurelementen (Kwaliteit · Geld · Risico's · Organisatie · Informatie · Tijd) — je ziet ze allemaal terug op dit scherm."
+msgid "The Portfolio Dashboard is your <strong>daily control room</strong> for all contracts together."
+msgstr "Het Portfolio Dashboard is je <strong>dagelijkse controlekamer</strong> voor alle contracten samen."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_01
-msgid "<strong>Key distinction:</strong> Contract administration screen = your administration (registering, bulk actions). Dashboard = your control room (monitoring, adjusting). Health indicator: <strong>Critical</strong> / <strong>Attention</strong> / <strong>Healthy</strong>"
-msgstr "<strong>Kernonderscheid:</strong> Contractbeheer-scherm = je administratie (registreren, bulkacties). Dashboard = je stuurkamer (bewaken, bijsturen). Health-indicator: <strong>Kritiek</strong> / <strong>Aandacht</strong> / <strong>Gezond</strong>"
+msgid "What you see"
+msgstr "Wat je ziet"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_01
-msgid "The health ring shows at a glance how many contracts need attention. This is the visual translation of <span>contract compliance</span>: are contracts in order, or are they slipping away?"
-msgstr "De health-ring toont in één oogopslag hoeveel contracten aandacht nodig hebben. Dit is de visuele vertaling van <span>contract compliance</span>: zijn contracten op orde, of glijden ze weg?"
+msgid "<strong>Contract health</strong> – a ring that shows how many contracts are <em>Critical</em>, need <em>Attention</em> or are <em>Healthy</em>."
+msgstr "<strong>Contractgezondheid</strong> – een ring die laat zien hoeveel contracten <em>Kritiek</em> zijn, <em>Aandacht</em> nodig hebben of <em>Gezond</em> zijn."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_01
-msgid "<span>Critical</span> — the contract has a blocking deviation (e.g. no contract owner, expired without termination)."
-msgstr "<span>Kritiek</span> — contract heeft een blokkerende afwijking (bijv. geen contracteigenaar, verlopen zonder opzegging)."
+msgid "<strong>Missing contract information</strong> – contracts whose file is incomplete."
+msgstr "<strong>Ontbrekende contractinformatie</strong> – contracten waarvan het dossier onvolledig is."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_01
-msgid "<span>Attention</span> — a signal is present, but not yet blocking."
-msgstr "<span>Aandacht</span> — signaal aanwezig, maar nog niet blokkerend."
+msgid "<strong>Expiring contracts</strong> – contracts that end or need a decision soon."
+msgstr "<strong>Aflopende contracten</strong> – contracten die binnenkort eindigen of een besluit vragen."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_01
-msgid "<span>Healthy</span> — everything is in order."
-msgstr "<span>Gezond</span> — alles op orde."
+msgid "<strong>Action items</strong> – open tasks that belong to your contracts."
+msgstr "<strong>Actiepunten</strong> – openstaande taken die bij je contracten horen."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_01
-msgid "The health overview shows at a glance how mature the contract administration is. The more green contracts, the better the contract compliance."
-msgstr "Het health-overzicht laat in één oogopslag zien hoe volwassen het contractbeheer is. Hoe meer groene contracten, hoe beter de contract compliance."
+msgid "<strong>Contract type and categories</strong> – how your portfolio is spread."
+msgstr "<strong>Contracttype en categorieën</strong> – hoe je portfolio is verdeeld."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_01
-msgid "Expiring contracts"
-msgstr "Aflopende contracten"
+msgid "<strong>Signals</strong> – internal and external signals (for example news about a supplier) that may call for action."
+msgstr "<strong>Signalen</strong> – interne en externe signalen (bijvoorbeeld nieuws over een leverancier) die om actie kunnen vragen."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_01
-msgid "Filters on contracts that expire within 30, 60, 90 or 120 days. The <span>reminder function</span> is the most appreciated function of any contract registration system — and the biggest drawback of Excel (which does not have this function)."
-msgstr "Filtert op contracten die binnen 30, 60, 90 of 120 dagen aflopen. De <span>rappelfunctie</span> is de meest gewaardeerde functie van elk contractregistratiesysteem — en het grootste nadeel van Excel (dat heeft die functie niet)."
+msgid "Filters and drill-down"
+msgstr "Filters en inzoomen"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_01
-msgid "Importing contracts"
-msgstr "Contracten importeren"
+msgid "Use the filters at the top to focus on a domain, type or owner, and <em>Clear filters</em> to return to the full portfolio. Click a contract to open it in the dashboard, then use the arrows to step through contracts. <em>Back to dashboard</em> returns you to the portfolio."
+msgstr "Gebruik de filters bovenaan om te focussen op een domein, type of eigenaar, en <em>Filters wissen</em> om terug te keren naar het hele portfolio. Klik op een contract om het in het dashboard te openen en blader met de pijlen door de contracten. <em>Terug naar dashboard</em> brengt je terug naar het portfolio."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_01
-msgid "You can add new contracts in three ways:"
-msgstr "Nieuwe contracten kun je op drie manieren toevoegen:"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_01
-msgid "<span>Manually</span> — create a new contract via the button at the top of the Contract administration screen."
-msgstr "<span>Handmatig</span> — nieuw contract aanmaken via de knop bovenin het Contractbeheer-scherm."
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_01
-msgid "<span>Excel import</span> — upload a completed Excel template to load several contracts at once."
-msgstr "<span>Excel-import</span> — upload een ingevuld Excel-sjabloon om meerdere contracten tegelijk in te laden."
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_01
-msgid "<span>AI import</span> — upload an existing contract (PDF) and let the AI read out and fill in the fields automatically."
-msgstr "<span>AI-import</span> — upload een bestaand contract (PDF) en laat de AI de velden automatisch uitlezen en invullen."
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_01
-msgid "The AI import recognises contract name, supplier, term, value and other key fields. Always check the extracted data before you save."
-msgstr "De AI-import herkent contractnaam, leverancier, looptijd, waarde en andere kernvelden. Controleer altijd de uitgelezen gegevens voor je opslaat."
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_01
-msgid "Action items"
-msgstr "Actiepunten"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_01
-msgid "All open tasks, due dates and contract moments in one row. These are your priorities for this week. Work from top to bottom so you do not miss deadlines."
-msgstr "Alle openstaande taken, vervaldatums en contractmomenten op één rij. Dit zijn je prioriteiten voor deze week. Werk van boven naar beneden af om deadlines niet te missen."
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_01
-msgid "The action item list is the practical execution of <span>contract management</span>: someone must make sure that agreements become reality."
-msgstr "De actiepuntenlijst is de praktische uitvoering van <span>contractmanagement</span>: iemand moet erop toezien dat afspraken werkelijkheid worden."
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_01
-msgid "Signals"
-msgstr "Signalen"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_01
-msgid "External risk signals on supplier name (news, financial risks). Supplier monitoring is part of mature contract management."
-msgstr "Externe risicosignalen op leveranciersnaam (nieuws, financiële risico's). Leveranciersmonitoring is onderdeel van volwassen contractmanagement."
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_01
-msgid "A signal is information, not a decision. Judge for yourself whether it is relevant for your contract."
-msgstr "Een signaal is informatie, geen besluit. Beoordeel zelf of het relevant is voor jouw contract."
+msgid "<strong>Key distinction:</strong> the register is your administration (registering, bulk actions). The dashboard is your control room (monitoring, adjusting)."
+msgstr "<strong>Belangrijk onderscheid:</strong> het register is je administratie (registreren, bulkacties). Het dashboard is je controlekamer (bewaken, bijsturen)."
 
 #. module: clvm_academy
 #: model:slide.slide,name:clvm_academy.slide_app_02
-msgid "Contract administration"
-msgstr "Contractbeheer"
+msgid "Contracts: the register"
+msgstr "Contracten: het register"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_02
-msgid "Every contract has a digital file in the CLM application. Here you keep all relevant documents in one central place: the contract itself, annexes, correspondence and amendment sheets."
-msgstr "Elk contract heeft een digitaal dossier in de CLM-applicatie. Hier bewaar je alle relevante documenten op één centrale plek: het contract zelf, bijlagen, correspondentie en wijzigingsbladen."
+msgid "The <strong>Contracts → Contract list</strong> menu is your administrative workplace: here you register, search and manage contracts in bulk. It is the first screen a contract administrator opens."
+msgstr "Het menu <strong>Contracten → Contractenlijst</strong> is je administratieve werkplek: hier registreer, zoek en beheer je contracten in bulk. Het is het eerste scherm dat een contractbeheerder opent."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_02
-msgid "Which documents belong in the file?"
-msgstr "Welke documenten horen in het dossier?"
+msgid "Views and filters"
+msgstr "Weergaven en filters"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_02
-msgid "<strong>Main contract</strong> (PDF or Word)"
-msgstr "<strong>Hoofdcontract</strong> (PDF of Word)"
+msgid "The register uses the normal Odoo list, kanban and search views. Filter on contract state:"
+msgstr "Het register gebruikt de gewone Odoo-lijst-, kanban- en zoekweergaven. Filter op contractstatus:"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_02
-msgid "<strong>Annexes:</strong> SLA, price lists, technical specifications"
-msgstr "<strong>Bijlagen:</strong> SLA, prijslijsten, technische specificaties"
+msgid "State"
+msgstr "Status"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_02
-msgid "<strong>Additions and amendment sheets</strong> (amendments)"
-msgstr "<strong>Aanvullingen en wijzigingsbladen</strong> (amendments)"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_02
-msgid "<strong>Correspondence:</strong> formal letters, declarations of agreement"
-msgstr "<strong>Correspondentie:</strong> formele brieven, akkoordverklaringen"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_02
-msgid "<strong>Evaluation reports</strong> and meeting minutes"
-msgstr "<strong>Evaluatierapporten</strong> en gespreksverslagen"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_02
-msgid "AI indexing"
-msgstr "AI-indexering"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_02
-msgid "Uploaded PDF files are indexed automatically by the AI assistant. Afterwards you can ask questions about the contract content in plain language: \"What is the notice period?\" or \"Which penalty clause applies to late delivery?\""
-msgstr "Geüploade PDF-bestanden worden automatisch geïndexeerd door de AI-assistent. Daarna kun je in gewone taal vragen stellen over de contractinhoud: \"Wat is de opzegtermijn?\" of \"Welke boeteclausule geldt bij te late levering?\""
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_02
-msgid "A complete digital file saves hours of searching and makes contract reviews considerably faster."
-msgstr "Een compleet digitaal dossier bespaart uren zoekwerk en maakt contractreviews aanzienlijk sneller."
-
-#. module: clvm_academy
-#: model:slide.slide,name:clvm_academy.slide_app_03
-msgid "B4 — Contract administration: the overview screen"
-msgstr "B4 — Contractbeheer: het overzichtsscherm"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "The <strong>Contract administration</strong> screen is your administrative workplace — here you register, filter and manage contracts in bulk. This is the first screen you open as a contract administrator."
-msgstr "Het <strong>Contractbeheer</strong>-scherm is jouw administratieve werkplek — hier registreer je, filter je en beheer je contracten in bulk. Dit is het eerste scherm dat je opent als contractbeheerder."
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "<strong>Key distinction:</strong> Contract administration = administration and list management. Dashboard = control room per contract."
-msgstr "<strong>Kernonderscheid:</strong> Contractbeheer = administratie en lijstbeheer. Dashboard = stuurkamer per contract."
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "Status filters"
-msgstr "Statusfilters"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "At the top of the screen you filter on contract status:"
-msgstr "Bovenaan het scherm filter je op contractstatus:"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
 msgid "Meaning"
 msgstr "Betekenis"
 
 #. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_02
 msgid "<strong>Draft</strong>"
 msgstr "<strong>Concept</strong>"
 
 #. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "Created but not yet active — complete and activate"
-msgstr "Aangemaakt maar nog niet actief — vul aan en activeer"
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_02
+msgid "Created but not active yet – complete it and activate"
+msgstr "Aangemaakt maar nog niet actief – aanvullen en activeren"
 
 #. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_02
 msgid "<strong>Active</strong>"
 msgstr "<strong>Actief</strong>"
 
 #. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "Running contract, within its term"
-msgstr "Lopend contract, binnen looptijd"
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_02
+msgid "Running contract"
+msgstr "Lopend contract"
 
 #. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "<strong>In negotiation</strong>"
-msgstr "<strong>In onderhandeling</strong>"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "Renegotiation or renewal talks in progress"
-msgstr "Heronderhandeling of verlengingsgesprek loopt"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_02
 msgid "<strong>Expired</strong>"
 msgstr "<strong>Verlopen</strong>"
 
 #. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "End date has passed — action required (terminate or renew)"
-msgstr "Einddatum verstreken — actie vereist (opzeggen of verlengen)"
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_02
+msgid "End date has passed"
+msgstr "Einddatum is verstreken"
 
 #. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_02
 msgid "<strong>Terminated</strong>"
-msgstr "<strong>Opgezegd</strong>"
+msgstr "<strong>Beëindigd</strong>"
+
+#. module: clvm_academy
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_02
+msgid "Ended before the end date"
+msgstr "Voor de einddatum beëindigd"
+
+#. module: clvm_academy
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_02
+msgid "You can also group by supplier, type or owner, and save your favourite filters."
+msgstr "Je kunt ook groeperen op leverancier, type of eigenaar en je favoriete filters bewaren."
+
+#. module: clvm_academy
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_02
+msgid "Creating contracts"
+msgstr "Contracten aanmaken"
+
+#. module: clvm_academy
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_02
+msgid "<strong>One by one</strong> with <em>New</em>: pick the supplier (a normal Odoo contact), the owner and the dates."
+msgstr "<strong>Eén voor één</strong> met <em>Nieuw</em>: kies de leverancier (een gewoon Odoo-contact), de eigenaar en de data."
+
+#. module: clvm_academy
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_02
+msgid "<strong>In bulk</strong> with <em>Import</em>: download the CLVM contract import template, fill it in and upload it. Odoo checks the file before importing."
+msgstr "<strong>In bulk</strong> met <em>Importeren</em>: download het CLVM-sjabloon voor contractimport, vul het in en upload het. Odoo controleert het bestand voordat het wordt geïmporteerd."
+
+#. module: clvm_academy
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_02
+msgid "<strong>Export</strong> works like everywhere in Odoo, so reports in Excel are one click away."
+msgstr "<strong>Exporteren</strong> werkt zoals overal in Odoo, dus rapporten in Excel zijn één klik weg."
+
+#. module: clvm_academy
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_02
+msgid "Domains"
+msgstr "Domeinen"
+
+#. module: clvm_academy
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_02
+msgid "Contracts are classified by <strong>domain</strong> (for example ICT and software, Facilities and maintenance, Construction and infrastructure). Domains are a catalog you can extend in the configuration, and they drive filters, reports and access."
+msgstr "Contracten worden ingedeeld naar <strong>domein</strong> (bijvoorbeeld ICT en software, Facilities en onderhoud, Bouw en infrastructuur). Domeinen zijn een catalogus die je in de configuratie kunt uitbreiden en ze sturen filters, rapportages en toegang."
+
+#. module: clvm_academy
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_02
+msgid "<strong>Key distinction:</strong> register = administration and list management. Dashboard = control room."
+msgstr "<strong>Belangrijk onderscheid:</strong> register = administratie en lijstbeheer. Dashboard = controlekamer."
+
+#. module: clvm_academy
+#: model:slide.slide,name:clvm_academy.slide_app_03
+msgid "The contract dossier"
+msgstr "Het contractdossier"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "Formally terminated, ends on the end date"
-msgstr "Formeel opgezegd, loopt af op einddatum"
+msgid "Every contract has one <strong>dossier</strong>. You open it from the dashboard or the register. It is the central place for everything you know about the agreement, organised in tabs:"
+msgstr "Elk contract heeft één <strong>dossier</strong>. Je opent het vanuit het dashboard of het register. Het is de centrale plek voor alles wat je weet over de overeenkomst, in tabbladen:"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "<strong>Completed</strong>"
-msgstr "<strong>Afgerond</strong>"
+msgid "Tab"
+msgstr "Tabblad"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "Contract has ended and is administratively closed"
-msgstr "Contract is afgelopen en administratief gesloten"
+msgid "What it holds"
+msgstr "Wat erin staat"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "Signals at the top"
-msgstr "Signalen bovenaan"
+msgid "<strong>Basic contract information</strong>"
+msgstr "<strong>Basis contractinformatie</strong>"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "The coloured counters show directly what needs attention:"
-msgstr "De gekleurde tellers tonen direct welke aandacht nodig heeft:"
+msgid "Objectives, relations, contacts, importance and supply risk"
+msgstr "Doelstellingen, relaties, contacten, belang en toeleveringsrisico"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "<strong>Expires within 30 days</strong> — contracts that will expire soon; click through to the list"
-msgstr "<strong>Verloopt binnen 30 dagen</strong> — contracten die binnenkort verlopen; klik door naar de lijst"
+msgid "<strong>Contractual agreements</strong>"
+msgstr "<strong>Contractuele afspraken</strong>"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "Three ways to add a contract"
-msgstr "Drie manieren om een contract toe te voegen"
+msgid "Scope, deliverables, change requests and the meeting cycle"
+msgstr "Scope, op te leveren producten, wijzigingsverzoeken en overlegcyclus"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "Method"
-msgstr "Methode"
+msgid "Periodic and one-off costs, forecast, actuals and indexation"
+msgstr "Periodieke en eenmalige kosten, prognose, werkelijk en indexatie"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "When"
-msgstr "Wanneer"
+msgid "The measurable minimum service levels"
+msgstr "De meetbare minimale serviceniveaus"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "How"
-msgstr "Hoe"
+msgid "<strong>Supplier score</strong>"
+msgstr "<strong>Leveranciersscore</strong>"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "<strong>+ New contract</strong>"
-msgstr "<strong>+ Nieuw contract</strong>"
+msgid "KPIs and supplier evaluations"
+msgstr "KPI's en leveranciersbeoordelingen"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "Enter manually, document not yet digital"
-msgstr "Handmatig invoeren, document nog niet digitaal"
+msgid "<strong>Risks</strong>"
+msgstr "<strong>Risico's</strong>"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "Fill in at least Contract title, Supplier and Total contract value. Complete the rest when you have time."
-msgstr "Minimaal Contracttitel, Leverancier en Totale contractwaarde invullen. Rest aanvullen wanneer je er tijd voor hebt."
+msgid "Contract risks and control measures"
+msgstr "Contractrisico's en beheersmaatregelen"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "<strong>AI contract import</strong>"
-msgstr "<strong>AI-contractimport</strong>"
+msgid "<strong>Communication</strong>"
+msgstr "<strong>Communicatie</strong>"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "PDF or Word of the contract available"
-msgstr "PDF of Word van het contract beschikbaar"
+msgid "Messages and agreements with the supplier"
+msgstr "Berichten en afspraken met de leverancier"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "At the top of the contract form: upload the document. Azure OpenAI reads it and fills in fields automatically (title, supplier, dates, values, stakeholders, annexes). Check before saving."
-msgstr "Bovenaan het contractformulier: upload het document. Azure OpenAI leest het uit en vult velden automatisch in (titel, leverancier, datums, waarden, stakeholders, bijlagen). Controleer vóór opslaan."
+msgid "Optional AI help with the contract documents"
+msgstr "Optionele AI-hulp bij de contractdocumenten"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "<strong>Import Excel</strong>"
-msgstr "<strong>Importeren Excel</strong>"
+msgid "The <strong>Master data</strong> button opens the contract record itself, with the contract number, supplier, owner, dates, attachments and the chatter."
+msgstr "De knop <strong>Stamgegevens</strong> opent het contractrecord zelf, met contractnummer, leverancier, eigenaar, data, bijlagen en de chatter."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "Migration from an existing contract list"
-msgstr "Migratie vanuit bestaande contractenlijst"
+msgid "Why one dossier?"
+msgstr "Waarom één dossier?"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "Click <strong>Import Excel</strong> and load a bulk list in one go."
-msgstr "Klik op <strong>Importeren Excel</strong> en laad een bulklijst in één keer in."
+msgid "A contract manager who has to look in five systems steers late. With one dossier the whole picture is in front of you, and a colleague who takes over can see in minutes where the contract stands."
+msgstr "Een contractmanager die in vijf systemen moet zoeken, stuurt te laat bij. Met één dossier heb je het hele beeld voor je, en een collega die het overneemt ziet in minuten hoe het contract ervoor staat."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "<strong>Recommendation:</strong> Use the AI import as much as possible. You save entry time and the contract is saved straight away with annexes that are available for AI analyses."
-msgstr "<strong>Aanbeveling:</strong> Gebruik de AI-import zo veel mogelijk. Je bespaart invoertijd én het contract wordt direct opgeslagen met bijlagen die beschikbaar zijn voor AI-analyses."
+msgid "Chatter and history"
+msgstr "Chatter en historie"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "Bulk actions"
-msgstr "Bulkacties"
+msgid "Because contracts are normal Odoo records, changes and messages are logged in the <strong>chatter</strong>. You see who changed what and when, which supports audit and handover."
+msgstr "Omdat contracten gewone Odoo-records zijn, worden wijzigingen en berichten vastgelegd in de <strong>chatter</strong>. Je ziet wie wat wanneer heeft gewijzigd, wat helpt bij audit en overdracht."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "Select several contracts with the checkboxes to:"
-msgstr "Selecteer meerdere contracten met de checkboxen om:"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "<strong>Change status</strong> — e.g. set all expired contracts to \"Completed\" in one go"
-msgstr "<strong>Status wijzigen</strong> — bijv. alle verlopen contracten in één keer op \"Afgerond\" zetten"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "<strong>Delete</strong> — clean up several test contracts at once"
-msgstr "<strong>Verwijderen</strong> — meerdere testcontracten tegelijk opruimen"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "Searching"
-msgstr "Zoeken"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_03
-msgid "The search bar searches simultaneously on title, contract number, supplier, status and type — type partial text to filter quickly."
-msgstr "De zoekbalk doorzoekt tegelijk op titel, contractnummer, leverancier, status en type — typ gedeeltelijke tekst om snel te filteren."
+msgid "<strong>Tip:</strong> a complete dossier makes the health indicator turn green. Missing information is shown on the dashboard. The tabs are covered one by one in the next lessons."
+msgstr "<strong>Tip:</strong> een compleet dossier zet de gezondheidsindicator op groen. Ontbrekende informatie zie je op het dashboard. De tabbladen komen in de volgende lessen één voor één aan bod."
 
 #. module: clvm_academy
 #: model:slide.slide,name:clvm_academy.slide_app_04
-msgid "B5 — Documents: the contract file"
-msgstr "B5 — Documenten: het contractdossier"
+msgid "Documents: the contract file"
+msgstr "Documenten: het contractbestand"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "The <strong>Documents tab</strong> is the central storage for all files that belong to this contract. A complete file is a hard requirement for contract compliance — only when there are annexes does the annexes indicator turn green in the health indicator."
-msgstr "De <strong>Documenten-tab</strong> is de centrale opslagplaats voor alle bestanden die bij dit contract horen. Een volledig dossier is een harde eis voor contract compliance — pas als er bijlagen zijn, staat de bijlagen-indicator op groen in de health-indicator."
+msgid "All files that belong to the contract are stored as attachments on the contract record (<strong>Master data</strong> button in the dossier). A complete file is a requirement for contract compliance, and the dashboard flags contracts whose file is incomplete."
+msgstr "Alle bestanden die bij het contract horen staan als bijlage op het contractrecord (knop <strong>Stamgegevens</strong> in het dossier). Een compleet dossier is een vereiste voor contractcompliance, en het dashboard signaleert contracten waarvan het dossier onvolledig is."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "What do you upload here?"
-msgstr "Wat upload je hier?"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Everything that belongs to the contract:"
-msgstr "Alles wat bij het contract hoort:"
+msgid "What belongs in the file?"
+msgstr "Wat hoort in het dossier?"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
@@ -2964,228 +2859,68 @@ msgstr "Wijzigingen en aanvullingen op het basiscontract"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Attached Service Level Agreement as a separate document"
-msgstr "Bijgevoegde Service Level Agreement als apart document"
+msgid "A separate service level agreement"
+msgstr "Een afzonderlijke service level agreement"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "<strong>Data processing agreement</strong>"
-msgstr "<strong>Verwerkersovereenkomst</strong>"
+msgid "<strong>Annexes</strong>"
+msgstr "<strong>Bijlagen</strong>"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "GDPR requirement when processing personal data"
-msgstr "AVG-vereiste bij verwerking persoonsgegevens"
+msgid "Price lists, technical specifications, data processing agreement"
+msgstr "Prijslijsten, technische specificaties, verwerkersovereenkomst"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "<strong>Quotations</strong>"
-msgstr "<strong>Offertes</strong>"
+msgid "<strong>Correspondence</strong>"
+msgstr "<strong>Correspondentie</strong>"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Winning quotation as justification"
-msgstr "Winnende offerte als onderbouwing"
+msgid "Formal letters and declarations of agreement"
+msgstr "Formele brieven en akkoordverklaringen"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "<strong>Other annexes</strong>"
-msgstr "<strong>Overige bijlagen</strong>"
+msgid "<strong>Reports</strong>"
+msgstr "<strong>Rapporten</strong>"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Drawings, specifications, certificates, reports"
-msgstr "Tekeningen, specificaties, certificaten, rapporten"
+msgid "Evaluation reports and meeting minutes"
+msgstr "Evaluatierapporten en notulen"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "How does uploading work?"
-msgstr "Hoe werkt uploaden?"
+msgid "Attachments are normal Odoo attachments, so you can upload, download and preview them like anywhere else."
+msgstr "Bijlagen zijn gewone Odoo-bijlagen, dus je uploadt, downloadt en bekijkt ze zoals overal in Odoo."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Click <strong>+ Add attachment</strong> and select one or more files. Supported formats: PDF, Word, images and other files. After saving, files are stored securely in your organisation's cloud storage (separated per tenant)."
-msgstr "Klik op <strong>+ Bijlage toevoegen</strong> en selecteer één of meerdere bestanden. Ondersteunde formaten: PDF, Word, afbeeldingen en andere bestanden. Na opslaan worden bestanden beveiligd opgeslagen in de cloudopslag van jouw organisatie (per tenant gescheiden)."
+msgid "AI summary (optional)"
+msgstr "AI-samenvatting (optioneel)"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "AI indexing"
-msgstr "AI-indexering"
+msgid "On the <em>Basic contract information</em> tab you can generate an <strong>AI contract summary</strong> of an uploaded document. This feature is optional and off by default. When enabled it needs an Azure OpenAI connection that your administrator sets up, and the app tells you what is sent before anything leaves your Odoo."
+msgstr "Op het tabblad <em>Basis contractinformatie</em> kun je een <strong>AI-contractsamenvatting</strong> laten maken van een geüpload document. Deze functie is optioneel en staat standaard uit. Als ze aan staat heeft ze een Azure OpenAI-verbinding nodig die je beheerder instelt, en de app vertelt wat er wordt verzonden voordat er iets je Odoo verlaat."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "<strong>PDF and Word files</strong> are automatically indexed for AI analyses after upload. This means the AI functions (such as Contract analysis and Search attachments) can consult the content of these documents. You can also start indexing manually via the button on the tab."
-msgstr "<strong>PDF- en Word-bestanden</strong> worden na upload automatisch geïndexeerd voor AI-analyses. Dit betekent dat de AI-functies (zoals Contractanalyse en Bijlagen doorzoeken) de inhoud van deze documenten kunnen raadplegen. Je kunt indexering ook handmatig starten via de knop op de tab."
+msgid "AI Lab and contract analysis (optional)"
+msgstr "AI Lab en contractanalyse (optioneel)"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Tip: always upload the signed contract as a PDF — that way the AI can search the contract content and compare it with standard documents."
-msgstr "Tip: upload het getekende contract altijd als PDF — zo kan de AI de contractinhoud doorzoeken en vergelijken met normdocumenten."
+msgid "The <strong>AI Lab</strong> tab of the dossier, and <em>Reporting → Contract analysis (AI)</em>, let you pick a contract and one or more of its documents. You can ask questions, extract key data, run an analysis or compare two documents. Each request is logged under <em>AI Lab requests</em>, so you can see who asked what."
+msgstr "Via het tabblad <strong>AI Lab</strong> van het dossier en via <em>Rapportages → Contractanalyse (AI)</em> kies je een contract en een of meer van de bijbehorende documenten. Je kunt vragen stellen, kerngegevens laten uitlezen, een analyse uitvoeren of twee documenten vergelijken. Elk verzoek wordt vastgelegd onder <em>AI Lab-verzoeken</em>, zodat je kunt zien wie wat heeft gevraagd."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Link with the health indicator"
-msgstr "Koppeling met health-indicator"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "A contract without annexes scores red on the annexes indicator in the health status. Make sure that at least the signed contract has been uploaded to get the health to green."
-msgstr "Een contract zonder bijlagen scoort rood op de bijlagen-indicator in de health-status. Zorg dat minimaal het getekende contract is geüpload om de health op groen te krijgen."
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Quick reference"
-msgstr "Snelle naslag"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "I want to…"
-msgstr "Ik wil…"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Where"
-msgstr "Waar"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "See which contracts need attention"
-msgstr "Zien welke contracten aandacht nodig hebben"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Contracts that expire soon"
-msgstr "Contracten die binnenkort aflopen"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Portfolio Dashboard → Expiring contracts"
-msgstr "Portfolio Dashboard → Aflopende contracten"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Terminate or renew a contract + letter"
-msgstr "Een contract opzeggen of verlengen + brief"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Contract administration → Terminate/Renew"
-msgstr "Contractbeheer → Opzeggen/Verlengen"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Filter all contracts by status"
-msgstr "Alle contracten filteren op status"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Contract administration → status filter"
-msgstr "Contractbeheer → statusfilter"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Change the status of several contracts at once"
-msgstr "Meerdere contracten tegelijk van status wisselen"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Contract administration → select → Change status"
-msgstr "Contractbeheer → selecteer → Status wijzigen"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Import contracts from Excel"
-msgstr "Contracten importeren vanuit Excel"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Contract administration → Import Excel"
-msgstr "Contractbeheer → Importeren Excel"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "See all upcoming contract moments on a timeline"
-msgstr "Alle aankomende contractmomenten in tijdlijn zien"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Calendar"
-msgstr "Kalender"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Plan a task or action on a date"
-msgstr "Een taak of actie plannen op een datum"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Calendar → click on a date"
-msgstr "Kalender → klik op datum"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Set contacts and Kraljic"
-msgstr "Contactpersonen en Kraljic instellen"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Dashboard → contract → Basic contract information"
-msgstr "Dashboard → contract → Basis contractinformatie"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Record KPIs and assessments"
-msgstr "KPI's en beoordelingen vastleggen"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Dashboard → contract → Supplier score"
-msgstr "Dashboard → contract → Leverancierscore"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Record SLA agreements"
-msgstr "SLA-afspraken vastleggen"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Monitor budget and indexation"
-msgstr "Budget en indexering bewaken"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Register risks"
-msgstr "Risico's registreren"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Dashboard → contract → Risks"
-msgstr "Dashboard → contract → Risico's"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Record meeting minutes"
-msgstr "Overlegverslagen vastleggen"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Dashboard → contract → Communication"
-msgstr "Dashboard → contract → Communicatie"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "AI analysis of this contract"
-msgstr "AI-analyse over dit contract"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Manage users and roles"
-msgstr "Gebruikers en rollen beheren"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_04
-msgid "Users and Access"
-msgstr "Gebruikers en Toegang"
+msgid "<strong>Rule of thumb:</strong> AI helps you read faster. You remain responsible for what is in the contract."
+msgstr "<strong>Vuistregel:</strong> AI helpt je sneller lezen. Jij blijft verantwoordelijk voor wat er in het contract staat."
 
 #. module: clvm_academy
 #: model:slide.slide,name:clvm_academy.slide_app_05
@@ -3194,63 +2929,43 @@ msgstr "Contractuele afspraken"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "On this tab you record <strong>what you steer on</strong> during the term. This is the core of contract management: not looking only afterwards, but throughout the ride."
-msgstr "Op deze tab leg je vast <strong>waarop je stuurt</strong> tijdens de looptijd. Dit is de kern van contractmanagement: niet pas achteraf kijken, maar gedurende de rit."
+msgid "The <strong>Contractual agreements</strong> tab records <strong>what you steer on</strong> during the term. This is the core of contract management: not only looking back afterwards, but steering throughout."
+msgstr "Het tabblad <strong>Contractuele afspraken</strong> legt vast <strong>waarop je stuurt</strong> tijdens de looptijd. Dit is de kern van contractmanagement: niet alleen achteraf terugkijken, maar de hele rit sturen."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "What is and is not within this contract? The scope describes what the agreement was concluded for: the subject, the reach and the limits of the service. A clear scope prevents discussion about who is responsible for what."
-msgstr "Wat valt wél en niet binnen dit contract? De scope beschrijft waarvoor de overeenkomst is afgesloten: het onderwerp, de reikwijdte en de grenzen van de dienstverlening. Een duidelijke scope voorkomt discussie over wie waarvoor verantwoordelijk is."
+msgid "What is and is not within this contract? Describe the subject, the reach and the limits of the service, and list the <strong>scope items</strong> with a status and notes. A clear scope prevents discussion about who is responsible for what."
+msgstr "Wat valt wel en niet binnen dit contract? Beschrijf het onderwerp, de reikwijdte en de grenzen van de dienstverlening en leg de <strong>scope-onderdelen</strong> vast met een status en notities. Een duidelijke scope voorkomt discussie over wie waarvoor verantwoordelijk is."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "What exactly does the supplier deliver?"
-msgstr "Wat levert de leverancier concreet?"
+msgid "Deliverables"
+msgstr "Op te leveren producten"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "What is explicitly outside the agreement?"
-msgstr "Wat valt expliciet buiten de overeenkomst?"
+msgid "The products and services to be delivered, each with a type, a responsible person, a deadline or frequency. Deadlines appear in the calendar."
+msgstr "De producten en diensten die geleverd worden, elk met een type, een verantwoordelijke en een deadline of frequentie. Deadlines verschijnen in de kalender."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "Are there geographical or organisational limits?"
-msgstr "Zijn er geografische of organisatorische grenzen?"
+msgid "Change requests"
+msgstr "Wijzigingsverzoeken"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "Components and performance to be delivered, with the associated deadlines. Think of:"
-msgstr "Op te leveren onderdelen en prestaties, met bijbehorende deadlines. Denk aan:"
+msgid "Every change to the agreed contract gets a change number, a date, who requested it and its impact. This keeps the contract a <em>living document</em> with a traceable history."
+msgstr "Elke wijziging op het afgesproken contract krijgt een wijzigingsnummer, een datum, wie het vroeg en de impact. Zo blijft het contract een <em>levend document</em> met een herleidbare historie."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "Annual certificates or reports"
-msgstr "Jaarlijkse certificaten of rapportages"
+msgid "Meeting cycle"
+msgstr "Overlegcyclus"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "Deliveries per project phase"
-msgstr "Opleveringen per projectfase"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "Periodic services (monthly, quarterly)"
-msgstr "Periodieke diensten (maandelijks, kwartaal)"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "Record per deliverable: what, when and in which format. This makes follow-up and evaluation concrete."
-msgstr "Leg per deliverable vast: wat, wanneer en in welk format. Dit maakt opvolging en evaluatie concreet."
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "Evaluation agreements"
-msgstr "Evaluatieafspraken"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "Structure the consultation at three levels:"
-msgstr "Structureer het overleg op drie niveaus:"
+msgid "Agree how often you meet the supplier and who takes part:"
+msgstr "Spreek af hoe vaak je de leverancier ontmoet en wie meedoet:"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
@@ -3259,38 +2974,13 @@ msgstr "Niveau"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "Frequency"
-msgstr "Frequentie"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "Participants"
-msgstr "Deelnemers"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "Subject"
-msgstr "Onderwerp"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
 msgid "<strong>Operational</strong>"
 msgstr "<strong>Operationeel</strong>"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "Monthly"
-msgstr "Maandelijks"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "Contract administrator + supplier's operational contact"
-msgstr "Contractbeheerder + uitvoerend contactpersoon leverancier"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "Progress, incidents, small bottlenecks"
-msgstr "Voortgang, storingen, kleine knelpunten"
+msgid "Day-to-day delivery and incidents"
+msgstr "Dagelijkse levering en incidenten"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
@@ -3299,18 +2989,8 @@ msgstr "<strong>Tactisch</strong>"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "Quarterly"
-msgstr "Kwartaal"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "Contract manager + account manager"
-msgstr "Contractmanager + accountmanager"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "KPI scores, improvement points, planning"
-msgstr "KPI-scores, verbeterpunten, planning"
+msgid "Performance, KPIs and improvements"
+msgstr "Prestaties, KPI's en verbeteringen"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
@@ -3319,93 +2999,33 @@ msgstr "<strong>Strategisch</strong>"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "Annually"
-msgstr "Jaarlijks"
+msgid "Relationship, direction and renewal"
+msgstr "Relatie, richting en verlenging"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "Contract owner + supplier's management"
-msgstr "Contracteigenaar + directie leverancier"
+msgid "Record the number of meetings per year and the roles involved. The meetings show up in the calendar."
+msgstr "Leg het aantal overleggen per jaar en de betrokken rollen vast. De overleggen verschijnen in de kalender."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "Relationship, innovation, contract renewal"
-msgstr "Relatie, innovatie, contractverlenging"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "Carry out a full supplier assessment at least once a year. This consultation structure ensures that adjustments are also made along the way."
-msgstr "Voer minimaal eens per jaar een volledige leveranciersbeoordeling uit. Deze overlegstructuur borgt dat ook tussentijds wordt bijgestuurd."
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "Changes"
-msgstr "Wijzigingen"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "You record contract changes (change requests) here. A change may relate to scope, price, term or delivery conditions. Each change request gets its own record with:"
-msgstr "Contractwijzigingen (change requests) leg je hier vast. Een wijziging kan betrekking hebben op scope, prijs, looptijd of leveringscondities. Elk change request krijgt een eigen registratie met:"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "Description of the change"
-msgstr "Omschrijving van de wijziging"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "Date and reason"
-msgstr "Datum en aanleiding"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "Agreement of both parties"
-msgstr "Akkoord van beide partijen"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "A verbal agreement is not an agreement. Record every change in writing — the contract is leading."
-msgstr "Mondeling akkoord is geen akkoord. Leg elke wijziging schriftelijk vast — het contract is leidend."
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "Exit agreements describe how the agreement is ended and how the handover proceeds:"
-msgstr "Exit-afspraken beschrijven hoe de overeenkomst wordt beëindigd en hoe de overdracht verloopt:"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "Notice period and termination procedure"
-msgstr "Opzegtermijn en opzeggingsprocedure"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "Handover of data, systems or work"
-msgstr "Overdracht van data, systemen of werkzaamheden"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "Settlement of outstanding obligations"
-msgstr "Afwikkeling van openstaande verplichtingen"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "Final settlement and archiving"
-msgstr "Eindafrekening en archivering"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_05
-msgid "A good exit arrangement prevents you from still being dependent on the supplier when the contract ends."
-msgstr "Een goede exit-regeling voorkomt dat je bij contractbeëindiging alsnog afhankelijk blijft van de leverancier."
+msgid "<strong>Relation to the SLA:</strong> the agreements describe the broader scope and evaluation structure. The SLA (next lessons) holds the measurable minimum levels."
+msgstr "<strong>Relatie met de SLA:</strong> de afspraken beschrijven de bredere scope en evaluatiestructuur. De SLA (volgende lessen) bevat de meetbare minimumniveaus."
 
 #. module: clvm_academy
 #: model:slide.slide,name:clvm_academy.slide_app_06
 msgid "Basic contract information"
-msgstr "Basis contractinformatie"
+msgstr "Basisgegevens van het contract"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "This is the first tab on the <strong>contract worksheet</strong> (Dashboard → open a contract). Here you record the core identity of the contract."
-msgstr "Dit is de eerste tab op het <strong>contractwerkblad</strong> (Dashboard → open een contract). Hier leg je de kernidentiteit van het contract vast."
+msgid "The <strong>Basic contract information</strong> tab is where you record the core identity of the contract. Open any contract from the dashboard or the register."
+msgstr "Op het tabblad <strong>Basis contractinformatie</strong> leg je de kernidentiteit van het contract vast. Open een contract vanuit het dashboard of het register."
+
+#. module: clvm_academy
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
+msgid "Direction (are you buying or selling?), the contract number, the supplier, the owner and the notes. The supplier is a normal Odoo contact, so existing supplier data is reused."
+msgstr "Richting (koop je of verkoop je?), het contractnummer, de leverancier, de eigenaar en de notities. De leverancier is een gewoon Odoo-contact, dus bestaande leveranciersgegevens worden hergebruikt."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
@@ -3414,8 +3034,8 @@ msgstr "Doelstellingen"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "Text space for the contract objectives: what do you want to achieve with this contract? The objective is the compass when adjusting course — a contract is a living document that moves along with reality."
-msgstr "Tekstruimte voor de contractobjectieven: wat wil je bereiken met dit contract? De doelstelling is het kompas bij bijsturing — een contract is een levend document dat meebeweegt met de werkelijkheid."
+msgid "What do you want to achieve with this contract? The objective is the compass when you adjust course."
+msgstr "Wat wil je met dit contract bereiken? De doelstelling is het kompas als je bijstuurt."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
@@ -3424,198 +3044,58 @@ msgstr "Contractrelaties"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "Coherence with other contracts and dependencies. Think of: the framework agreement this contract falls under, or a data processing agreement that goes with it."
-msgstr "Samenhang met andere contracten en afhankelijkheden. Denk aan: raamovereenkomst waaronder dit contract valt, of een verwerkersovereenkomst die erbij hoort."
+msgid "Coherence with other contracts: the framework agreement this contract falls under, or the data processing agreement that goes with it."
+msgstr "Samenhang met andere contracten: de raamovereenkomst waaronder dit contract valt, of de verwerkersovereenkomst die erbij hoort."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
 msgid "Contacts"
-msgstr "Contactpersonen"
+msgstr "Contacten"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "Internal and external contact details for this contract. These are the five roles from the theory (see Module 1 Theory):"
-msgstr "Interne en externe contactgegevens bij dit contract. Dit zijn de vijf rollen uit de theorie (zie Module 1 Theorie):"
+msgid "Internal and external contact details for the contract, with role, name, department, email and phone. These are the roles from the theory: contract manager, budget holder, administrator and the supplier counterparts."
+msgstr "Interne en externe contactgegevens voor het contract, met rol, naam, afdeling, e-mail en telefoon. Dit zijn de rollen uit de theorie: contractmanager, budgethouder, beheerder en de tegenhangers bij de leverancier."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "Contact in the app"
-msgstr "Contactpersoon in de app"
+msgid "Importance and supply risk"
+msgstr "Belang en toeleveringsrisico"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "Role"
-msgstr "Rol"
+msgid "Two classifications help you decide how much management attention a contract deserves:"
+msgstr "Twee classificaties helpen je bepalen hoeveel managementaandacht een contract verdient:"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "Contract owner"
-msgstr "Contracteigenaar"
+msgid "<strong>Contract importance</strong> – how critical is this contract for the organisation?"
+msgstr "<strong>Belang van het contract</strong> – hoe kritisch is dit contract voor de organisatie?"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "Ultimately responsible"
-msgstr "Eindverantwoordelijk"
+msgid "<strong>Supply risk</strong> – how hard is it to replace the supplier?"
+msgstr "<strong>Toeleveringsrisico</strong> – hoe moeilijk is de leverancier te vervangen?"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "Contract and vendor manager"
-msgstr "Contract- en leveranciersmanager"
+msgid "Together they give a classification result that you can use to decide how intensively you steer."
+msgstr "Samen geven ze een classificatieresultaat waarmee je bepaalt hoe intensief je stuurt."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "Monitors and adjusts"
-msgstr "Monitort en stuurt bij"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "Budget holder"
-msgstr "Budgethouder"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "Monitors budget and legitimacy"
-msgstr "Bewaakt budget en rechtmatigheid"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "Buyer (tender reference)"
-msgstr "Inkoper (aanbestedingsreferentie)"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "Procedures and market knowledge"
-msgstr "Procedures en marktkennis"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "Make sure every contract has at least a <strong>contract owner</strong> filled in — without an owner the contract goes straight to \"Critical\" in the health indicator."
-msgstr "Zorg dat elk contract minimaal een <strong>contracteigenaar</strong> heeft ingevuld — zonder eigenaar gaat het contract direct naar \"Kritiek\" in de health-indicator."
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "Mandatory fields at registration"
-msgstr "Verplichte velden bij registratie"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "In the app only three fields are mandatory when creating a contract:"
-msgstr "In de app zijn slechts drie velden verplicht bij het aanmaken van een contract:"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "<strong>Contract title</strong>"
-msgstr "<strong>Contracttitel</strong>"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "<strong>Supplier</strong>"
-msgstr "<strong>Leverancier</strong>"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "<strong>Total contract value</strong>"
-msgstr "<strong>Totale contractwaarde</strong>"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "The threshold is deliberately kept low. You complete the other fields where useful."
-msgstr "De drempel is bewust laag gehouden. De overige velden vul je aan waar zinvol."
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "Kraljic classification"
-msgstr "Kraljic-classificatie"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "On this tab you also set the <strong>Kraljic classification</strong> (importance × supplier risk):"
-msgstr "Op deze tab stel je ook de <strong>Kraljic-classificatie</strong> in (belang × leveranciersrisico):"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "Classification"
-msgstr "Classificatie"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "Characteristics"
-msgstr "Kenmerken"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "Approach"
-msgstr "Aanpak"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "<strong>Strategic</strong>"
-msgstr "<strong>Strategisch</strong>"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "High importance + high risk"
-msgstr "Hoog belang + hoog risico"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "Intensive contract management + KPIs"
-msgstr "Intensief contractmanagement + KPI's"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "<strong>Leverage</strong>"
-msgstr "<strong>Hefboom</strong>"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "High importance + low risk"
-msgstr "Hoog belang + laag risico"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "Steer on price/value"
-msgstr "Sturen op prijs/waarde"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "<strong>Bottleneck</strong>"
-msgstr "<strong>Knelpunt</strong>"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "Low importance + high risk"
-msgstr "Laag belang + hoog risico"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "Control the risk, look for alternatives"
-msgstr "Risico beheersen, alternatieven zoeken"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "Low importance + low risk"
-msgstr "Laag belang + laag risico"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "Minimal contract management"
-msgstr "Minimaal contractmanagement"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_06
-msgid "The Kraljic matrix is one of the two common methods to decide which contracts you will actively manage. Note: a low-value contract can still have a big impact on operations."
-msgstr "De Kraljic-matrix is één van de twee gangbare methoden om te bepalen welke contracten je actief gaat managen. Let op: een contract met lage waarde kan tóch grote impact hebben op de bedrijfsvoering."
+msgid "<strong>Tip:</strong> start with the contracts that are both important and hard to replace. That is where good management pays off most."
+msgstr "<strong>Tip:</strong> begin met de contracten die zowel belangrijk als moeilijk vervangbaar zijn. Daar levert goed beheer het meeste op."
 
 #. module: clvm_academy
 #: model:slide.slide,name:clvm_academy.slide_app_07
-msgid "Supplier score"
-msgstr "Leverancierscore"
+msgid "Supplier performance: KPIs and evaluations"
+msgstr "Leveranciersprestaties: KPI's en beoordelingen"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_07
-msgid "Here you register <strong>KPI measurements</strong> and <strong>supplier assessments</strong> — the heart of contract management."
-msgstr "Hier registreer je <strong>KPI-metingen</strong> en <strong>leveranciersbeoordelingen</strong> — het hart van contractmanagement."
+msgid "On the <strong>Supplier score</strong> tab you record <strong>KPI measurements</strong> and <strong>supplier evaluations</strong> – the heart of contract management."
+msgstr "Op het tabblad <strong>Leveranciersscore</strong> leg je <strong>KPI-metingen</strong> en <strong>leveranciersbeoordelingen</strong> vast – het hart van contractmanagement."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_07
@@ -3629,68 +3109,58 @@ msgstr "Goede KPI's zijn:"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_07
-msgid "<strong>Objectively measurable</strong> — number of incidents, response time, percentage of milestones achieved."
-msgstr "<strong>Objectief meetbaar</strong> — aantal storingen, responstijd, percentage gehaalde mijlpalen."
+msgid "<strong>Objectively measurable</strong> – number of incidents, response time, percentage of milestones achieved."
+msgstr "<strong>Objectief meetbaar</strong> – aantal incidenten, reactietijd, percentage behaalde mijlpalen."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_07
-msgid "<strong>Agreed with the supplier</strong> — not devised unilaterally."
-msgstr "<strong>Afgesproken met de leverancier</strong> — niet eenzijdig bedacht."
+msgid "<strong>Agreed with the supplier</strong> – not devised unilaterally."
+msgstr "<strong>Afgesproken met de leverancier</strong> – niet eenzijdig bedacht."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_07
-msgid "<strong>Limited in number</strong> — start with 3 to 5; too many KPIs lead to bureaucracy."
-msgstr "<strong>Beperkt in aantal</strong> — begin met 3 à 5; te veel KPI's leiden tot bureaucratie."
+msgid "<strong>Limited in number</strong> – start with three to five; too many KPIs lead to bureaucracy."
+msgstr "<strong>Beperkt in aantal</strong> – begin met drie tot vijf; te veel KPI's leiden tot bureaucratie."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_07
-msgid "Inviting colleagues to evaluate"
-msgstr "Collega's uitnodigen voor evaluatie"
+msgid "Each KPI has a category, a score and an explanation. Scores use a <strong>scale from 1 to 5</strong>, so every KPI and evaluation is comparable across contracts."
+msgstr "Elke KPI heeft een categorie, een score en een toelichting. Scores gebruiken een <strong>schaal van 1 tot 5</strong>, zodat elke KPI en beoordeling vergelijkbaar is tussen contracten."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_07
-msgid "For a reliable supplier assessment, input from several stakeholders is essential. With the <strong>Send invitation</strong> button you can invite colleagues, internal customers or project leaders to give input anonymously and safely."
-msgstr "Voor een betrouwbare leveranciersbeoordeling is input van meerdere betrokkenen essentieel. Via de knop <strong>Uitnodiging versturen</strong> kun je collega's, interne klanten of projectleiders uitnodigen om anoniem en veilig input te geven."
+msgid "Supplier evaluation"
+msgstr "Leveranciersbeoordeling"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_07
-msgid "The assessor receives a <strong>secure link</strong> — no account required."
-msgstr "De beoordelaar ontvangt een <strong>beveiligde link</strong> — geen account vereist."
+msgid "An evaluation brings the KPI scores together into one judgment of the supplier. KPIs that have not been evaluated yet are listed separately, so nothing is forgotten."
+msgstr "Een beoordeling brengt de KPI-scores samen in één oordeel over de leverancier. KPI's die nog niet beoordeeld zijn staan apart in een lijst, zodat niets wordt vergeten."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_07
-msgid "Feedback is <strong>anonymous</strong>: you see the average scores, not who filled in what."
-msgstr "Feedback is <strong>anoniem</strong>: je ziet de gemiddelde scores, niet wie wat heeft ingevuld."
+msgid "Inviting colleagues"
+msgstr "Collega's uitnodigen"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_07
-msgid "Submitted scores are <strong>processed automatically</strong> into the supplier score as soon as the assessor is done."
-msgstr "Ingediende scores worden <strong>automatisch verwerkt</strong> in de leverancierscore zodra de beoordelaar klaar is."
+msgid "For a reliable assessment you need input from several stakeholders. With <strong>Invite stakeholder</strong> you invite colleagues to give their score and explanation. Their input is added to the evaluation, so the judgment does not rest on one person's opinion."
+msgstr "Voor een betrouwbare beoordeling heb je input van meerdere belanghebbenden nodig. Met <strong>Stakeholder uitnodigen</strong> nodig je collega's uit om hun score en toelichting te geven. Hun input wordt toegevoegd aan de beoordeling, zodat het oordeel niet op één mening rust."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_07
-msgid "Assessment scores"
-msgstr "Beoordelingsscores"
+msgid "Use the result"
+msgstr "Gebruik het resultaat"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_07
-msgid "After each evaluation moment you record the score. The app calculates the trend over time so you can see whether a supplier is improving or deteriorating."
-msgstr "Na elk evaluatiemoment leg je de score vast. De app berekent de trend over tijd zodat je ziet of een leverancier verbetert of verslechtert."
+msgid "Evaluation results feed the dashboard and the meeting cycle. Low scores are a reason to put a topic on the agenda of the next tactical meeting."
+msgstr "Beoordelingsresultaten voeden het dashboard en de overlegcyclus. Lage scores zijn een reden om een onderwerp op de agenda van het volgende tactische overleg te zetten."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_07
-msgid "The supplier score is the quantitative basis for the dashboard element <strong>Quality</strong>."
-msgstr "De leverancierscore is de kwantitatieve onderbouwing van het dashboardelement <strong>Kwaliteit</strong>."
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_07
-msgid "Final assessment"
-msgstr "Eindbeoordeling"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_07
-msgid "At the end of the contract you draw up a final assessment and archive it in the contract file. This is input for any new tender."
-msgstr "Aan het einde van het contract stel je een eindbeoordeling op en archiveer je die in het contractdossier. Dit is input voor een eventuele nieuwe aanbesteding."
+msgid "<strong>Tip:</strong> evaluate at a fixed moment, for example before every tactical meeting, so you can see the trend."
+msgstr "<strong>Tip:</strong> beoordeel op een vast moment, bijvoorbeeld voor elk tactisch overleg, zodat je de trend ziet."
 
 #. module: clvm_academy
 #: model:slide.slide,name:clvm_academy.slide_app_08
@@ -3699,93 +3169,133 @@ msgstr "SLA"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_08
-msgid "The SLA tab (Service Level Agreement) records the <strong>minimum performance levels</strong> the supplier must meet."
-msgstr "De SLA-tab (Service Level Agreement) legt de <strong>minimale prestatieniveaus</strong> vast waaraan de leverancier moet voldoen."
+msgid "The <strong>SLA</strong> tab (Service Level Agreement) records the <strong>minimum performance levels</strong> the supplier must meet."
+msgstr "Het tabblad <strong>SLA</strong> (Service Level Agreement) legt de <strong>minimale prestatieniveaus</strong> vast waaraan de leverancier moet voldoen."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_08
-msgid "What do you record here?"
-msgstr "Wat leg je hier vast?"
+msgid "What do you record?"
+msgstr "Wat leg je vast?"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_08
-msgid "Availability percentage (e.g. 99.5% uptime)"
-msgstr "Beschikbaarheidspercentage (bijv. 99,5% uptime)"
+msgid "Each SLA line has a subject, the agreed <strong>standard</strong>, the <strong>actual</strong> result, a <strong>weight</strong> and notes. Examples:"
+msgstr "Elke SLA-regel heeft een onderwerp, de afgesproken <strong>norm</strong>, het <strong>werkelijke</strong> resultaat, een <strong>gewicht</strong> en notities. Voorbeelden:"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_08
-msgid "Maximum recovery times for incidents (e.g. P1 resolved within 4 hours)"
-msgstr "Maximale hersteltijden bij storingen (bijv. P1 binnen 4 uur opgelost)"
+msgid "Availability percentage (for example 99.5% uptime)"
+msgstr "Beschikbaarheidspercentage (bijvoorbeeld 99,5% uptime)"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_08
-msgid "Penalties for non-compliance (malus) and bonuses for exceeding targets (bonus)"
-msgstr "Sancties bij niet-nakoming (malus) en bonussen bij overtreffen (bonus)"
+msgid "Maximum recovery time for incidents (for example priority 1 resolved within 4 hours)"
+msgstr "Maximale hersteltijd bij incidenten (bijvoorbeeld prioriteit 1 binnen 4 uur opgelost)"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_08
-msgid "Relation to Contractual agreements"
-msgstr "Verband met Contractuele afspraken"
+msgid "Penalties for non-compliance (malus) and bonuses for exceeding targets"
+msgstr "Boetes bij niet-nakoming (malus) en bonussen bij het overtreffen van doelen"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_08
-msgid "An SLA is a formal part of the contract. The <strong>Contractual agreements</strong> tab is about the broader scope and evaluation structure; the <strong>SLA tab</strong> is about the measurable minimum limit."
-msgstr "Een SLA is een formeel onderdeel van het contract. De <strong>Contractuele afspraken</strong>-tab gaat over de bredere scope en evaluatiestructuur; de <strong>SLA-tab</strong> gaat over de meetbare minimumgrens."
+msgid "The <strong>result</strong> is calculated by comparing actual to standard, and the weight determines how much a line counts."
+msgstr "Het <strong>resultaat</strong> wordt berekend door werkelijk en norm te vergelijken, en het gewicht bepaalt hoe zwaar een regel meetelt."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_08
-msgid "SLAs are particularly relevant for contracts with a big impact: to be managed intensively with KPIs, bonus/malus agreements and an SLA."
-msgstr "SLA's zijn met name relevant voor contracten met grote impact: intensief te managen met KPI's, bonus/malus-afspraken en een SLA."
+msgid "Relation to the agreements"
+msgstr "Relatie met de afspraken"
+
+#. module: clvm_academy
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_08
+msgid "An SLA is a formal part of the contract. The <em>Contractual agreements</em> tab describes the broader scope and evaluation structure; the <strong>SLA</strong> holds the measurable minimum limit."
+msgstr "Een SLA is een formeel onderdeel van het contract. Het tabblad <em>Contractuele afspraken</em> beschrijft de bredere scope en evaluatiestructuur; de <strong>SLA</strong> bevat de meetbare ondergrens."
+
+#. module: clvm_academy
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_08
+msgid "SLAs are particularly relevant for contracts with continuous services, such as hosting, cleaning or maintenance."
+msgstr "SLA's zijn vooral relevant voor contracten met doorlopende diensten, zoals hosting, schoonmaak of onderhoud."
+
+#. module: clvm_academy
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_08
+msgid "Use in practice"
+msgstr "Gebruik in de praktijk"
+
+#. module: clvm_academy
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_08
+msgid "Update the actual values at the agreed interval. A line that misses its standard becomes visible, so you can discuss it with the supplier and, if the contract allows it, apply a malus."
+msgstr "Werk de werkelijke waarden bij op het afgesproken interval. Een regel die de norm mist wordt zichtbaar, zodat je dit met de leverancier kunt bespreken en, als het contract het toestaat, een malus kunt toepassen."
+
+#. module: clvm_academy
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_08
+msgid "<strong>Rule of thumb:</strong> an SLA you do not measure is a promise you cannot enforce."
+msgstr "<strong>Vuistregel:</strong> een SLA die je niet meet is een belofte die je niet kunt afdwingen."
 
 #. module: clvm_academy
 #: model:slide.slide,name:clvm_academy.slide_app_09
-msgid "Spend control"
-msgstr "Spend control"
+msgid "Costs and indexation"
+msgstr "Kosten en indexatie"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_09
-msgid "Here the <strong>controller role</strong> and the <strong>budget holder</strong> monitor the financial side of the contract. This is the dashboard element <strong>Money</strong>."
-msgstr "Hier bewaken de <strong>controllerrol</strong> en de <strong>budgethouder</strong> de financiële kant van het contract. Dit is het dashboardelement <strong>Geld</strong>."
+msgid "The <strong>Spend control</strong> tab helps the <strong>controller</strong> and the <strong>budget holder</strong> monitor the financial side of the contract. This is the <em>Money</em> element of the dashboard."
+msgstr "Het tabblad <strong>Spend control</strong> helpt de <strong>controller</strong> en de <strong>budgethouder</strong> de financiële kant van het contract te bewaken. Dit is het element <em>Geld</em> van het dashboard."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_09
-msgid "What do you see here?"
-msgstr "Wat zie je hier?"
+msgid "What do you record?"
+msgstr "Wat leg je vast?"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_09
-msgid "<strong>Contract value</strong> vs. <strong>actual spend</strong> — percentage of utilisation."
-msgstr "<strong>Contractwaarde</strong> vs. <strong>werkelijk spend</strong> — procentuele benutting."
+msgid "<strong>Periodic costs</strong> – recurring amounts with a start date, an end date and an index percentage. The amount including indexation is calculated for you."
+msgstr "<strong>Periodieke kosten</strong> – terugkerende bedragen met een startdatum, een einddatum en een indexpercentage. Het bedrag inclusief indexatie wordt voor je berekend."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_09
-msgid "<strong>Recurring costs</strong> (monthly, annual) and <strong>one-off costs</strong> (implementation, licence)."
-msgstr "<strong>Periodieke kosten</strong> (maandelijks, jaarlijks) en <strong>eenmalige kosten</strong> (implementatie, licentie)."
+msgid "<strong>One-off costs</strong> – implementation, licences or set-up."
+msgstr "<strong>Eenmalige kosten</strong> – implementatie, licenties of inrichting."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_09
-msgid "<strong>Indexation type and percentage</strong> — automatic price adjustment per period."
-msgstr "<strong>Indexeringstype en -percentage</strong> — automatische prijsaanpassing per periode."
+msgid "<strong>Forecast, actual costs and paid</strong> – so you see the <strong>difference</strong> between what you expected and what you spent."
+msgstr "<strong>Prognose, werkelijke kosten en betaald</strong> – zodat je het <strong>verschil</strong> ziet tussen wat je verwachtte en wat je uitgaf."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_09
-msgid "<strong>Overspend signal</strong> — the app warns you if you are about to exceed the contract value."
-msgstr "<strong>Overspend-signaal</strong> — de app waarschuwt als je de contractwaarde dreigt te overschrijden."
+msgid "<strong>Broker markup</strong> – if a broker is involved, the markup is added to the total contract costs."
+msgstr "<strong>Makelaarsopslag</strong> – als er een makelaar betrokken is, wordt de opslag bij de totale contractkosten opgeteld."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_09
-msgid "Forecast"
-msgstr "Prognose"
+msgid "<strong>Indexation periods</strong> – when and by how much prices are adjusted."
+msgstr "<strong>Indexatieperioden</strong> – wanneer en met hoeveel prijzen worden aangepast."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_09
-msgid "The forecast indicator calculates, based on the current spend pace, whether you will stay within the contract value."
-msgstr "De prognose-indicator berekent op basis van het huidige spend-tempo of je binnen de contractwaarde blijft."
+msgid "Total contract costs"
+msgstr "Totale contractkosten"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_09
-msgid "Tip: always fill in the annual costs at the start — then the app can make a reliable forecast."
-msgstr "Tip: vul bij aanvang altijd de jaarlijkse kosten in — dan kan de app een betrouwbare prognose maken."
+msgid "The total brings forecast and actuals together. A growing difference is an early warning that you are about to exceed the budget."
+msgstr "Het totaal brengt prognose en werkelijke kosten samen. Een groeiend verschil is een vroege waarschuwing dat je het budget dreigt te overschrijden."
+
+#. module: clvm_academy
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_09
+msgid "Link with accounting"
+msgstr "Koppeling met boekhouding"
+
+#. module: clvm_academy
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_09
+msgid "CLVM stores contract costs, not invoices. Bookkeeping runs in your accounting system. The costs you register here are the basis for steering and reporting."
+msgstr "CLVM legt contractkosten vast, geen facturen. De boekhouding loopt in je financiële systeem. De kosten die je hier registreert zijn de basis voor sturing en rapportage."
+
+#. module: clvm_academy
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_09
+msgid "<strong>Tip:</strong> put the indexation date in the calendar, then you can still discuss a price increase before it takes effect."
+msgstr "<strong>Tip:</strong> controleer de indexatiedatum in de kalender, dan kun je een prijsverhoging nog bespreken voordat die ingaat."
 
 #. module: clvm_academy
 #: model:slide.slide,name:clvm_academy.slide_app_10
@@ -3794,8 +3304,8 @@ msgstr "Risico's"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_10
-msgid "Here you register <strong>contract risks</strong> and the associated control measures. This is the dashboard element <strong>Risks</strong>."
-msgstr "Hier registreer je <strong>contractrisico's</strong> en bijbehorende beheersmaatregelen. Dit is het dashboardelement <strong>Risico's</strong>."
+msgid "On the <strong>Risks</strong> tab you register <strong>contract risks</strong> and the control measures that go with them. This is the <em>Risks</em> element of the dashboard."
+msgstr "Op het tabblad <strong>Risico's</strong> registreer je <strong>contractrisico's</strong> en de beheersmaatregelen die erbij horen. Dit is het element <em>Risico's</em> van het dashboard."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_10
@@ -3804,58 +3314,98 @@ msgstr "Wat leg je vast?"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_10
-msgid "Description of the risk"
-msgstr "Beschrijving van het risico"
+msgid "Field"
+msgstr "Veld"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_10
-msgid "Likelihood (low / medium / high)"
-msgstr "Kans (laag / midden / hoog)"
+msgid "Meaning"
+msgstr "Betekenis"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_10
-msgid "Impact (low / medium / high)"
-msgstr "Impact (laag / midden / hoog)"
+msgid "<strong>Risk</strong>"
+msgstr "<strong>Risico</strong>"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_10
-msgid "Measure to control the risk"
-msgstr "Maatregel om het risico te beheersen"
+msgid "Description of what could go wrong"
+msgstr "Beschrijving van wat er mis kan gaan"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_10
-msgid "Owner of the measure"
-msgstr "Eigenaar van de maatregel"
+msgid "<strong>Likelihood</strong>"
+msgstr "<strong>Kans</strong>"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_10
-msgid "Link with Signals (portfolio)"
-msgstr "Samenhang met Signalen (portfolio)"
+msgid "How likely is it?"
+msgstr "Hoe waarschijnlijk is het?"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_10
-msgid "External signals on the Portfolio Dashboard can be a reason to register a new risk here. From external signal → internal risk with measure is the active movement of contract management."
-msgstr "Externe signalen op het Portfolio Dashboard kunnen aanleiding geven om hier een nieuw risico te registreren. Van extern signaal → intern risico met maatregel is de actieve beweging van contractmanagement."
+msgid "How serious would it be?"
+msgstr "Hoe ernstig zou het zijn?"
+
+#. module: clvm_academy
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_10
+msgid "<strong>Risk rating</strong>"
+msgstr "<strong>Risicoscore</strong>"
+
+#. module: clvm_academy
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_10
+msgid "The combination of likelihood and impact"
+msgstr "De combinatie van kans en impact"
+
+#. module: clvm_academy
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_10
+msgid "<strong>Measure and owner</strong>"
+msgstr "<strong>Maatregel en eigenaar</strong>"
+
+#. module: clvm_academy
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_10
+msgid "What you do about it and who is responsible"
+msgstr "Wat je eraan doet en wie verantwoordelijk is"
+
+#. module: clvm_academy
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_10
+msgid "Link with signals"
+msgstr "Koppeling met signalen"
+
+#. module: clvm_academy
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_10
+msgid "Signals on the Portfolio Dashboard, such as news about a supplier, can be a reason to register a new risk here. Going from an external signal to an internal risk with a measure is the active movement of contract management."
+msgstr "Signalen op het Portfolio Dashboard, zoals nieuws over een leverancier, kunnen een reden zijn om hier een nieuw risico te registreren. Van extern signaal naar intern risico met maatregel: dat is de actieve beweging van contractmanagement."
+
+#. module: clvm_academy
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_10
+msgid "Follow up with tasks"
+msgstr "Opvolgen met taken"
+
+#. module: clvm_academy
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_10
+msgid "Turn a measure into a <strong>task</strong> that is assigned to an owner and shows up in <em>Follow-up</em> and in the calendar. That way a risk does not stay on paper."
+msgstr "Maak van een maatregel een <strong>taak</strong> die aan een eigenaar wordt toegewezen en zichtbaar is in <em>Opvolging</em> en in de kalender. Zo blijft een risico niet op papier staan."
+
+#. module: clvm_academy
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_10
+msgid "<strong>Tip:</strong> review the risks at every strategic meeting. A risk without an owner is only a worry."
+msgstr "<strong>Tip:</strong> loop de risico's door bij elk strategisch overleg. Een risico zonder eigenaar is slechts een zorg."
 
 #. module: clvm_academy
 #: model:slide.slide,name:clvm_academy.slide_app_11
-msgid "B12 — Calendar: planning and contract moments"
-msgstr "B12 — Kalender: planning en contractmomenten"
+msgid "Calendar, tasks and follow-up"
+msgstr "Kalender, taken en opvolging"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
-msgid "The <strong>Calendar</strong> shows all contract moments of all your contracts in one timeline. That way you see at a glance what is coming and can plan."
-msgstr "De <strong>Kalender</strong> toont alle contractmomenten van al jouw contracten in één tijdlijn. Zo zie je in één oogopslag wat er op je afkomt en kun je plannen."
+msgid "Calendar"
+msgstr "Kalender"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
-msgid "Which moments do you see?"
-msgstr "Welke momenten zie je?"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
-msgid "Colour"
-msgstr "Kleur"
+msgid "The <strong>Calendar</strong> shows all contract moments of all your contracts in one timeline, in the standard Odoo calendar. That way you see at a glance what is coming."
+msgstr "De <strong>Kalender</strong> toont alle contractmomenten van al je contracten in één tijdlijn, in de standaard Odoo-kalender. Zo zie je in één oogopslag wat eraan komt."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
@@ -3869,13 +3419,8 @@ msgstr "<strong>Einddatum</strong>"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
-msgid "Red"
-msgstr "Rood"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
-msgid "Contract expires — action needed"
-msgstr "Contract loopt af — actie nodig"
+msgid "Contract expires – action needed"
+msgstr "Contract loopt af – actie nodig"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
@@ -3884,13 +3429,8 @@ msgstr "<strong>Startdatum</strong>"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
-msgid "Green"
-msgstr "Groen"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
 msgid "Contract starts"
-msgstr "Contract gaat van start"
+msgstr "Contract start"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
@@ -3899,13 +3439,8 @@ msgstr "<strong>Verlenging</strong>"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
-msgid "Orange"
-msgstr "Oranje"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
 msgid "Renewal date or notice period"
-msgstr "Verlengingsdatum of opzegtermijn"
+msgstr "Verlengdatum of opzegtermijn"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
@@ -3914,13 +3449,13 @@ msgstr "<strong>Overleg</strong>"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
-msgid "Purple"
-msgstr "Paars"
+msgid "Planned evaluation meeting (operational, tactical or strategic)"
+msgstr "Gepland evaluatieoverleg (operationeel, tactisch of strategisch)"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
-msgid "Planned evaluation meeting (operational / tactical / strategic)"
-msgstr "Gepland evaluatie-overleg (operationeel / tactisch / strategisch)"
+msgid "<strong>Deliverable</strong>"
+msgstr "<strong>Oplevering</strong>"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
@@ -3930,12 +3465,7 @@ msgstr "Mijlpaal of op te leveren resultaat"
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
 msgid "<strong>Indexation</strong>"
-msgstr "<strong>Indexering</strong>"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
-msgid "Teal"
-msgstr "Blauwgroen"
+msgstr "<strong>Indexatie</strong>"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
@@ -3944,148 +3474,148 @@ msgstr "Datum van prijsaanpassing"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
-msgid "<strong>Tasks</strong>"
-msgstr "<strong>Taken</strong>"
+msgid "<strong>Task</strong>"
+msgstr "<strong>Taak</strong>"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
-msgid "Grey"
-msgstr "Grijs"
+msgid "Manually added action item"
+msgstr "Handmatig toegevoegd actiepunt"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
-msgid "Manually added action items"
-msgstr "Handmatig toegevoegde actiepunten"
+msgid "Because it is the Odoo calendar, you can also see your own meetings next to your contract moments."
+msgstr "Omdat het de Odoo-kalender is, zie je ook je eigen afspraken naast je contractmomenten."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
-msgid "Adding tasks from the calendar"
-msgstr "Taken toevoegen vanuit de kalender"
+msgid "Follow-up"
+msgstr "Opvolging"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
-msgid "You can create a task straight from the calendar (click a date → new item). Fill in: description, planning from/to, people involved, priority and status. That way you link an action to the right contract date."
-msgstr "Je kunt direct vanuit de kalender een taak aanmaken (datum klikken → nieuw item). Vul in: omschrijving, planning van/tot, betrokken personen, prioriteit en status. Zo koppel je een actie aan de juiste contractdatum."
+msgid "The <strong>Follow-up</strong> menu holds two lists:"
+msgstr "Het menu <strong>Opvolging</strong> bevat twee lijsten:"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
-msgid "View: week or month"
-msgstr "Weergave: week of maand"
+msgid "<strong>Contract work items</strong> – the action points that come out of your contracts."
+msgstr "<strong>Contracttaken</strong> – de actiepunten die uit je contracten voortkomen."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
-msgid "Switch between week and month view. The week view shows more detail per day; the month view gives the big picture for planning and capacity."
-msgstr "Schakel tussen week- en maandweergave. De weekweergave toont meer detail per dag; de maandweergave geeft het grote plaatje voor planning en capaciteit."
+msgid "<strong>Tasks</strong> – normal Odoo project tasks linked to a contract, with an assignee, a deadline and a stage."
+msgstr "<strong>Taken</strong> – gewone Odoo-projecttaken gekoppeld aan een contract, met een verantwoordelijke, een deadline en een fase."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
-msgid "Link with the Portfolio Dashboard"
-msgstr "Koppeling met Portfolio Dashboard"
+msgid "You can create a task from the calendar, from the dossier or from the dashboard. Readers can also modify tasks and meetings, so the whole team can keep the follow-up up to date."
+msgstr "Je maakt een taak aan vanuit de kalender, het dossier of het dashboard. Lezers kunnen taken en overleggen ook aanpassen, zodat het hele team de opvolging actueel houdt."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
-msgid "The action items and evaluation moments you record in the Dashboard appear automatically in the Calendar. The Calendar is therefore not a separate function — it is the timeline view of everything that is going on in your contracts."
-msgstr "De actiepunten en evaluatiemomenten die je in het Dashboard vastlegt, verschijnen automatisch in de Kalender. De Kalender is dus geen losse functie — het is de tijdlijnweergave van alles wat er in je contracten speelt."
+msgid "Notice periods"
+msgstr "Opzegtermijnen"
+
+#. module: clvm_academy
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
+msgid "The most expensive mistake in contract management is missing a notice period. Check the calendar every week and plan the decision <em>before</em> the notice date."
+msgstr "De duurste fout in contractmanagement is een gemiste opzegtermijn. Controleer de kalender wekelijks en plan het besluit <em>vóór</em> de opzegdatum."
+
+#. module: clvm_academy
+#: model_terms:slide.slide,html_content:clvm_academy.slide_app_11
+msgid "<strong>Tip:</strong> subscribe to the tasks that matter to you so Odoo notifies you when something changes."
+msgstr "<strong>Tip:</strong> volg de taken die voor jou belangrijk zijn, dan meldt Odoo het als er iets verandert."
 
 #. module: clvm_academy
 #: model:slide.slide,name:clvm_academy.slide_app_12
-msgid "Management and access"
-msgstr "Beheer en toegang"
+msgid "Management, access and settings"
+msgstr "Beheer, toegang en instellingen"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_12
-msgid "The <strong>Users and Access</strong> screen is the working area of the <strong>application administrator</strong> — the fifth management role."
-msgstr "Het scherm <strong>Gebruikers en Toegang</strong> is het werkterrein van de <strong>applicatiebeheerder</strong> — de vijfde beheersrol."
+msgid "Access and configuration are the working area of the <strong>application administrator</strong>, the fifth management role."
+msgstr "Toegang en configuratie zijn het werkgebied van de <strong>applicatiebeheerder</strong>, de vijfde beheerrol."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_12
-msgid "Well-arranged authorisations are crucial: the right people must be able to see and edit the right contracts."
-msgstr "Goed geregelde autorisaties zijn cruciaal: de juiste mensen moeten de juiste contracten kunnen zien en bewerken."
+msgid "Users and roles"
+msgstr "Gebruikers en rollen"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_12
-msgid "What does the application administrator do here?"
-msgstr "Wat doet de applicatiebeheerder hier?"
+msgid "CLVM uses standard Odoo users and three role levels, each including the one before it:"
+msgstr "CLVM gebruikt standaard Odoo-gebruikers en drie rolniveaus, die elk het vorige omvatten:"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_12
-msgid "Create users with a temporary password"
-msgstr "Gebruikers aanmaken met tijdelijk wachtwoord"
+msgid "Role"
+msgstr "Rol"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_12
-msgid "Assign roles (contract manager / budget holder / administrator / super admin)"
-msgstr "Rollen toekennen (contractmanager / budgethouder / beheerder / superadmin)"
+msgid "Can do"
+msgstr "Kan"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_12
-msgid "Arrange domain access per department or organisational unit"
-msgstr "Domeintoegang regelen per afdeling of organisatieonderdeel"
+msgid "<strong>CLVM Reader</strong>"
+msgstr "<strong>CLVM Lezer</strong>"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_12
-msgid "Reset passwords and (de)activate users"
-msgstr "Wachtwoord resetten en gebruikers (de)activeren"
+msgid "View contracts and follow up on tasks and meetings"
+msgstr "Contracten bekijken en taken en overleggen opvolgen"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_12
-msgid "Manage custom roles"
-msgstr "Aangepaste rollen beheren"
+msgid "Also create and edit contracts and their dossier"
+msgstr "Ook contracten en hun dossier aanmaken en bewerken"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_12
-msgid "Roles in the app"
-msgstr "Rollen in de app"
+msgid "Also manage the configuration and the catalogs"
+msgstr "Ook de configuratie en de catalogi beheren"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_12
-msgid "App role"
-msgstr "App-rol"
+msgid "You assign these roles on the Odoo user form. Contracts are separated per company, so multi-company setups keep their data apart."
+msgstr "Je kent deze rollen toe op het Odoo-gebruikersformulier. Contracten zijn gescheiden per bedrijf, zodat multi-company-omgevingen hun gegevens apart houden."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_12
-msgid "Responsibility"
-msgstr "Verantwoordelijkheid"
+msgid "Catalogs"
+msgstr "Catalogi"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_12
-msgid "<strong>Contract manager</strong>"
-msgstr "<strong>Contractmanager</strong>"
+msgid "Domains, contract types and categories are catalogs that you maintain in the configuration. Adjust them to the vocabulary of your organisation."
+msgstr "Domeinen, contracttypen en categorieën zijn catalogi die je in de configuratie onderhoudt. Pas ze aan op het vocabulaire van je organisatie."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_12
-msgid "Registration, administration and daily steering"
-msgstr "Registratie, beheer en dagelijkse sturing"
+msgid "AI and news settings"
+msgstr "AI- en nieuwsinstellingen"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_12
-msgid "<strong>Budget holder</strong>"
-msgstr "<strong>Budgethouder</strong>"
+msgid "On the company form, under the <em>CLVM</em> page, the administrator decides whether AI features and the supplier news signals (GDELT) are enabled and sets the Azure OpenAI connection. Everything is optional and off by default, and the app explains what is sent and where before you switch it on."
+msgstr "Op het bedrijfsformulier, onder de pagina <em>CLVM</em>, bepaalt de beheerder of AI-functies en de leveranciersnieuws-signalen (GDELT) aan staan en stelt de Azure OpenAI-verbinding in. Alles is optioneel en staat standaard uit, en de app legt uit wat er wordt verzonden en waarheen voordat je het aanzet."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_12
-msgid "Budget and legitimacy"
-msgstr "Budget en rechtmatigheid"
+msgid "Management overview"
+msgstr "Managementoverzicht"
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_12
-msgid "<strong>Administrator</strong>"
-msgstr "<strong>Beheerder</strong>"
+msgid "<em>Reporting → Management overview</em> shows the financial, operational and internal view of the portfolio for managers who do not work in the dossier every day."
+msgstr "<em>Rapportages → Managementoverzicht</em> toont het financiële, operationele en interne beeld van het portfolio voor managers die niet dagelijks in het dossier werken."
 
 #. module: clvm_academy
 #: model_terms:slide.slide,html_content:clvm_academy.slide_app_12
-msgid "System, users and access"
-msgstr "Systeem, gebruikers en toegang"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_12
-msgid "<strong>Super admin</strong>"
-msgstr "<strong>Superadmin</strong>"
-
-#. module: clvm_academy
-#: model_terms:slide.slide,html_content:clvm_academy.slide_app_12
-msgid "Full rights"
-msgstr "Volledige rechten"
+msgid "<strong>Rule of thumb:</strong> give people the lowest role that lets them do their job. Most colleagues only need to be Reader."
+msgstr "<strong>Vuistregel:</strong> geef mensen de laagste rol waarmee ze hun werk kunnen doen. De meeste collega's hebben genoeg aan Lezer."
 
 #. module: clvm_academy
 #: model:survey.survey,title:clvm_academy.survey_b
