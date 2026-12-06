@@ -1,0 +1,97 @@
+// CLVM Academy: calmer typography for lesson articles (fullscreen and normal view).
+.o_wslide_fs_article_content,
+.o_wslides_lesson_content_type {
+    > div, &.o_wslide_fs_article_content {
+        // lesson body
+        font-size: 1rem;
+        line-height: 1.75;
+        color: #3d3d3d;
+    }
+
+    .bg-white, &.bg-white {
+        max-width: 46rem;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 2rem 1.5rem 3rem !important;
+    }
+
+    p {
+        margin: 0 0 1.1rem;
+    }
+
+    // blank spacer paragraphs from the original lessons
+    p:has(> br:only-child) {
+        display: none;
+    }
+
+    h2 {
+        font-size: 1.45rem;
+        font-weight: 600;
+        line-height: 1.3;
+        margin: 2.4rem 0 1rem;
+    }
+
+    h3 {
+        font-size: 1.15rem;
+        font-weight: 600;
+        line-height: 1.35;
+        margin: 2.2rem 0 0.75rem;
+        padding-top: 0.4rem;
+        border-top: 1px solid #e6e6e6;
+    }
+
+    h2:first-child, h3:first-child {
+        margin-top: 0.5rem;
+        border-top: 0;
+        padding-top: 0;
+    }
+
+    ul, ol {
+        margin: 0 0 1.25rem;
+        padding-left: 1.4rem;
+
+        li {
+            margin-bottom: 0.45rem;
+        }
+    }
+
+    img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+        margin: 1.75rem auto;
+        border: 1px solid #e3e3e3;
+        border-radius: 0.5rem;
+    }
+
+    blockquote {
+        margin: 1.75rem 0;
+        padding: 0.9rem 1.2rem;
+        border-left: 4px solid #8b7aa8;
+        background: #f6f4f9;
+        border-radius: 0 0.4rem 0.4rem 0;
+
+        p:last-child {
+            margin-bottom: 0;
+        }
+    }
+
+    table {
+        width: 100%;
+        margin: 1.5rem 0 1.75rem;
+        border-collapse: collapse;
+        font-size: 0.95rem;
+
+        th, td {
+            padding: 0.6rem 0.8rem;
+            border: 1px solid #e3e3e3;
+            vertical-align: top;
+        }
+
+        th {
+            background: #f3f1f6;
+            font-weight: 600;
+            text-align: left;
+        }
+    }
+}
