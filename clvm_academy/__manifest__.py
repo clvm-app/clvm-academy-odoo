@@ -11,7 +11,7 @@ and Dutch.
     "support": "info@clvm.nl",
     "version": "19.0.1.0.0",
     "category": "Website/eLearning",
-    "license": "OPL-1",
+    "license": "Other OSI approved licence",
     "depends": ["website_slides_survey"],
     "data": ["data/academy.xml"],
     "installable": True,
