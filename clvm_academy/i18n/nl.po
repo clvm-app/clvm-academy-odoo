@@ -3629,28 +3629,28 @@ msgstr "Beantwoord alle vragen. Je hebt minimaal 75% goed nodig om het bewijs va
 
 #. module: clvm_academy
 #: model:survey.question,title:clvm_academy.question_14
-msgid "Which screen do you use for administrative list management and bulk actions, and which for daily steering per contract?"
-msgstr "Welk scherm gebruik je voor administratief lijstbeheer en bulkacties, en welk voor dagelijkse sturing per contract?"
+msgid "Which menu do you use for administrative list management and bulk actions, and which for daily steering per contract?"
+msgstr "Welk menu gebruik je voor administratief lijstbeheer en bulkacties, en welk voor dagelijkse sturing per contract?"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_14_1
-msgid "Dashboard for list management, Contract administration screen for daily steering"
-msgstr "Dashboard voor lijstbeheer, Contractbeheer-scherm voor dagelijkse sturing"
+msgid "Dashboard for list management, Contract list for daily steering"
+msgstr "Dashboard voor lijstbeheer, Contractenlijst voor dagelijkse sturing"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_14_2
 msgid "Both are equivalent — it does not matter which you use"
-msgstr "Beiden zijn gelijkwaardig — het maakt niet uit welk je gebruikt"
+msgstr "Beide zijn gelijkwaardig — het maakt niet uit welke je gebruikt"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_14_3
-msgid "Contract administration screen for administration and bulk actions, Dashboard for daily steering"
-msgstr "Contractbeheer-scherm voor administratie en bulkacties, Dashboard voor dagelijkse sturing"
+msgid "Contract list for administration and bulk actions, Dashboard for daily steering"
+msgstr "Contractenlijst voor administratie en bulkacties, Dashboard voor dagelijkse sturing"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_14_4
-msgid "The Reporting screen for list management, Dashboard for everything else"
-msgstr "Het Rapportage-scherm voor lijstbeheer, Dashboard voor al het overige"
+msgid "Reporting for list management, Dashboard for everything else"
+msgstr "Rapportages voor lijstbeheer, Dashboard voor al het andere"
 
 #. module: clvm_academy
 #: model:survey.question,title:clvm_academy.question_18
@@ -3660,42 +3660,42 @@ msgstr "Hoe helpt het Portfolio Dashboard om contracten op tijd op te zeggen of 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_18_1
 msgid "Via monthly e-mail reports with all expiry dates"
-msgstr "Via maandelijkse e-mailrapporten met alle verloopdata"
+msgstr "Via maandelijkse e-mailrapportages met alle einddata"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_18_2
-msgid "Via the quick filter \"Expiring contracts\" (30/60/90/120 days) and generating a draft letter from Contract administration"
-msgstr "Via de snelfilter \"Aflopende contracten\" (30/60/90/120 dagen) en een conceptbrief genereren vanuit Contractbeheer"
+msgid "Via the \"Expiring contracts\" block, which shows how many contracts end within 30, 60, 90 or 120 days, and the Calendar with end and notice dates"
+msgstr "Via het blok \"Aflopende contracten\", dat toont hoeveel contracten binnen 30, 60, 90 of 120 dagen eindigen, en de Kalender met eind- en opzegdata"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_18_3
 msgid "The app automatically sends termination letters to the supplier"
-msgstr "De app stuurt automatisch opzeggingsbrieven naar de leverancier"
+msgstr "De app stuurt automatisch opzegbrieven naar de leverancier"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_18_4
 msgid "Via an external alerting system outside the app"
-msgstr "Via een extern signaleringssysteem buiten de app"
+msgstr "Via een extern waarschuwingssysteem buiten de app"
 
 #. module: clvm_academy
 #: model:survey.question,title:clvm_academy.question_15
-msgid "Which fields are mandatory in the app when creating a contract?"
-msgstr "Welke velden zijn in de app verplicht bij het aanmaken van een contract?"
+msgid "Which fields are mandatory when creating a contract in the app?"
+msgstr "Welke velden zijn verplicht bij het aanmaken van een contract in de app?"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_15_1
 msgid "All fields from the minimum list"
-msgstr "Alle velden uit de minimumlijst"
+msgstr "Alle velden uit de minimale lijst"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_15_2
-msgid "Only Contract number"
-msgstr "Alleen Contractnummer"
+msgid "Only the contract number"
+msgstr "Alleen het contractnummer"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_15_3
-msgid "Contract title, Supplier and Total contract value"
-msgstr "Contracttitel, Leverancier en Totale contractwaarde"
+msgid "Contract name and Supplier (the reference number is assigned automatically)"
+msgstr "Contractnaam en Leverancier (het referentienummer wordt automatisch toegekend)"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_15_4
@@ -3704,8 +3704,8 @@ msgstr "Er zijn geen verplichte velden"
 
 #. module: clvm_academy
 #: model:survey.question,title:clvm_academy.question_16
-msgid "On which tab in the Dashboard do you record the Kraljic classification?"
-msgstr "Op welke tab in het Dashboard leg je de Kraljic-classificatie vast?"
+msgid "On which tab of the contract dossier do you record the importance and supply risk of a contract?"
+msgstr "Op welk tabblad van het contractdossier leg je het belang en het toeleveringsrisico van een contract vast?"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_16_1
@@ -3715,7 +3715,7 @@ msgstr "Spend control"
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_16_2
 msgid "Supplier score"
-msgstr "Leverancierscore"
+msgstr "Leveranciersscore"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_16_3
@@ -3724,18 +3724,18 @@ msgstr "Basis contractinformatie"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_16_4
-msgid "Documents"
-msgstr "Documenten"
+msgid "Communication"
+msgstr "Communicatie"
 
 #. module: clvm_academy
 #: model:survey.question,title:clvm_academy.question_17
 msgid "On which tab do you register KPI measurements and supplier assessments?"
-msgstr "Op welke tab registreer je KPI-metingen en leveranciersbeoordelingen?"
+msgstr "Op welk tabblad registreer je KPI-metingen en leveranciersbeoordelingen?"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_17_1
 msgid "Supplier score"
-msgstr "Leverancierscore"
+msgstr "Leveranciersscore"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_17_2
@@ -3744,13 +3744,13 @@ msgstr "Contractuele afspraken"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_17_3
-msgid "AI Analysis"
-msgstr "AI Analyse"
+msgid "AI Lab"
+msgstr "AI Lab"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_17_4
-msgid "Supplier news"
-msgstr "Leveranciersnieuwtjes"
+msgid "Communication"
+msgstr "Communicatie"
 
 #. module: clvm_academy
 #: model:survey.question,title:clvm_academy.question_19
@@ -3765,7 +3765,7 @@ msgstr "AI beslist, de mens controleert achteraf"
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_19_2
 msgid "AI proposes, the human decides and checks before saving"
-msgstr "AI stelt voor, de mens beslist en controleert vóór opslaan"
+msgstr "AI stelt voor, de mens beslist en controleert vóór het opslaan"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_19_3
@@ -3775,107 +3775,107 @@ msgstr "AI mag alleen door beheerders worden gebruikt"
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_19_4
 msgid "AI results do not need to be checked"
-msgstr "AI-resultaten hoeven niet gecontroleerd te worden"
+msgstr "AI-resultaten hoeven niet te worden gecontroleerd"
 
 #. module: clvm_academy
 #: model:survey.question,title:clvm_academy.question_20
-msgid "Which app role has the responsibility of \"application administrator\" and on which screen does it work?"
-msgstr "Welke app-rol heeft de verantwoordelijkheid van \"applicatiebeheerder\" en op welk scherm werkt die?"
+msgid "Who has the responsibility of \"application administrator\" and where does that person work?"
+msgstr "Wie heeft de verantwoordelijkheid van \"applicatiebeheerder\" en waar werkt die persoon?"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_20_1
-msgid "The contract manager, on the Portfolio Dashboard"
-msgstr "De contractmanager, op het Portfolio Dashboard"
+msgid "The budget holder, on the Portfolio Dashboard"
+msgstr "De budgethouder, op het Portfolio Dashboard"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_20_2
-msgid "The contract owner, on the Contract administration screen"
-msgstr "De contracteigenaar, op het Contractbeheer-scherm"
+msgid "The contract owner, in the Contract list"
+msgstr "De contracteigenaar, in de Contractenlijst"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_20_3
-msgid "The administrator / super admin, on the Users and Access screen"
-msgstr "De beheerder / superadmin, op het scherm Gebruikers en Toegang"
+msgid "A user with the CLVM Manager role, on the Odoo user form and the CLVM page of the company settings"
+msgstr "Een gebruiker met de rol CLVM Manager, op het Odoo-gebruikersformulier en de CLVM-pagina van de bedrijfsinstellingen"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_20_4
-msgid "The buyer, on the Reporting screen"
-msgstr "De inkoper, op het Rapportagescherm"
+msgid "The buyer, in the Reporting menu"
+msgstr "De inkoper, in het menu Rapportages"
 
 #. module: clvm_academy
 #: model:survey.question,title:clvm_academy.question_33
-msgid "What colour does an end-date event have in the Calendar?"
-msgstr "Welke kleur heeft een einddatum-event in de Kalender?"
+msgid "Where do you see the end, renewal and meeting dates of all your contracts in one timeline?"
+msgstr "Waar zie je de eind-, verleng- en overlegdata van al je contracten in één tijdlijn?"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_33_1
-msgid "Green — contract starts"
-msgstr "Groen — contract gaat van start"
+msgid "In the Calendar menu"
+msgstr "In het menu Kalender"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_33_2
-msgid "Purple — evaluation meeting planned"
-msgstr "Paars — evaluatie-overleg gepland"
+msgid "Only in the contract list"
+msgstr "Alleen in de contractenlijst"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_33_3
-msgid "Orange — renewal date or notice period"
-msgstr "Oranje — verlengingsdatum of opzegtermijn"
+msgid "In an e-mail digest that Odoo sends every month"
+msgstr "In een e-mailoverzicht dat Odoo elke maand verstuurt"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_33_4
-msgid "Red — contract expires, action required"
-msgstr "Rood — contract loopt af, actie vereist"
+msgid "Nowhere — you have to open each contract"
+msgstr "Nergens — je moet elk contract openen"
 
 #. module: clvm_academy
 #: model:survey.question,title:clvm_academy.question_32
-msgid "You want to set ten expired contracts to \"Completed\" in one action. How do you do that in the Contract administration screen?"
-msgstr "Je wilt tien verlopen contracten in één handeling op \"Afgerond\" zetten. Hoe doe je dat in het Contractbeheer-scherm?"
+msgid "You want to add fifty existing contracts to the app in one go. How do you do that?"
+msgstr "Je wilt vijftig bestaande contracten in één keer aan de app toevoegen. Hoe doe je dat?"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_32_1
-msgid "Open each contract separately and change the status manually"
-msgstr "Open elk contract afzonderlijk en wijzig de status handmatig"
+msgid "Create each contract manually, one by one"
+msgstr "Elk contract handmatig één voor één aanmaken"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_32_2
-msgid "Use the status filter \"Expired\", select the contracts and choose Bulk action → Change status"
-msgstr "Gebruik het statusfilter \"Verlopen\", selecteer de contracten en kies Bulkactie → Status wijzigen"
+msgid "Download the CLVM contract import template, fill it in and upload it with Import"
+msgstr "Het CLVM-sjabloon voor contractimport downloaden, invullen en uploaden met Importeren"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_32_3
-msgid "Go to the Portfolio Dashboard and use the health ring"
-msgstr "Ga naar het Portfolio Dashboard en gebruik de health-ring"
+msgid "Ask the supplier to enter them"
+msgstr "De leverancier ze laten invoeren"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_32_4
-msgid "Export to Excel, change the status and import again"
-msgstr "Exporteer naar Excel, wijzig de status en importeer opnieuw"
+msgid "It is not possible"
+msgstr "Dat is niet mogelijk"
 
 #. module: clvm_academy
 #: model:survey.question,title:clvm_academy.question_34
-msgid "What happens to an uploaded PDF file in the Documents tab after the contract has been saved?"
-msgstr "Wat gebeurt er met een geüpload PDF-bestand in de Documenten-tab nadat het contract is opgeslagen?"
+msgid "Which statement about the AI features of the app is correct?"
+msgstr "Welke uitspraak over de AI-functies van de app is juist?"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_34_1
-msgid "Nothing — it is only stored as a download"
-msgstr "Niets — het wordt alleen opgeslagen als download"
+msgid "They are always on and send every document automatically"
+msgstr "Ze staan altijd aan en sturen elk document automatisch door"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_34_2
-msgid "It is indexed automatically so that AI functions can search the content"
-msgstr "Het wordt automatisch geïndexeerd zodat AI-functies de inhoud kunnen doorzoeken"
+msgid "They are optional and off by default; the administrator enables them, and the app explains what is sent before it leaves Odoo"
+msgstr "Ze zijn optioneel en staan standaard uit; de beheerder schakelt ze in en de app legt uit wat er wordt verzonden voordat het Odoo verlaat"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_34_3
-msgid "It is e-mailed to the contract owner for approval"
-msgstr "Het wordt naar de contracteigenaar gemaild ter goedkeuring"
+msgid "They replace the contract manager"
+msgstr "Ze vervangen de contractmanager"
 
 #. module: clvm_academy
 #: model:survey.question.answer,value:clvm_academy.answer_34_4
-msgid "It is converted to Word for editing"
-msgstr "Het wordt omgezet naar Word voor bewerking"
+msgid "They only work for administrators"
+msgstr "Ze werken alleen voor beheerders"
 
 #. module: clvm_academy
 #: model:survey.question,title:clvm_academy.question_36

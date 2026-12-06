@@ -1948,14 +1948,14 @@
     <record id="question_14" model="survey.question">
         <field name="survey_id" ref="survey_b"/>
         <field name="sequence">1</field>
-        <field name="title">Which screen do you use for administrative list management and bulk actions, and which for daily steering per contract?</field>
+        <field name="title">Which menu do you use for administrative list management and bulk actions, and which for daily steering per contract?</field>
         <field name="question_type">simple_choice</field>
         <field name="constr_mandatory" eval="True"/>
     </record>
     <record id="answer_14_1" model="survey.question.answer">
         <field name="question_id" ref="question_14"/>
         <field name="sequence">1</field>
-        <field name="value">Dashboard for list management, Contract administration screen for daily steering</field>
+        <field name="value">Dashboard for list management, Contract list for daily steering</field>
         <field name="is_correct" eval="False"/>
         <field name="answer_score">0</field>
     </record>
@@ -1969,14 +1969,14 @@
     <record id="answer_14_3" model="survey.question.answer">
         <field name="question_id" ref="question_14"/>
         <field name="sequence">3</field>
-        <field name="value">Contract administration screen for administration and bulk actions, Dashboard for daily steering</field>
+        <field name="value">Contract list for administration and bulk actions, Dashboard for daily steering</field>
         <field name="is_correct" eval="True"/>
         <field name="answer_score">1</field>
     </record>
     <record id="answer_14_4" model="survey.question.answer">
         <field name="question_id" ref="question_14"/>
         <field name="sequence">4</field>
-        <field name="value">The Reporting screen for list management, Dashboard for everything else</field>
+        <field name="value">Reporting for list management, Dashboard for everything else</field>
         <field name="is_correct" eval="False"/>
         <field name="answer_score">0</field>
     </record>
@@ -1997,7 +1997,7 @@
     <record id="answer_18_2" model="survey.question.answer">
         <field name="question_id" ref="question_18"/>
         <field name="sequence">2</field>
-        <field name="value">Via the quick filter "Expiring contracts" (30/60/90/120 days) and generating a draft letter from Contract administration</field>
+        <field name="value">Via the "Expiring contracts" block, which shows how many contracts end within 30, 60, 90 or 120 days, and the Calendar with end and notice dates</field>
         <field name="is_correct" eval="True"/>
         <field name="answer_score">1</field>
     </record>
@@ -2018,7 +2018,7 @@
     <record id="question_15" model="survey.question">
         <field name="survey_id" ref="survey_b"/>
         <field name="sequence">3</field>
-        <field name="title">Which fields are mandatory in the app when creating a contract?</field>
+        <field name="title">Which fields are mandatory when creating a contract in the app?</field>
         <field name="question_type">simple_choice</field>
         <field name="constr_mandatory" eval="True"/>
     </record>
@@ -2032,14 +2032,14 @@
     <record id="answer_15_2" model="survey.question.answer">
         <field name="question_id" ref="question_15"/>
         <field name="sequence">2</field>
-        <field name="value">Only Contract number</field>
+        <field name="value">Only the contract number</field>
         <field name="is_correct" eval="False"/>
         <field name="answer_score">0</field>
     </record>
     <record id="answer_15_3" model="survey.question.answer">
         <field name="question_id" ref="question_15"/>
         <field name="sequence">3</field>
-        <field name="value">Contract title, Supplier and Total contract value</field>
+        <field name="value">Contract name and Supplier (the reference number is assigned automatically)</field>
         <field name="is_correct" eval="True"/>
         <field name="answer_score">1</field>
     </record>
@@ -2053,7 +2053,7 @@
     <record id="question_16" model="survey.question">
         <field name="survey_id" ref="survey_b"/>
         <field name="sequence">4</field>
-        <field name="title">On which tab in the Dashboard do you record the Kraljic classification?</field>
+        <field name="title">On which tab of the contract dossier do you record the importance and supply risk of a contract?</field>
         <field name="question_type">simple_choice</field>
         <field name="constr_mandatory" eval="True"/>
     </record>
@@ -2081,7 +2081,7 @@
     <record id="answer_16_4" model="survey.question.answer">
         <field name="question_id" ref="question_16"/>
         <field name="sequence">4</field>
-        <field name="value">Documents</field>
+        <field name="value">Communication</field>
         <field name="is_correct" eval="False"/>
         <field name="answer_score">0</field>
     </record>
@@ -2109,14 +2109,14 @@
     <record id="answer_17_3" model="survey.question.answer">
         <field name="question_id" ref="question_17"/>
         <field name="sequence">3</field>
-        <field name="value">AI Analysis</field>
+        <field name="value">AI Lab</field>
         <field name="is_correct" eval="False"/>
         <field name="answer_score">0</field>
     </record>
     <record id="answer_17_4" model="survey.question.answer">
         <field name="question_id" ref="question_17"/>
         <field name="sequence">4</field>
-        <field name="value">Supplier news</field>
+        <field name="value">Communication</field>
         <field name="is_correct" eval="False"/>
         <field name="answer_score">0</field>
     </record>
@@ -2158,140 +2158,140 @@
     <record id="question_20" model="survey.question">
         <field name="survey_id" ref="survey_b"/>
         <field name="sequence">7</field>
-        <field name="title">Which app role has the responsibility of "application administrator" and on which screen does it work?</field>
+        <field name="title">Who has the responsibility of "application administrator" and where does that person work?</field>
         <field name="question_type">simple_choice</field>
         <field name="constr_mandatory" eval="True"/>
     </record>
     <record id="answer_20_1" model="survey.question.answer">
         <field name="question_id" ref="question_20"/>
         <field name="sequence">1</field>
-        <field name="value">The contract manager, on the Portfolio Dashboard</field>
+        <field name="value">The budget holder, on the Portfolio Dashboard</field>
         <field name="is_correct" eval="False"/>
         <field name="answer_score">0</field>
     </record>
     <record id="answer_20_2" model="survey.question.answer">
         <field name="question_id" ref="question_20"/>
         <field name="sequence">2</field>
-        <field name="value">The contract owner, on the Contract administration screen</field>
+        <field name="value">The contract owner, in the Contract list</field>
         <field name="is_correct" eval="False"/>
         <field name="answer_score">0</field>
     </record>
     <record id="answer_20_3" model="survey.question.answer">
         <field name="question_id" ref="question_20"/>
         <field name="sequence">3</field>
-        <field name="value">The administrator / super admin, on the Users and Access screen</field>
+        <field name="value">A user with the CLVM Manager role, on the Odoo user form and the CLVM page of the company settings</field>
         <field name="is_correct" eval="True"/>
         <field name="answer_score">1</field>
     </record>
     <record id="answer_20_4" model="survey.question.answer">
         <field name="question_id" ref="question_20"/>
         <field name="sequence">4</field>
-        <field name="value">The buyer, on the Reporting screen</field>
+        <field name="value">The buyer, in the Reporting menu</field>
         <field name="is_correct" eval="False"/>
         <field name="answer_score">0</field>
     </record>
     <record id="question_33" model="survey.question">
         <field name="survey_id" ref="survey_b"/>
         <field name="sequence">8</field>
-        <field name="title">What colour does an end-date event have in the Calendar?</field>
+        <field name="title">Where do you see the end, renewal and meeting dates of all your contracts in one timeline?</field>
         <field name="question_type">simple_choice</field>
         <field name="constr_mandatory" eval="True"/>
     </record>
     <record id="answer_33_1" model="survey.question.answer">
         <field name="question_id" ref="question_33"/>
         <field name="sequence">1</field>
-        <field name="value">Green — contract starts</field>
-        <field name="is_correct" eval="False"/>
-        <field name="answer_score">0</field>
+        <field name="value">In the Calendar menu</field>
+        <field name="is_correct" eval="True"/>
+        <field name="answer_score">1</field>
     </record>
     <record id="answer_33_2" model="survey.question.answer">
         <field name="question_id" ref="question_33"/>
         <field name="sequence">2</field>
-        <field name="value">Purple — evaluation meeting planned</field>
+        <field name="value">Only in the contract list</field>
         <field name="is_correct" eval="False"/>
         <field name="answer_score">0</field>
     </record>
     <record id="answer_33_3" model="survey.question.answer">
         <field name="question_id" ref="question_33"/>
         <field name="sequence">3</field>
-        <field name="value">Orange — renewal date or notice period</field>
+        <field name="value">In an e-mail digest that Odoo sends every month</field>
         <field name="is_correct" eval="False"/>
         <field name="answer_score">0</field>
     </record>
     <record id="answer_33_4" model="survey.question.answer">
         <field name="question_id" ref="question_33"/>
         <field name="sequence">4</field>
-        <field name="value">Red — contract expires, action required</field>
-        <field name="is_correct" eval="True"/>
-        <field name="answer_score">1</field>
+        <field name="value">Nowhere — you have to open each contract</field>
+        <field name="is_correct" eval="False"/>
+        <field name="answer_score">0</field>
     </record>
     <record id="question_32" model="survey.question">
         <field name="survey_id" ref="survey_b"/>
         <field name="sequence">9</field>
-        <field name="title">You want to set ten expired contracts to "Completed" in one action. How do you do that in the Contract administration screen?</field>
+        <field name="title">You want to add fifty existing contracts to the app in one go. How do you do that?</field>
         <field name="question_type">simple_choice</field>
         <field name="constr_mandatory" eval="True"/>
     </record>
     <record id="answer_32_1" model="survey.question.answer">
         <field name="question_id" ref="question_32"/>
         <field name="sequence">1</field>
-        <field name="value">Open each contract separately and change the status manually</field>
+        <field name="value">Create each contract manually, one by one</field>
         <field name="is_correct" eval="False"/>
         <field name="answer_score">0</field>
     </record>
     <record id="answer_32_2" model="survey.question.answer">
         <field name="question_id" ref="question_32"/>
         <field name="sequence">2</field>
-        <field name="value">Use the status filter "Expired", select the contracts and choose Bulk action → Change status</field>
+        <field name="value">Download the CLVM contract import template, fill it in and upload it with Import</field>
         <field name="is_correct" eval="True"/>
         <field name="answer_score">1</field>
     </record>
     <record id="answer_32_3" model="survey.question.answer">
         <field name="question_id" ref="question_32"/>
         <field name="sequence">3</field>
-        <field name="value">Go to the Portfolio Dashboard and use the health ring</field>
+        <field name="value">Ask the supplier to enter them</field>
         <field name="is_correct" eval="False"/>
         <field name="answer_score">0</field>
     </record>
     <record id="answer_32_4" model="survey.question.answer">
         <field name="question_id" ref="question_32"/>
         <field name="sequence">4</field>
-        <field name="value">Export to Excel, change the status and import again</field>
+        <field name="value">It is not possible</field>
         <field name="is_correct" eval="False"/>
         <field name="answer_score">0</field>
     </record>
     <record id="question_34" model="survey.question">
         <field name="survey_id" ref="survey_b"/>
         <field name="sequence">10</field>
-        <field name="title">What happens to an uploaded PDF file in the Documents tab after the contract has been saved?</field>
+        <field name="title">Which statement about the AI features of the app is correct?</field>
         <field name="question_type">simple_choice</field>
         <field name="constr_mandatory" eval="True"/>
     </record>
     <record id="answer_34_1" model="survey.question.answer">
         <field name="question_id" ref="question_34"/>
         <field name="sequence">1</field>
-        <field name="value">Nothing — it is only stored as a download</field>
+        <field name="value">They are always on and send every document automatically</field>
         <field name="is_correct" eval="False"/>
         <field name="answer_score">0</field>
     </record>
     <record id="answer_34_2" model="survey.question.answer">
         <field name="question_id" ref="question_34"/>
         <field name="sequence">2</field>
-        <field name="value">It is indexed automatically so that AI functions can search the content</field>
+        <field name="value">They are optional and off by default; the administrator enables them, and the app explains what is sent before it leaves Odoo</field>
         <field name="is_correct" eval="True"/>
         <field name="answer_score">1</field>
     </record>
     <record id="answer_34_3" model="survey.question.answer">
         <field name="question_id" ref="question_34"/>
         <field name="sequence">3</field>
-        <field name="value">It is e-mailed to the contract owner for approval</field>
+        <field name="value">They replace the contract manager</field>
         <field name="is_correct" eval="False"/>
         <field name="answer_score">0</field>
     </record>
     <record id="answer_34_4" model="survey.question.answer">
         <field name="question_id" ref="question_34"/>
         <field name="sequence">4</field>
-        <field name="value">It is converted to Word for editing</field>
+        <field name="value">They only work for administrators</field>
         <field name="is_correct" eval="False"/>
         <field name="answer_score">0</field>
     </record>
