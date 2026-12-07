@@ -9,7 +9,7 @@ and Dutch.
     "author": "CLVM",
     "website": "https://www.clvm.nl/",
     "support": "info@clvm.nl",
-    "version": "19.0.1.3.0",
+    "version": "19.0.1.4.0",
     "category": "Website/eLearning",
     "license": "Other OSI approved licence",
     "depends": ["website_slides_survey"],

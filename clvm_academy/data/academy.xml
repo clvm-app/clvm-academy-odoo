@@ -1724,7 +1724,8 @@
 <tr><td><strong>SLA</strong></td><td>The measurable minimum service levels</td></tr>
 <tr><td><strong>Supplier score</strong></td><td>KPIs and supplier evaluations</td></tr>
 <tr><td><strong>Risks</strong></td><td>Contract risks and control measures</td></tr>
-<tr><td><strong>Communication</strong></td><td>Messages and agreements with the supplier</td></tr>
+<tr><td><strong>Communication</strong></td><td>Messages with the supplier, and agreements to generate and send for signature</td></tr>
+<tr><td><strong>Documents</strong></td><td>The contract files: upload, download and remove</td></tr>
 <tr><td><strong>AI Lab</strong></td><td>Optional AI help with the contract documents</td></tr>
 </tbody></table>
 <p>The <strong>Master data</strong> button opens the contract record itself, with the contract number, supplier, owner, dates, attachments and the chatter.</p>
@@ -1742,7 +1743,7 @@
         <field name="slide_category">article</field>
         <field name="sequence">21</field>
         <field name="is_published" eval="True"/>
-        <field name="html_content"><![CDATA[<p>All files that belong to the contract are stored as attachments on the contract record (<strong>Master data</strong> button in the dossier). A complete file is a requirement for contract compliance, and the dashboard flags contracts whose file is incomplete.</p>
+        <field name="html_content"><![CDATA[<p>All files that belong to the contract are kept on the <strong>Documents</strong> tab of the dossier. Use <strong>+ Upload file</strong> to add a file, click a name to download it and the bin to remove it. The files are stored as normal Odoo attachments on the contract record (also visible via the <strong>Master data</strong> button). A complete file is a requirement for contract compliance, and the dashboard flags contracts whose file is incomplete.</p>
 <h3>What belongs in the file?</h3>
 <table><thead><tr><th>File type</th><th>Examples</th></tr></thead><tbody>
 <tr><td><strong>Signed contract</strong></td><td>PDF of the signed agreement</td></tr>
@@ -1819,8 +1820,9 @@
 <p>Each KPI has a category, a score and an explanation. Scores use a <strong>scale from 1 to 5</strong>, so every KPI and evaluation is comparable across contracts.</p>
 <h3>Supplier evaluation</h3>
 <p>An evaluation brings the KPI scores together into one judgment of the supplier. KPIs that have not been evaluated yet are listed separately, so nothing is forgotten.</p>
-<h3>Inviting colleagues</h3>
-<p>For a reliable assessment you need input from several stakeholders. With <strong>Invite stakeholder</strong> you invite colleagues to give their score and explanation. Their input is added to the evaluation, so the judgment does not rest on one person's opinion.</p>
+<h3>Inviting contacts for feedback</h3>
+<p>For a reliable assessment you need input from several stakeholders. With <strong>Invite stakeholder</strong> on an evaluation you invite people from the contract's <strong>contact list</strong> (on the <em>Basic contract information</em> tab). Only those contacts, with an e-mail address, can be invited. Each gets a <strong>personal link</strong> by e-mail that works once and expires after three weeks. On that page they score the KPIs from 1 to 5 and can add an explanation.</p>
+<p>Their answers are <strong>input, not the final score</strong>. You review each answer under <em>Review</em>, approve or reject it, and you decide the score of the evaluation yourself.</p>
 <h3>Use the result</h3>
 <p>Evaluation results feed the dashboard and the meeting cycle. Low scores are a reason to put a topic on the agenda of the next tactical meeting.</p>
 <blockquote><p><strong>Tip:</strong> evaluate at a fixed moment, for example before every tactical meeting, so you can see the trend.</p></blockquote>]]></field>
